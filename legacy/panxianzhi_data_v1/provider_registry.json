@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "checked_on": "2026-12-30",
+  "mode": "mock",
+  "allow_network": false,
+  "live_data": false,
+  "trade_enabled": false,
+  "paper_enabled": false,
+  "registry_is_contract": false,
+  "default_policy": "DENY",
+  "providers": {
+    "mock":{"enabled":true,"status":"SYNTHETIC_ONLY","scope":["INTERNAL_RESEARCH"],"contract_id":"mock-only","contract_version":"1"},
+    "sec":{"enabled":false,"status":"PUBLIC_SOURCE_REVIEW_REQUIRED","host":"data.sec.gov","datasets":["FILINGS","STATEMENTS","OWNERSHIP"],"max_requests_per_second":5,"grants":[]},
+    "ecb":{"enabled":false,"status":"PUBLIC_SOURCE_REVIEW_REQUIRED","host":"www.ecb.europa.eu","datasets":["FX"],"grants":[]},
+    "twelve_data":{"enabled":false,"status":"RFQ_AND_APPROVAL_REQUIRED","host":"api.twelvedata.com","datasets":["INSTRUMENT","QUOTE","BARS","STATEMENTS","FX","CORPORATE_ACTIONS","ESTIMATES","ETF","OWNERSHIP"],"grants":[]},
+    "fmp":{"enabled":false,"status":"DISPLAY_LICENSE_REQUIRED","host":"financialmodelingprep.com","base_path":"/stable","grants":[]},
+    "finnhub":{"enabled":false,"status":"ENTERPRISE_AGREEMENT_REQUIRED","host":"finnhub.io","grants":[]},
+    "massive":{"enabled":false,"status":"COMMERCIAL_AGREEMENT_REQUIRED","host":"api.massive.com","grants":[]},
+    "adanos":{"enabled":false,"status":"PROFESSIONAL_LICENSE_REVIEW_REQUIRED","host":"api.adanos.com","datasets":["SENTIMENT"],"raw_mentions_allowed":false,"grants":[]},
+    "eodhd":{"enabled":false,"status":"COMMERCIAL_AGREEMENT_REQUIRED","host":"eodhd.com","grants":[]},
+    "benzinga":{"enabled":false,"status":"NEWS_LICENSE_REQUIRED","grants":[]},
+    "alpha_vantage":{"enabled":false,"status":"COMMERCIAL_AGREEMENT_REQUIRED","grants":[]},
+    "marketstack":{"enabled":false,"status":"EXTERNAL_DISPLAY_UNVERIFIED","grants":[]},
+    "fred":{"enabled":false,"status":"SERIES_AND_AI_USE_REVIEW_REQUIRED","grants":[]},
+    "yfinance":{"enabled":false,"status":"EXCLUDED_FROM_COMMERCIAL_PIPELINE","grants":[]}
+  }
+}
