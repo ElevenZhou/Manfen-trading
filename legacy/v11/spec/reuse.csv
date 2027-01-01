@@ -1,0 +1,29 @@
+id,module,upstream,evidence_path,decision,priority,validation,acceptance
+M01,Agent runtime,TradingAgents,src/engine/engine.ts,adapt,P0,static,event replay and bounded steps
+M02,Delegation semaphore,TradingAgents,src/engine/delegation.ts,adapt,P0,static,concurrency budget
+M03,Session memory,TradingAgents,src/engine/session.ts,adapt,P1,static,tenant isolation
+M04,Skill parser,TradingAgents,src/agents/skill-file.ts,adapt,P0,static,strict schema and unknown denial
+M05,Skill registry,Claude Trading Skills,skills-index.yaml,adapt,P0,static,version and tool scope
+M06,Workflow human gate,Claude Trading Skills,workflows/market-regime-daily.yaml,adapt,P0,static,pause resume once
+M07,Decision condition parser,Claude Trading Skills,scripts/market_regime_decision_diff.py,adapt,P1,subset_pass,reject NaN duplicate keys
+M08,Trade memory,Claude Trading Skills,workflows/trade-memory-loop.yaml,adapt,P1,static,append and review
+M09,Data provider protocol,AI Hedge Fund,hedge_fund/data/protocol.py,adapt,P0,static,null vs failure and PIT
+M10,Data gateway,Vibe-Trading,agent/src/data_gateway/README.md,adapt,P0,static,fixture provenance
+M11,Research pipeline,FinRobot V2,finrobot_desktop/finrobot/engine/pipelines/equity_research.py,adapt,P0,static,report traceable claims
+M12,DCF,FinRobot V2,finrobot_desktop/finrobot/engine/compute/operators/dcf.py,adapt,P0,subset_pass,hand calculation and WACC monotone
+M13,WACC,FinRobot V2,finrobot_desktop/finrobot/engine/compute/operators/wacc.py,adapt,P0,subset_dependency,rate bounds and units
+M14,Valuation synthesis,FinRobot V2,finrobot_desktop/finrobot/engine/compute/operators/valuation_synthesis.py,adapt,P0,static,divergence yields REVIEW
+M15,Claim audit,FinRobot V2,finrobot_desktop/tests/audit/test_dcf_red_lines.py,adapt,P0,static,no ungrounded numerical defaults
+M16,Run card,Vibe-Trading,agent/backtest/run_card.py,adapt,P1,static,hash inputs config and seed
+M17,Bootstrap and walk forward,Vibe-Trading,agent/backtest/validation.py,adapt,P1,bootstrap_subset_pass,OOS and invalid equity
+M18,Factor loop,RD-Agent,rdagent/app/qlib_rd_loop/factor.py,adapt,P1,static,frozen split and budget
+M19,IC and dedup,RD-Agent,rdagent/scenarios/qlib/developer/factor_runner.py,adapt,P1,static,lagged factors and multiple tests
+M20,Order governance,LangAlpha,src/packs/finance/order_governance.py,adapt,P0,static,grant binding and expiry
+M21,Order attempt ledger,LangAlpha,src/server/services/egress/order_ledger.py,adapt,P0,static,transaction and idempotency
+M22,Reconciliation,Vibe-Trading,agent/src/live/runtime/reconcile.py,adapt,P0,static,discrepancy halts paper
+M23,Gateway auth,QuantDinger,backend_api_python/app/utils/agent_auth.py,adapt,P0,static,tenant scopes and no live
+M24,OpenAPI,QuantDinger,docs/agent/agent-openapi.json,adapt,P1,static,schema and scope checks
+M25,MCP policy,Vibe-Trading,agent/mcp_server.py,adapt,P1,static,no execution tool exposed
+M26,Simulation fill,AI Hedge Fund,hedge_fund/brokers/sim.py,rewrite_with_hard_risk,P0,subset_negative_cash,negative cash forbidden
+M27,Trade costs,AI Hedge Fund,hedge_fund/brokers/costs.py,adapt,P1,static,fee and impact sensitivity
+M28,Forecast calibration,independent,none,self_build,P1,not_tested,mature outcomes and baseline
