@@ -1,0 +1,8 @@
+[
+ {"id":"research.snapshot","version":"1.0.0","role":"data","input":["mock_fixture","as_of"],"output":["snapshot"],"allowed_tools":["mock.read"],"max_cost_usd":0,"timeout_seconds":2,"acceptance":"No look-ahead; every field has unit, period, availability and hash."},
+ {"id":"research.financial_analysis","version":"1.0.0","role":"analysis","input":["snapshot"],"output":["metrics","claims"],"allowed_tools":["compute.ratios","compute.ev"],"max_cost_usd":0,"timeout_seconds":2,"acceptance":"Same currency and period; explicit missing data."},
+ {"id":"research.valuation_dcf","version":"1.0.0","role":"modeling","input":["snapshot","assumptions"],"output":["dcf","sensitivity","comps"],"allowed_tools":["compute.wacc","compute.dcf","compute.comps"],"max_cost_usd":0,"timeout_seconds":2,"acceptance":"Positive spread, positive shares and full equity bridge; invalid cells withheld."},
+ {"id":"research.catalyst_calendar","version":"1.0.0","role":"analysis","input":["snapshot"],"output":["catalysts"],"allowed_tools":["mock.read"],"max_cost_usd":0,"timeout_seconds":2,"acceptance":"Event dates kept separate from knowledge date."},
+ {"id":"research.thesis_review","version":"1.0.0","role":"bull,bear,judge","input":["metrics","valuation","snapshot"],"output":["claims","verdict"],"allowed_tools":[],"max_cost_usd":0,"timeout_seconds":2,"acceptance":"Independent cases, citations, uncertainty preserved; no order."},
+ {"id":"research.report","version":"1.0.0","role":"report","input":["verified_claims","evidence"],"output":["report"],"allowed_tools":["render.markdown"],"max_cost_usd":0,"timeout_seconds":2,"acceptance":"All claims reference actual evidence; no unsupported figures."}
+]
