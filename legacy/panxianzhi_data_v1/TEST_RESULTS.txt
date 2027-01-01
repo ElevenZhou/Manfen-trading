@@ -1,0 +1,21 @@
+test_scenarios (test_contracts.TestCost.test_scenarios) ... ok
+test_sensitivity (test_contracts.TestCost.test_sensitivity) ... ok
+test_cross_tenant_no_fetch (test_contracts.TestGateway.test_cross_tenant_no_fetch) ... ok
+test_display_or_export_no_fetch (test_contracts.TestGateway.test_display_or_export_no_fetch) ... ok
+test_expired_no_fetch (test_contracts.TestGateway.test_expired_no_fetch) ... ok
+test_future_info (test_contracts.TestGateway.test_future_info) ... ok
+test_invalid_nan (test_contracts.TestGateway.test_invalid_nan) ... ok
+test_mismatched_license (test_contracts.TestGateway.test_mismatched_license) ... ok
+test_missing_license_no_fetch (test_contracts.TestGateway.test_missing_license_no_fetch) ... ok
+test_mock_ok (test_contracts.TestGateway.test_mock_ok) ... ok
+test_no_real_feed (test_contracts.TestGateway.test_no_real_feed) ... ok
+test_non_synthetic (test_contracts.TestGateway.test_non_synthetic) ... ok
+test_revocation_at_render (test_contracts.TestGateway.test_revocation_at_render) ... ok
+test_revoked_no_fetch (test_contracts.TestGateway.test_revoked_no_fetch) ... ok
+test_stale (test_contracts.TestGateway.test_stale) ... ok
+test_wrong_source (test_contracts.TestGateway.test_wrong_source) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.017s
+
+OK
