@@ -1,0 +1,23 @@
+services:
+  research:
+    build: .
+    environment:
+      RESEARCH_AUTH_JSON: "${RESEARCH_AUTH_JSON:?Set credential digest JSON before start}"
+      RESEARCH_DB: /data/reports.sqlite3
+      RESEARCH_ALLOWED_HOSTS: "127.0.0.1,localhost"
+      RESEARCH_ALLOWED_ORIGINS: "http://localhost:8000,http://127.0.0.1:8000"
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - research_data:/data
+    read_only: true
+    tmpfs: ["/tmp"]
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: ["ALL"]
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health',timeout=2)"]
+      interval: 30s
+      timeout: 3s
+      retries: 3
+volumes:
+  research_data:
