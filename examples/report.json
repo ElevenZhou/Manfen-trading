@@ -1,0 +1,2804 @@
+{
+  "schema_version": "1.2",
+  "mode": "SIMULATION_ONLY",
+  "trace_id": "research-demo",
+  "tenant_id": "demo-tenant",
+  "run_id": "research-demo",
+  "as_of": "2026-12-29T15:00:00+00:00",
+  "status": "OK",
+  "errors": [],
+  "provenance": [
+    {
+      "evidence_id": "9c0938ad4c4ae2f0cf09ec99c481cf9d5ccac3ded3ecf0b83627bb7477528614",
+      "security_id": "DEMO",
+      "provider": "mock",
+      "dataset": "STATEMENTS",
+      "observed_at": "2025-11-05T23:59:59.999999+00:00",
+      "available_at": "2025-11-05T23:59:59.999999+00:00",
+      "retrieved_at": "2025-11-05T23:59:59.999999+00:00",
+      "revision": "2025-11-05",
+      "units": "USD million",
+      "value": 4200,
+      "currency": "USD",
+      "license_ref": "fixture-only:1",
+      "raw": {
+        "key": "revenue_prior",
+        "value": 4200,
+        "unit": "USD million",
+        "period": "TTM 2025-09-30",
+        "available_at": "2025-11-05"
+      },
+      "sha256": "9c0938ad4c4ae2f0cf09ec99c481cf9d5ccac3ded3ecf0b83627bb7477528614",
+      "synthetic": true
+    },
+    {
+      "evidence_id": "bb2c8ab7bfcf23f1775c9a46cbc16cbfa4ab8715d815ca27c0e0258d38acb8ad",
+      "security_id": "DEMO",
+      "provider": "mock",
+      "dataset": "STATEMENTS",
+      "observed_at": "2026-11-05T23:59:59.999999+00:00",
+      "available_at": "2026-11-05T23:59:59.999999+00:00",
+      "retrieved_at": "2026-11-05T23:59:59.999999+00:00",
+      "revision": "2026-11-05",
+      "units": "million shares",
+      "value": 100,
+      "currency": null,
+      "license_ref": "fixture-only:1",
+      "raw": {
+        "key": "shares",
+        "value": 100,
+        "unit": "million shares",
+        "period": "2026-09-30",
+        "available_at": "2026-11-05"
+      },
+      "sha256": "bb2c8ab7bfcf23f1775c9a46cbc16cbfa4ab8715d815ca27c0e0258d38acb8ad",
+      "synthetic": true
+    },
+    {
+      "evidence_id": "bb35b457e3c7d4489c0f5d83c238c2c430a820135d0e2582456d79f3719426b2",
+      "security_id": "DEMO",
+      "provider": "mock",
+      "dataset": "STATEMENTS",
+      "observed_at": "2026-11-05T23:59:59.999999+00:00",
+      "available_at": "2026-11-05T23:59:59.999999+00:00",
+      "retrieved_at": "2026-11-05T23:59:59.999999+00:00",
+      "revision": "2026-11-05",
+      "units": "USD million",
+      "value": 4800,
+      "currency": "USD",
+      "license_ref": "fixture-only:1",
+      "raw": {
+        "key": "revenue",
+        "value": 4800,
+        "unit": "USD million",
+        "period": "TTM 2026-09-30",
+        "available_at": "2026-11-05"
+      },
+      "sha256": "bb35b457e3c7d4489c0f5d83c238c2c430a820135d0e2582456d79f3719426b2",
+      "synthetic": true
+    },
+    {
+      "evidence_id": "89a6964742bdb43c6c820dd6a19d7e2b071ed40f0afae21495b611691f09efc5",
+      "security_id": "DEMO",
+      "provider": "mock",
+      "dataset": "STATEMENTS",
+      "observed_at": "2026-11-05T23:59:59.999999+00:00",
+      "available_at": "2026-11-05T23:59:59.999999+00:00",
+      "retrieved_at": "2026-11-05T23:59:59.999999+00:00",
+      "revision": "2026-11-05",
+      "units": "USD million",
+      "value": 950,
+      "currency": "USD",
+      "license_ref": "fixture-only:1",
+      "raw": {
+        "key": "ebitda",
+        "value": 950,
+        "unit": "USD million",
+        "period": "TTM 2026-09-30",
+        "available_at": "2026-11-05"
+      },
+      "sha256": "89a6964742bdb43c6c820dd6a19d7e2b071ed40f0afae21495b611691f09efc5",
+      "synthetic": true
+    },
+    {
+      "evidence_id": "8cca9e09d5008ed07ffff8085ba040ace401dc064e62a691918ea1d18a0c6dd9",
+      "security_id": "DEMO",
+      "provider": "mock",
+      "dataset": "STATEMENTS",
+      "observed_at": "2026-11-05T23:59:59.999999+00:00",
+      "available_at": "2026-11-05T23:59:59.999999+00:00",
+      "retrieved_at": "2026-11-05T23:59:59.999999+00:00",
+      "revision": "2026-11-05",
+      "units": "USD million",
+      "value": 470,
+      "currency": "USD",
+      "license_ref": "fixture-only:1",
+      "raw": {
+        "key": "net_income",
+        "value": 470,
+        "unit": "USD million",
+        "period": "TTM 2026-09-30",
+        "available_at": "2026-11-05"
+      },
+      "sha256": "8cca9e09d5008ed07ffff8085ba040ace401dc064e62a691918ea1d18a0c6dd9",
+      "synthetic": true
+    },
+    {
+      "evidence_id": "65963bffd1cf020f1933644f0bd5b1e6968da60cf3f2534a69dd0fa33aa39fbb",
+      "security_id": "DEMO",
+      "provider": "mock",
+      "dataset": "STATEMENTS",
+      "observed_at": "2026-11-05T23:59:59.999999+00:00",
+      "available_at": "2026-11-05T23:59:59.999999+00:00",
+      "retrieved_at": "2026-11-05T23:59:59.999999+00:00",
+      "revision": "2026-11-05",
+      "units": "USD million",
+      "value": 530,
+      "currency": "USD",
+      "license_ref": "fixture-only:1",
+      "raw": {
+        "key": "fcff",
+        "value": 530,
+        "unit": "USD million",
+        "period": "TTM 2026-09-30",
+        "available_at": "2026-11-05"
+      },
+      "sha256": "65963bffd1cf020f1933644f0bd5b1e6968da60cf3f2534a69dd0fa33aa39fbb",
+      "synthetic": true
+    },
+    {
+      "evidence_id": "adcf72b418bc2cc04e52dfb2af02530c796ee2bede3b9d776b6b81467f747c19",
+      "security_id": "DEMO",
+      "provider": "mock",
+      "dataset": "STATEMENTS",
+      "observed_at": "2026-11-05T23:59:59.999999+00:00",
+      "available_at": "2026-11-05T23:59:59.999999+00:00",
+      "retrieved_at": "2026-11-05T23:59:59.999999+00:00",
+      "revision": "2026-11-05",
+      "units": "USD million",
+      "value": 1200,
+      "currency": "USD",
+      "license_ref": "fixture-only:1",
+      "raw": {
+        "key": "debt",
+        "value": 1200,
+        "unit": "USD million",
+        "period": "2026-09-30",
+        "available_at": "2026-11-05"
+      },
+      "sha256": "adcf72b418bc2cc04e52dfb2af02530c796ee2bede3b9d776b6b81467f747c19",
+      "synthetic": true
+    },
+    {
+      "evidence_id": "3c6e714c780eb26a62ac41d0abe5ac8c1da18b8b225d20b5c34e60dab00b078c",
+      "security_id": "DEMO",
+      "provider": "mock",
+      "dataset": "STATEMENTS",
+      "observed_at": "2026-11-05T23:59:59.999999+00:00",
+      "available_at": "2026-11-05T23:59:59.999999+00:00",
+      "retrieved_at": "2026-11-05T23:59:59.999999+00:00",
+      "revision": "2026-11-05",
+      "units": "USD million",
+      "value": 700,
+      "currency": "USD",
+      "license_ref": "fixture-only:1",
+      "raw": {
+        "key": "cash",
+        "value": 700,
+        "unit": "USD million",
+        "period": "2026-09-30",
+        "available_at": "2026-11-05"
+      },
+      "sha256": "3c6e714c780eb26a62ac41d0abe5ac8c1da18b8b225d20b5c34e60dab00b078c",
+      "synthetic": true
+    },
+    {
+      "evidence_id": "5391492de4351416c3141aa7571c19e6c0b2f1589388b9ae8a5a8edd2fa88242",
+      "security_id": "DEMO",
+      "provider": "mock",
+      "dataset": "STATEMENTS",
+      "observed_at": "2026-11-05T23:59:59.999999+00:00",
+      "available_at": "2026-11-05T23:59:59.999999+00:00",
+      "retrieved_at": "2026-11-05T23:59:59.999999+00:00",
+      "revision": "2026-11-05",
+      "units": "USD million",
+      "value": 0,
+      "currency": "USD",
+      "license_ref": "fixture-only:1",
+      "raw": {
+        "key": "preferred",
+        "value": 0,
+        "unit": "USD million",
+        "period": "2026-09-30",
+        "available_at": "2026-11-05"
+      },
+      "sha256": "5391492de4351416c3141aa7571c19e6c0b2f1589388b9ae8a5a8edd2fa88242",
+      "synthetic": true
+    },
+    {
+      "evidence_id": "4fb91b8bbd156b0256a2574488b1b4f0c38e885614d5232eaf7f2d28c78e06da",
+      "security_id": "DEMO",
+      "provider": "mock",
+      "dataset": "STATEMENTS",
+      "observed_at": "2026-11-05T23:59:59.999999+00:00",
+      "available_at": "2026-11-05T23:59:59.999999+00:00",
+      "retrieved_at": "2026-11-05T23:59:59.999999+00:00",
+      "revision": "2026-11-05",
+      "units": "USD million",
+      "value": 0,
+      "currency": "USD",
+      "license_ref": "fixture-only:1",
+      "raw": {
+        "key": "nci",
+        "value": 0,
+        "unit": "USD million",
+        "period": "2026-09-30",
+        "available_at": "2026-11-05"
+      },
+      "sha256": "4fb91b8bbd156b0256a2574488b1b4f0c38e885614d5232eaf7f2d28c78e06da",
+      "synthetic": true
+    },
+    {
+      "evidence_id": "e07c4795af8b5314310a54c783c2437a4005761138abc97601365ac872ea8228",
+      "security_id": "DEMO",
+      "provider": "mock",
+      "dataset": "QUOTE",
+      "observed_at": "2026-11-24T23:59:59.999999+00:00",
+      "available_at": "2026-11-24T23:59:59.999999+00:00",
+      "retrieved_at": "2026-11-24T23:59:59.999999+00:00",
+      "revision": "2026-11-24",
+      "units": "USD/share",
+      "value": 75,
+      "currency": "USD",
+      "license_ref": "fixture-only:1",
+      "raw": {
+        "key": "previous_price",
+        "value": 75,
+        "unit": "USD/share",
+        "period": "2026-11-24 close",
+        "available_at": "2026-11-24"
+      },
+      "sha256": "e07c4795af8b5314310a54c783c2437a4005761138abc97601365ac872ea8228",
+      "synthetic": true
+    },
+    {
+      "evidence_id": "02ceba6bf0e072f157503856b69a65bcce785dd5b755ceae60545e6a0f777fb9",
+      "security_id": "DEMO",
+      "provider": "mock",
+      "dataset": "NEWS",
+      "observed_at": "2026-12-20T23:59:59.999999+00:00",
+      "available_at": "2026-12-20T23:59:59.999999+00:00",
+      "retrieved_at": "2026-12-20T23:59:59.999999+00:00",
+      "revision": "2026-12-20",
+      "units": "text",
+      "value": "Fictional product release and renewal cycle; announcement is synthetic, not verified news.",
+      "currency": null,
+      "license_ref": "fixture-only:1",
+      "raw": {
+        "key": "catalyst",
+        "value": "Fictional product release and renewal cycle; announcement is synthetic, not verified news.",
+        "unit": "text",
+        "period": "announced 2026-12-20",
+        "available_at": "2026-12-20"
+      },
+      "sha256": "02ceba6bf0e072f157503856b69a65bcce785dd5b755ceae60545e6a0f777fb9",
+      "synthetic": true
+    },
+    {
+      "evidence_id": "36a8a3b2495b7757960fa7e344f565e88f7cc9ed346292225b77d271b7a0c92f",
+      "security_id": "DEMO",
+      "provider": "mock",
+      "dataset": "NEWS",
+      "observed_at": "2026-12-20T23:59:59.999999+00:00",
+      "available_at": "2026-12-20T23:59:59.999999+00:00",
+      "retrieved_at": "2026-12-20T23:59:59.999999+00:00",
+      "revision": "2026-12-20",
+      "units": "date",
+      "value": "2027-01-20",
+      "currency": null,
+      "license_ref": "fixture-only:1",
+      "raw": {
+        "key": "catalyst_date",
+        "value": "2027-01-20",
+        "unit": "date",
+        "period": "scheduled event",
+        "available_at": "2026-12-20"
+      },
+      "sha256": "36a8a3b2495b7757960fa7e344f565e88f7cc9ed346292225b77d271b7a0c92f",
+      "synthetic": true
+    },
+    {
+      "evidence_id": "9f5ab0ffd52e4701eb86fb15a6663d58b51fe71b2d31907856e5af9e5f21f5ea",
+      "security_id": "DEMO",
+      "provider": "mock",
+      "dataset": "QUOTE",
+      "observed_at": "2026-12-24T23:59:59.999999+00:00",
+      "available_at": "2026-12-24T23:59:59.999999+00:00",
+      "retrieved_at": "2026-12-24T23:59:59.999999+00:00",
+      "revision": "2026-12-24",
+      "units": "USD/share",
+      "value": 80,
+      "currency": "USD",
+      "license_ref": "fixture-only:1",
+      "raw": {
+        "key": "price",
+        "value": 80,
+        "unit": "USD/share",
+        "period": "2026-12-24 close",
+        "available_at": "2026-12-24"
+      },
+      "sha256": "9f5ab0ffd52e4701eb86fb15a6663d58b51fe71b2d31907856e5af9e5f21f5ea",
+      "synthetic": true
+    },
+    {
+      "evidence_id": "9c7261404d86a35a1e6b5fbaaff06298a0e99d48acae564a1d33c87a3eeb125c",
+      "security_id": "DEMO",
+      "provider": "mock",
+      "dataset": "STATEMENTS",
+      "observed_at": "2026-12-24T23:59:59.999999+00:00",
+      "available_at": "2026-12-24T23:59:59.999999+00:00",
+      "retrieved_at": "2026-12-24T23:59:59.999999+00:00",
+      "revision": "2026-12-24",
+      "units": "x",
+      "value": 9.8,
+      "currency": null,
+      "license_ref": "fixture-only:1",
+      "raw": {
+        "key": "peer_a_ev_ebitda",
+        "value": 9.8,
+        "unit": "x",
+        "period": "TTM 2026-09-30",
+        "available_at": "2026-12-24"
+      },
+      "sha256": "9c7261404d86a35a1e6b5fbaaff06298a0e99d48acae564a1d33c87a3eeb125c",
+      "synthetic": true
+    },
+    {
+      "evidence_id": "1dd053550dc7a174ded55b3694850e8dd2bb6bf4b0f96971e1a96487fba7f27b",
+      "security_id": "DEMO",
+      "provider": "mock",
+      "dataset": "STATEMENTS",
+      "observed_at": "2026-12-24T23:59:59.999999+00:00",
+      "available_at": "2026-12-24T23:59:59.999999+00:00",
+      "retrieved_at": "2026-12-24T23:59:59.999999+00:00",
+      "revision": "2026-12-24",
+      "units": "x",
+      "value": 11.5,
+      "currency": null,
+      "license_ref": "fixture-only:1",
+      "raw": {
+        "key": "peer_b_ev_ebitda",
+        "value": 11.5,
+        "unit": "x",
+        "period": "TTM 2026-09-30",
+        "available_at": "2026-12-24"
+      },
+      "sha256": "1dd053550dc7a174ded55b3694850e8dd2bb6bf4b0f96971e1a96487fba7f27b",
+      "synthetic": true
+    },
+    {
+      "evidence_id": "64c635470500267f5e1c5b5333debddd12286cf2bb63a058fe53013d9953052f",
+      "security_id": "DEMO",
+      "provider": "mock",
+      "dataset": "STATEMENTS",
+      "observed_at": "2026-12-24T23:59:59.999999+00:00",
+      "available_at": "2026-12-24T23:59:59.999999+00:00",
+      "retrieved_at": "2026-12-24T23:59:59.999999+00:00",
+      "revision": "2026-12-24",
+      "units": "x",
+      "value": 12.2,
+      "currency": null,
+      "license_ref": "fixture-only:1",
+      "raw": {
+        "key": "peer_c_ev_ebitda",
+        "value": 12.2,
+        "unit": "x",
+        "period": "TTM 2026-09-30",
+        "available_at": "2026-12-24"
+      },
+      "sha256": "64c635470500267f5e1c5b5333debddd12286cf2bb63a058fe53013d9953052f",
+      "synthetic": true
+    }
+  ],
+  "snapshot_hash": "6217604966347d71df81bb3ea966ab069ee05523c39164fda0f4d6a1df6e5b8a",
+  "registry_hash": "e9cb55d052cb6d6353df1b8d2fbcc03123d756fb0530407072817c844f2d2c5d",
+  "agents": [
+    {
+      "role": "research_lead",
+      "skill": "research-plan",
+      "claims": [
+        {
+          "role": "research_lead",
+          "text": "模拟事实快照已锁定；报价与财报披露口径不同。",
+          "evidence_ids": [
+            "price",
+            "revenue",
+            "shares"
+          ],
+          "type": "OPINION"
+        }
+      ],
+      "steps": 1,
+      "mode": "RULE_MOCK"
+    },
+    {
+      "role": "fundamental",
+      "skill": "fundamental-review",
+      "claims": [
+        {
+          "role": "fundamental",
+          "text": "基于模拟财报分析收入变化、盈利与现金流。",
+          "evidence_ids": [
+            "revenue",
+            "revenue_growth",
+            "ebitda_margin",
+            "net_margin",
+            "fcff"
+          ],
+          "type": "OPINION"
+        }
+      ],
+      "steps": 1,
+      "mode": "RULE_MOCK"
+    },
+    {
+      "role": "market_news",
+      "skill": "event-review",
+      "claims": [
+        {
+          "role": "market_news",
+          "text": "该模拟催化事件的预期日期须跟踪，不代表确定发生。",
+          "evidence_ids": [
+            "catalyst",
+            "catalyst_date"
+          ],
+          "type": "OPINION"
+        }
+      ],
+      "steps": 1,
+      "mode": "RULE_MOCK"
+    },
+    {
+      "role": "bull",
+      "skill": "bull-case",
+      "claims": [
+        {
+          "role": "bull",
+          "text": "若收入与盈利持续改善，现金流扩张可支撑较高内在价值；该条件尚待验证。",
+          "evidence_ids": [
+            "revenue_growth",
+            "ebitda_margin",
+            "growth_bull",
+            "dcf_bull"
+          ],
+          "type": "OPINION"
+        }
+      ],
+      "steps": 1,
+      "mode": "RULE_MOCK"
+    },
+    {
+      "role": "bear",
+      "skill": "bear-case",
+      "claims": [
+        {
+          "role": "bear",
+          "text": "低增长情景及终值集中会放大模型对假设的依赖，盈利承压可削弱估值。",
+          "evidence_ids": [
+            "growth_bear",
+            "dcf_bear",
+            "terminal_share",
+            "wacc"
+          ],
+          "type": "OPINION"
+        }
+      ],
+      "steps": 1,
+      "mode": "RULE_MOCK"
+    },
+    {
+      "role": "portfolio_narrator",
+      "skill": "portfolio-explain",
+      "claims": [
+        {
+          "role": "portfolio_narrator",
+          "text": "情景权重为人为输入，不能视为经过历史校准的市场概率。",
+          "evidence_ids": [
+            "prob_bear",
+            "prob_base",
+            "prob_bull",
+            "scenario_weighted_value"
+          ],
+          "type": "OPINION"
+        }
+      ],
+      "steps": 1,
+      "mode": "RULE_MOCK"
+    }
+  ],
+  "report": {
+    "schema_version": "1.0",
+    "engine_version": "1.0.0",
+    "mode": "SIMULATION_ONLY",
+    "as_of": "2026-12-29",
+    "symbol": "DEMO",
+    "language": "zh",
+    "snapshot": {
+      "fixture_version": "synthetic-2026-12-v1",
+      "symbol": "DEMO",
+      "company": "Demo Cloud Systems (fictional)",
+      "asset_type": "equity",
+      "as_of": "2026-12-29",
+      "rows": [
+        {
+          "key": "revenue_prior",
+          "value": 4200,
+          "unit": "USD million",
+          "period": "TTM 2025-09-30",
+          "available_at": "2025-11-05"
+        },
+        {
+          "key": "shares",
+          "value": 100,
+          "unit": "million shares",
+          "period": "2026-09-30",
+          "available_at": "2026-11-05"
+        },
+        {
+          "key": "revenue",
+          "value": 4800,
+          "unit": "USD million",
+          "period": "TTM 2026-09-30",
+          "available_at": "2026-11-05"
+        },
+        {
+          "key": "ebitda",
+          "value": 950,
+          "unit": "USD million",
+          "period": "TTM 2026-09-30",
+          "available_at": "2026-11-05"
+        },
+        {
+          "key": "net_income",
+          "value": 470,
+          "unit": "USD million",
+          "period": "TTM 2026-09-30",
+          "available_at": "2026-11-05"
+        },
+        {
+          "key": "fcff",
+          "value": 530,
+          "unit": "USD million",
+          "period": "TTM 2026-09-30",
+          "available_at": "2026-11-05"
+        },
+        {
+          "key": "debt",
+          "value": 1200,
+          "unit": "USD million",
+          "period": "2026-09-30",
+          "available_at": "2026-11-05"
+        },
+        {
+          "key": "cash",
+          "value": 700,
+          "unit": "USD million",
+          "period": "2026-09-30",
+          "available_at": "2026-11-05"
+        },
+        {
+          "key": "preferred",
+          "value": 0,
+          "unit": "USD million",
+          "period": "2026-09-30",
+          "available_at": "2026-11-05"
+        },
+        {
+          "key": "nci",
+          "value": 0,
+          "unit": "USD million",
+          "period": "2026-09-30",
+          "available_at": "2026-11-05"
+        },
+        {
+          "key": "previous_price",
+          "value": 75,
+          "unit": "USD/share",
+          "period": "2026-11-24 close",
+          "available_at": "2026-11-24"
+        },
+        {
+          "key": "catalyst",
+          "value": "Fictional product release and renewal cycle; announcement is synthetic, not verified news.",
+          "unit": "text",
+          "period": "announced 2026-12-20",
+          "available_at": "2026-12-20"
+        },
+        {
+          "key": "catalyst_date",
+          "value": "2027-01-20",
+          "unit": "date",
+          "period": "scheduled event",
+          "available_at": "2026-12-20"
+        },
+        {
+          "key": "price",
+          "value": 80,
+          "unit": "USD/share",
+          "period": "2026-12-24 close",
+          "available_at": "2026-12-24"
+        },
+        {
+          "key": "peer_a_ev_ebitda",
+          "value": 9.8,
+          "unit": "x",
+          "period": "TTM 2026-09-30",
+          "available_at": "2026-12-24"
+        },
+        {
+          "key": "peer_b_ev_ebitda",
+          "value": 11.5,
+          "unit": "x",
+          "period": "TTM 2026-09-30",
+          "available_at": "2026-12-24"
+        },
+        {
+          "key": "peer_c_ev_ebitda",
+          "value": 12.2,
+          "unit": "x",
+          "period": "TTM 2026-09-30",
+          "available_at": "2026-12-24"
+        }
+      ]
+    },
+    "snapshot_id": "61c053c0125fa4db0898d6fd1e41c117d2ae5a515986579efa7871c4675e1cc1",
+    "skills": {
+      "research.snapshot": "1.0.0",
+      "research.financial_analysis": "1.0.0",
+      "research.valuation_dcf": "1.0.0",
+      "research.catalyst_calendar": "1.0.0",
+      "research.thesis_review": "1.0.0",
+      "research.report": "1.0.0"
+    },
+    "model_id": "rule-agent-v1",
+    "agent_outputs": {
+      "data": [
+        {
+          "role": "data",
+          "text": "模拟事实快照已锁定；报价与财报披露口径不同。",
+          "evidence_ids": [
+            "price",
+            "revenue",
+            "shares"
+          ]
+        }
+      ],
+      "analysis": [
+        {
+          "role": "analysis",
+          "text": "基于模拟财报分析收入变化、盈利与现金流。",
+          "evidence_ids": [
+            "revenue",
+            "revenue_growth",
+            "ebitda_margin",
+            "net_margin",
+            "fcff"
+          ]
+        },
+        {
+          "role": "analysis",
+          "text": "该模拟催化事件的预期日期须跟踪，不代表确定发生。",
+          "evidence_ids": [
+            "catalyst",
+            "catalyst_date"
+          ]
+        }
+      ],
+      "modeling": [
+        {
+          "role": "modeling",
+          "text": "自由现金流模型依赖折现率与长期增长假设，结果须与可比估值交叉验证。",
+          "evidence_ids": [
+            "wacc",
+            "tg",
+            "growth_base",
+            "dcf_base",
+            "comps_price",
+            "valuation_range",
+            "sensitivity"
+          ]
+        }
+      ],
+      "bull": [
+        {
+          "role": "bull",
+          "text": "若收入与盈利持续改善，现金流扩张可支撑较高内在价值；该条件尚待验证。",
+          "evidence_ids": [
+            "revenue_growth",
+            "ebitda_margin",
+            "growth_bull",
+            "dcf_bull"
+          ]
+        }
+      ],
+      "bear": [
+        {
+          "role": "bear",
+          "text": "低增长情景及终值集中会放大模型对假设的依赖，盈利承压可削弱估值。",
+          "evidence_ids": [
+            "growth_bear",
+            "dcf_bear",
+            "terminal_share",
+            "wacc"
+          ]
+        }
+      ],
+      "report": [
+        {
+          "role": "report",
+          "text": "情景权重为人为输入，不能视为经过历史校准的市场概率。",
+          "evidence_ids": [
+            "prob_bear",
+            "prob_base",
+            "prob_bull",
+            "scenario_weighted_value"
+          ]
+        }
+      ]
+    },
+    "claims": [
+      {
+        "role": "data",
+        "text": "模拟事实快照已锁定；报价与财报披露口径不同。",
+        "evidence_ids": [
+          "price",
+          "revenue",
+          "shares"
+        ]
+      },
+      {
+        "role": "analysis",
+        "text": "基于模拟财报分析收入变化、盈利与现金流。",
+        "evidence_ids": [
+          "revenue",
+          "revenue_growth",
+          "ebitda_margin",
+          "net_margin",
+          "fcff"
+        ]
+      },
+      {
+        "role": "analysis",
+        "text": "该模拟催化事件的预期日期须跟踪，不代表确定发生。",
+        "evidence_ids": [
+          "catalyst",
+          "catalyst_date"
+        ]
+      },
+      {
+        "role": "modeling",
+        "text": "自由现金流模型依赖折现率与长期增长假设，结果须与可比估值交叉验证。",
+        "evidence_ids": [
+          "wacc",
+          "tg",
+          "growth_base",
+          "dcf_base",
+          "comps_price",
+          "valuation_range",
+          "sensitivity"
+        ]
+      },
+      {
+        "role": "bull",
+        "text": "若收入与盈利持续改善，现金流扩张可支撑较高内在价值；该条件尚待验证。",
+        "evidence_ids": [
+          "revenue_growth",
+          "ebitda_margin",
+          "growth_bull",
+          "dcf_bull"
+        ]
+      },
+      {
+        "role": "bear",
+        "text": "低增长情景及终值集中会放大模型对假设的依赖，盈利承压可削弱估值。",
+        "evidence_ids": [
+          "growth_bear",
+          "dcf_bear",
+          "terminal_share",
+          "wacc"
+        ]
+      },
+      {
+        "role": "report",
+        "text": "情景权重为人为输入，不能视为经过历史校准的市场概率。",
+        "evidence_ids": [
+          "prob_bear",
+          "prob_base",
+          "prob_bull",
+          "scenario_weighted_value"
+        ]
+      },
+      {
+        "role": "judge",
+        "text": "若现金流增速或折现率假设失效，应重做估值而不是自动交易。",
+        "evidence_ids": [
+          "growth_base",
+          "wacc",
+          "tg",
+          "terminal_share",
+          "growth_bear",
+          "dcf_bear",
+          "comps_price"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "id": "revenue_prior",
+        "value": 4200,
+        "unit": "USD million",
+        "period": "TTM 2025-09-30",
+        "available_at": "2025-11-05",
+        "kind": "fact",
+        "source": "mock://synthetic-2026-12-v1/revenue_prior/9c0938ad4c4ae2f0cf09ec99c481cf9d5ccac3ded3ecf0b83627bb7477528614",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [],
+        "operator": null,
+        "hash": "a76bb56cf8d845f892dee90874332d782604da7c1a9d4ebaccf82c2a5ffae2f9"
+      },
+      {
+        "id": "shares",
+        "value": 100,
+        "unit": "million shares",
+        "period": "2026-09-30",
+        "available_at": "2026-11-05",
+        "kind": "fact",
+        "source": "mock://synthetic-2026-12-v1/shares/bb2c8ab7bfcf23f1775c9a46cbc16cbfa4ab8715d815ca27c0e0258d38acb8ad",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [],
+        "operator": null,
+        "hash": "04c45f0c99d154d3ac78598a0fce5414384635bed2cf3d3df4531b3b71bdebf5"
+      },
+      {
+        "id": "revenue",
+        "value": 4800,
+        "unit": "USD million",
+        "period": "TTM 2026-09-30",
+        "available_at": "2026-11-05",
+        "kind": "fact",
+        "source": "mock://synthetic-2026-12-v1/revenue/bb35b457e3c7d4489c0f5d83c238c2c430a820135d0e2582456d79f3719426b2",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [],
+        "operator": null,
+        "hash": "5871f5261e426247ff55f7ca376e355744ecb3e1640e8eea587beb4cb7b8da03"
+      },
+      {
+        "id": "ebitda",
+        "value": 950,
+        "unit": "USD million",
+        "period": "TTM 2026-09-30",
+        "available_at": "2026-11-05",
+        "kind": "fact",
+        "source": "mock://synthetic-2026-12-v1/ebitda/89a6964742bdb43c6c820dd6a19d7e2b071ed40f0afae21495b611691f09efc5",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [],
+        "operator": null,
+        "hash": "ec1a8179baa51c3ffc70b03dcbf60bcea7a3cc46cd1c08711fc1f70726f5db85"
+      },
+      {
+        "id": "net_income",
+        "value": 470,
+        "unit": "USD million",
+        "period": "TTM 2026-09-30",
+        "available_at": "2026-11-05",
+        "kind": "fact",
+        "source": "mock://synthetic-2026-12-v1/net_income/8cca9e09d5008ed07ffff8085ba040ace401dc064e62a691918ea1d18a0c6dd9",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [],
+        "operator": null,
+        "hash": "7fb2b4b5e8c87b1c6e292f5e10e2c2a3df9f8e42ea5b5846ab14eddf577d2a68"
+      },
+      {
+        "id": "fcff",
+        "value": 530,
+        "unit": "USD million",
+        "period": "TTM 2026-09-30",
+        "available_at": "2026-11-05",
+        "kind": "fact",
+        "source": "mock://synthetic-2026-12-v1/fcff/65963bffd1cf020f1933644f0bd5b1e6968da60cf3f2534a69dd0fa33aa39fbb",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [],
+        "operator": null,
+        "hash": "59f83960613a032ebfe0566e08f06acabd27877619f679dc4e60899eeb819c7c"
+      },
+      {
+        "id": "debt",
+        "value": 1200,
+        "unit": "USD million",
+        "period": "2026-09-30",
+        "available_at": "2026-11-05",
+        "kind": "fact",
+        "source": "mock://synthetic-2026-12-v1/debt/adcf72b418bc2cc04e52dfb2af02530c796ee2bede3b9d776b6b81467f747c19",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [],
+        "operator": null,
+        "hash": "5f10fad5087eff2cc834c228a3bc6c098e1506efc06d5b6c8f07981a19496c7b"
+      },
+      {
+        "id": "cash",
+        "value": 700,
+        "unit": "USD million",
+        "period": "2026-09-30",
+        "available_at": "2026-11-05",
+        "kind": "fact",
+        "source": "mock://synthetic-2026-12-v1/cash/3c6e714c780eb26a62ac41d0abe5ac8c1da18b8b225d20b5c34e60dab00b078c",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [],
+        "operator": null,
+        "hash": "db1007d90a11c5cd5044bcebf180df7259614cf7084c4c515861566ec5d38526"
+      },
+      {
+        "id": "preferred",
+        "value": 0,
+        "unit": "USD million",
+        "period": "2026-09-30",
+        "available_at": "2026-11-05",
+        "kind": "fact",
+        "source": "mock://synthetic-2026-12-v1/preferred/5391492de4351416c3141aa7571c19e6c0b2f1589388b9ae8a5a8edd2fa88242",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [],
+        "operator": null,
+        "hash": "891694a94b265f9b68291c8a60bc128e558b2a9957b07d57180c2b6d0686a9bd"
+      },
+      {
+        "id": "nci",
+        "value": 0,
+        "unit": "USD million",
+        "period": "2026-09-30",
+        "available_at": "2026-11-05",
+        "kind": "fact",
+        "source": "mock://synthetic-2026-12-v1/nci/4fb91b8bbd156b0256a2574488b1b4f0c38e885614d5232eaf7f2d28c78e06da",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [],
+        "operator": null,
+        "hash": "14194625bb49512fa66dc1fba7cf737d5fede0116661fa09ea2242662ce790a1"
+      },
+      {
+        "id": "previous_price",
+        "value": 75,
+        "unit": "USD/share",
+        "period": "2026-11-24 close",
+        "available_at": "2026-11-24",
+        "kind": "fact",
+        "source": "mock://synthetic-2026-12-v1/previous_price/e07c4795af8b5314310a54c783c2437a4005761138abc97601365ac872ea8228",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [],
+        "operator": null,
+        "hash": "4b1fd06718631256e5570acd3f612f100138ae9514582d0de148cbee342d08be"
+      },
+      {
+        "id": "catalyst",
+        "value": "Fictional product release and renewal cycle; announcement is synthetic, not verified news.",
+        "unit": "text",
+        "period": "announced 2026-12-20",
+        "available_at": "2026-12-20",
+        "kind": "fact",
+        "source": "mock://synthetic-2026-12-v1/catalyst/02ceba6bf0e072f157503856b69a65bcce785dd5b755ceae60545e6a0f777fb9",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [],
+        "operator": null,
+        "hash": "fe346b55d4f0173ac06d413df8bc42731f7ffd134bc958321e87f063b45f798b"
+      },
+      {
+        "id": "catalyst_date",
+        "value": "2027-01-20",
+        "unit": "date",
+        "period": "scheduled event",
+        "available_at": "2026-12-20",
+        "kind": "fact",
+        "source": "mock://synthetic-2026-12-v1/catalyst_date/36a8a3b2495b7757960fa7e344f565e88f7cc9ed346292225b77d271b7a0c92f",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [],
+        "operator": null,
+        "hash": "d1b720c406ee7462cfc370b65538f8c4077e64f376644e79c69fa760562db671"
+      },
+      {
+        "id": "price",
+        "value": 80,
+        "unit": "USD/share",
+        "period": "2026-12-24 close",
+        "available_at": "2026-12-24",
+        "kind": "fact",
+        "source": "mock://synthetic-2026-12-v1/price/9f5ab0ffd52e4701eb86fb15a6663d58b51fe71b2d31907856e5af9e5f21f5ea",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [],
+        "operator": null,
+        "hash": "25825662521c62a1351ae8933bef3a13015d596a4bcf99b13628d5257c5743e7"
+      },
+      {
+        "id": "peer_a_ev_ebitda",
+        "value": 9.8,
+        "unit": "x",
+        "period": "TTM 2026-09-30",
+        "available_at": "2026-12-24",
+        "kind": "fact",
+        "source": "mock://synthetic-2026-12-v1/peer_a_ev_ebitda/9c7261404d86a35a1e6b5fbaaff06298a0e99d48acae564a1d33c87a3eeb125c",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [],
+        "operator": null,
+        "hash": "8e71ff08542d4be54e925407c02de75fc227a2832645b6f869f856632561bc29"
+      },
+      {
+        "id": "peer_b_ev_ebitda",
+        "value": 11.5,
+        "unit": "x",
+        "period": "TTM 2026-09-30",
+        "available_at": "2026-12-24",
+        "kind": "fact",
+        "source": "mock://synthetic-2026-12-v1/peer_b_ev_ebitda/1dd053550dc7a174ded55b3694850e8dd2bb6bf4b0f96971e1a96487fba7f27b",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [],
+        "operator": null,
+        "hash": "338a237625aa32d80fd52da6461cb92d319bf510a2e7b0ed88efc6b2f106f167"
+      },
+      {
+        "id": "peer_c_ev_ebitda",
+        "value": 12.2,
+        "unit": "x",
+        "period": "TTM 2026-09-30",
+        "available_at": "2026-12-24",
+        "kind": "fact",
+        "source": "mock://synthetic-2026-12-v1/peer_c_ev_ebitda/64c635470500267f5e1c5b5333debddd12286cf2bb63a058fe53013d9953052f",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [],
+        "operator": null,
+        "hash": "45e81c11bb894a8b8626bdda6736e16b06230121cccf6dc0d1c0bd99813ff9fa"
+      },
+      {
+        "id": "market_cap",
+        "value": 8000,
+        "unit": "USD million",
+        "period": "quote × last disclosed shares",
+        "available_at": "2026-12-24",
+        "kind": "computed",
+        "source": "local:engine/market_cap",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [
+          "price",
+          "shares"
+        ],
+        "operator": "market_cap@1.0.0",
+        "hash": "8d8bb360875193b3c6194d1b359dab2d68fa6adde319c25f721f314ef67ccb0c"
+      },
+      {
+        "id": "net_claims",
+        "value": 500,
+        "unit": "USD million",
+        "period": "2026-09-30",
+        "available_at": "2026-11-05",
+        "kind": "computed",
+        "source": "local:engine/net_claims",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [
+          "debt",
+          "cash",
+          "preferred",
+          "nci"
+        ],
+        "operator": "net_claims@1.0.0",
+        "hash": "1f13bedb6e85eb89437fe2548a1b78c39ec9827bebe2980594973f8978646135"
+      },
+      {
+        "id": "ev",
+        "value": 8500,
+        "unit": "USD million",
+        "period": "quote × last disclosed balance sheet",
+        "available_at": "2026-12-24",
+        "kind": "computed",
+        "source": "local:engine/finrobot.calculate_ev",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [
+          "market_cap",
+          "debt",
+          "cash",
+          "preferred",
+          "nci"
+        ],
+        "operator": "finrobot.calculate_ev@1.0.0",
+        "hash": "c727562e82e9181d97eadd9d91412523c34ca087a497da7e463c9aecab8f057e"
+      },
+      {
+        "id": "revenue_growth",
+        "value": 0.1428571428571428,
+        "unit": "ratio",
+        "period": "TTM 2026-09-30",
+        "available_at": "2026-11-05",
+        "kind": "computed",
+        "source": "local:engine/growth",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [
+          "revenue",
+          "revenue_prior"
+        ],
+        "operator": "growth@1.0.0",
+        "hash": "e9ffa58f97f9e86428d5781036f859a5ea9d460e51221051363794d979e9032c"
+      },
+      {
+        "id": "ebitda_margin",
+        "value": 0.19791666666666666,
+        "unit": "ratio",
+        "period": "TTM 2026-09-30",
+        "available_at": "2026-11-05",
+        "kind": "computed",
+        "source": "local:engine/margin",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [
+          "ebitda",
+          "revenue"
+        ],
+        "operator": "margin@1.0.0",
+        "hash": "f53bb61cb231e6c8ddfa30157328d80b45ce39053ec08567b9f49471e07ae05e"
+      },
+      {
+        "id": "net_margin",
+        "value": 0.09791666666666667,
+        "unit": "ratio",
+        "period": "TTM 2026-09-30",
+        "available_at": "2026-11-05",
+        "kind": "computed",
+        "source": "local:engine/margin",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [
+          "net_income",
+          "revenue"
+        ],
+        "operator": "margin@1.0.0",
+        "hash": "58349c6545dd5ca126d1c7396691f3f63530a653bcb4da7d3546bceb002fae5a"
+      },
+      {
+        "id": "ev_ebitda",
+        "value": 8.947368421052632,
+        "unit": "x",
+        "period": "TTM 2026-09-30",
+        "available_at": "2026-12-24",
+        "kind": "computed",
+        "source": "local:engine/multiple",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [
+          "ev",
+          "ebitda"
+        ],
+        "operator": "multiple@1.0.0",
+        "hash": "024bca677177e4c103c5f449b1a26e23159e26e58a1b2181db7f885435c88c1e"
+      },
+      {
+        "id": "return_lookback",
+        "value": 0.06666666666666665,
+        "unit": "ratio",
+        "period": "fixture quote-to-quote (not annualized)",
+        "available_at": "2026-12-24",
+        "kind": "computed",
+        "source": "local:engine/return",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [
+          "price",
+          "previous_price"
+        ],
+        "operator": "return@1.0.0",
+        "hash": "cb95c5a003b34a291880c3246710f7efffa31f40a6df70f39d154141d7f61b9c"
+      },
+      {
+        "id": "risk_free",
+        "value": 0.04,
+        "unit": "ratio",
+        "period": "synthetic analyst scenario; not observed",
+        "available_at": "2026-12-29",
+        "kind": "assumption",
+        "source": "local:mock_assumptions/v1",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [],
+        "operator": null,
+        "hash": "a202f20433ea747858f77b6cdf2298b36c6121c902b570860f7cee980d808752"
+      },
+      {
+        "id": "beta",
+        "value": 1.15,
+        "unit": "x",
+        "period": "synthetic analyst scenario; not observed",
+        "available_at": "2026-12-29",
+        "kind": "assumption",
+        "source": "local:mock_assumptions/v1",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [],
+        "operator": null,
+        "hash": "bc783368d130472337fb50069cb2f4ecaea618f326d4967d583b326acafd8f59"
+      },
+      {
+        "id": "erp",
+        "value": 0.05,
+        "unit": "ratio",
+        "period": "synthetic analyst scenario; not observed",
+        "available_at": "2026-12-29",
+        "kind": "assumption",
+        "source": "local:mock_assumptions/v1",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [],
+        "operator": null,
+        "hash": "226735f7ce95f3748b2d785b7e56df1bce8395175de289025dca3bef4f687d93"
+      },
+      {
+        "id": "cost_debt",
+        "value": 0.055,
+        "unit": "ratio",
+        "period": "synthetic analyst scenario; not observed",
+        "available_at": "2026-12-29",
+        "kind": "assumption",
+        "source": "local:mock_assumptions/v1",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [],
+        "operator": null,
+        "hash": "9f4ff59a70ec6408ffd5ce6f360f77304fe4fd26d5364977b2cbbc69a530b3bf"
+      },
+      {
+        "id": "tax",
+        "value": 0.21,
+        "unit": "ratio",
+        "period": "synthetic analyst scenario; not observed",
+        "available_at": "2026-12-29",
+        "kind": "assumption",
+        "source": "local:mock_assumptions/v1",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [],
+        "operator": null,
+        "hash": "f97d7498b4842093c363bc87a1c381ae8bced98af64e7a7136e8298a1f22bd57"
+      },
+      {
+        "id": "debt_ratio",
+        "value": 0.15,
+        "unit": "ratio",
+        "period": "synthetic analyst scenario; not observed",
+        "available_at": "2026-12-29",
+        "kind": "assumption",
+        "source": "local:mock_assumptions/v1",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [],
+        "operator": null,
+        "hash": "dda72205156409d865c94c9550061d6b32d9adbb9fb4d65f7a18b532e9ecba6e"
+      },
+      {
+        "id": "tg",
+        "value": 0.025,
+        "unit": "ratio",
+        "period": "synthetic analyst scenario; not observed",
+        "available_at": "2026-12-29",
+        "kind": "assumption",
+        "source": "local:mock_assumptions/v1",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [],
+        "operator": null,
+        "hash": "05cd16881caf22b3d3a977739642a7eef462aa2e1e4e660978651f0e02cdfe57"
+      },
+      {
+        "id": "growth_base",
+        "value": 0.09,
+        "unit": "ratio",
+        "period": "synthetic analyst scenario; not observed",
+        "available_at": "2026-12-29",
+        "kind": "assumption",
+        "source": "local:mock_assumptions/v1",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [],
+        "operator": null,
+        "hash": "d52261c5014e7369799a62691d04b7caf1e391d2e07416cc3995609b45289112"
+      },
+      {
+        "id": "growth_bear",
+        "value": 0.03,
+        "unit": "ratio",
+        "period": "synthetic analyst scenario; not observed",
+        "available_at": "2026-12-29",
+        "kind": "assumption",
+        "source": "local:mock_assumptions/v1",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [],
+        "operator": null,
+        "hash": "de90284d36a43dc0b5c7108d7fb2daf7dad3e95b35d1b80d365231e515320cc7"
+      },
+      {
+        "id": "growth_bull",
+        "value": 0.15,
+        "unit": "ratio",
+        "period": "synthetic analyst scenario; not observed",
+        "available_at": "2026-12-29",
+        "kind": "assumption",
+        "source": "local:mock_assumptions/v1",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [],
+        "operator": null,
+        "hash": "4527119b18938417dbe8666bd7a397b2324f194a6f953e012e300ea62b72b66f"
+      },
+      {
+        "id": "prob_bear",
+        "value": 0.25,
+        "unit": "ratio",
+        "period": "synthetic analyst scenario; not observed",
+        "available_at": "2026-12-29",
+        "kind": "assumption",
+        "source": "local:mock_assumptions/v1",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [],
+        "operator": null,
+        "hash": "d9013c5f49222bd57ae4dd27c9881ad48f1d846ab64b5a3f61ee036dff01c916"
+      },
+      {
+        "id": "prob_base",
+        "value": 0.5,
+        "unit": "ratio",
+        "period": "synthetic analyst scenario; not observed",
+        "available_at": "2026-12-29",
+        "kind": "assumption",
+        "source": "local:mock_assumptions/v1",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [],
+        "operator": null,
+        "hash": "eb02ba36c6f1fc48ede001de2bff7aa92ce33391a74e5c8117dcc04250553885"
+      },
+      {
+        "id": "prob_bull",
+        "value": 0.25,
+        "unit": "ratio",
+        "period": "synthetic analyst scenario; not observed",
+        "available_at": "2026-12-29",
+        "kind": "assumption",
+        "source": "local:mock_assumptions/v1",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [],
+        "operator": null,
+        "hash": "1f8e4048478f0ed66d4102b679252cba75d3827f10f562564776d15852ca9ded"
+      },
+      {
+        "id": "wacc_delta",
+        "value": 0.01,
+        "unit": "ratio",
+        "period": "synthetic analyst scenario; not observed",
+        "available_at": "2026-12-29",
+        "kind": "assumption",
+        "source": "local:mock_assumptions/v1",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [],
+        "operator": null,
+        "hash": "9c5aae613a0c44df9b14f053fc501561b2b0ef3b5beb57992345e6d2009c42ce"
+      },
+      {
+        "id": "tg_delta",
+        "value": 0.005,
+        "unit": "ratio",
+        "period": "synthetic analyst scenario; not observed",
+        "available_at": "2026-12-29",
+        "kind": "assumption",
+        "source": "local:mock_assumptions/v1",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [],
+        "operator": null,
+        "hash": "dc491c70776a5e3be4620c7ebb5006b3e76ea60673e6f22e3e39ff04fbb5697c"
+      },
+      {
+        "id": "years",
+        "value": 5,
+        "unit": "years",
+        "period": "explicit projection horizon",
+        "available_at": "2026-12-29",
+        "kind": "assumption",
+        "source": "local:mock_assumptions/v1",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [],
+        "operator": null,
+        "hash": "5f01e5779a23ade2d0c0d6ab0d407548a4ae6ddc1ce68ae0f210c2d8b96fc556"
+      },
+      {
+        "id": "divergence_limit",
+        "value": 2,
+        "unit": "x",
+        "period": "prototype cross-method disagreement gate",
+        "available_at": "2026-12-29",
+        "kind": "assumption",
+        "source": "local:mock_assumptions/v1",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [],
+        "operator": null,
+        "hash": "d6df76a71e210d654cb7a37b8382bbded5e2c93804cd41a01e52e282e1f1b47b"
+      },
+      {
+        "id": "tc_share_warning",
+        "value": 0.8,
+        "unit": "ratio",
+        "period": "prototype terminal-value concentration warning",
+        "available_at": "2026-12-29",
+        "kind": "assumption",
+        "source": "local:mock_assumptions/v1",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [],
+        "operator": null,
+        "hash": "c9a249b20c295007fef45d40061cc6ab61c3914d6b289b46e292fca7a46bfb28"
+      },
+      {
+        "id": "cost_equity",
+        "value": 0.0975,
+        "unit": "ratio",
+        "period": "CAPM assumption",
+        "available_at": "2026-12-29",
+        "kind": "computed",
+        "source": "local:engine/finrobot.calculate_wacc",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [
+          "risk_free",
+          "beta",
+          "erp"
+        ],
+        "operator": "finrobot.calculate_wacc@1.0.0",
+        "hash": "fa9e1ef755c30cec2bb2cb1aa466d585689e064ceaaf35ee8b87816fd52c662f"
+      },
+      {
+        "id": "wacc",
+        "value": 0.0893925,
+        "unit": "ratio",
+        "period": "discount rate assumption",
+        "available_at": "2026-12-29",
+        "kind": "computed",
+        "source": "local:engine/finrobot.calculate_wacc",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [
+          "risk_free",
+          "beta",
+          "erp",
+          "cost_debt",
+          "tax",
+          "debt_ratio"
+        ],
+        "operator": "finrobot.calculate_wacc@1.0.0",
+        "hash": "438be0caca059b27091bd200cc5de09369c823f2f1573ae97f997fd67b78b840"
+      },
+      {
+        "id": "dcf_bear_detail",
+        "value": {
+          "cashflows_usd_m": [
+            545.9,
+            562.2769999999999,
+            579.14531,
+            596.5196693,
+            614.4152593790001
+          ],
+          "pv_explicit_usd_m": 2246.8206791155917,
+          "pv_terminal_usd_m": 6374.243749909336,
+          "enterprise_value_usd_m": 8621.064429024927,
+          "equity_value_usd_m": 8121.064429024927,
+          "price": 81.21064429024928
+        },
+        "unit": "structured USD million and USD/share",
+        "period": "5-year FCFF model",
+        "available_at": "2026-12-29",
+        "kind": "computed",
+        "source": "local:engine/dcf",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [
+          "fcff",
+          "growth_bear",
+          "wacc",
+          "tg",
+          "net_claims",
+          "shares",
+          "years"
+        ],
+        "operator": "dcf@1.0.0",
+        "hash": "f77f2a0eb4176d619139a3d77af8eb8bc6f74990eab17f13ac16bb2092a5298a"
+      },
+      {
+        "id": "dcf_bear",
+        "value": 81.21064429024928,
+        "unit": "USD/share",
+        "period": "as-of intrinsic valuation",
+        "available_at": "2026-12-29",
+        "kind": "computed",
+        "source": "local:engine/select.price",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [
+          "dcf_bear_detail"
+        ],
+        "operator": "select.price@1.0.0",
+        "hash": "493972a7750c26206f2d928d4aeac04a81c9940de1870ae15dae0ef28b843fc7"
+      },
+      {
+        "id": "dcf_base_detail",
+        "value": {
+          "cashflows_usd_m": [
+            577.7,
+            629.6930000000001,
+            686.3653700000001,
+            748.1382533000002,
+            815.4706960970002
+          ],
+          "pv_explicit_usd_m": 2654.4366171889446,
+          "pv_terminal_usd_m": 8460.09097020838,
+          "enterprise_value_usd_m": 11114.527587397326,
+          "equity_value_usd_m": 10614.527587397326,
+          "price": 106.14527587397326
+        },
+        "unit": "structured USD million and USD/share",
+        "period": "5-year FCFF model",
+        "available_at": "2026-12-29",
+        "kind": "computed",
+        "source": "local:engine/dcf",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [
+          "fcff",
+          "growth_base",
+          "wacc",
+          "tg",
+          "net_claims",
+          "shares",
+          "years"
+        ],
+        "operator": "dcf@1.0.0",
+        "hash": "f3eeb2406bef40692beba6c4ae9f4da2acd3c7da00afd16be8a74c0c54c164b9"
+      },
+      {
+        "id": "dcf_base",
+        "value": 106.14527587397326,
+        "unit": "USD/share",
+        "period": "as-of intrinsic valuation",
+        "available_at": "2026-12-29",
+        "kind": "computed",
+        "source": "local:engine/select.price",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [
+          "dcf_base_detail"
+        ],
+        "operator": "select.price@1.0.0",
+        "hash": "d1f3fcea34a41752932ae1b4d79a3281018809c879814ab4fa68fb0b77303826"
+      },
+      {
+        "id": "dcf_bull_detail",
+        "value": {
+          "cashflows_usd_m": [
+            609.5,
+            700.9249999999998,
+            806.0637499999999,
+            926.9733124999997,
+            1066.0193093749997
+          ],
+          "pv_explicit_usd_m": 3126.500510774052,
+          "pv_terminal_usd_m": 11059.404557976224,
+          "enterprise_value_usd_m": 14185.905068750277,
+          "equity_value_usd_m": 13685.905068750277,
+          "price": 136.85905068750276
+        },
+        "unit": "structured USD million and USD/share",
+        "period": "5-year FCFF model",
+        "available_at": "2026-12-29",
+        "kind": "computed",
+        "source": "local:engine/dcf",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [
+          "fcff",
+          "growth_bull",
+          "wacc",
+          "tg",
+          "net_claims",
+          "shares",
+          "years"
+        ],
+        "operator": "dcf@1.0.0",
+        "hash": "0c56e116268f9e3f79f980c8dca0e080000fcd5f63381d943ea57fc60831db04"
+      },
+      {
+        "id": "dcf_bull",
+        "value": 136.85905068750276,
+        "unit": "USD/share",
+        "period": "as-of intrinsic valuation",
+        "available_at": "2026-12-29",
+        "kind": "computed",
+        "source": "local:engine/select.price",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [
+          "dcf_bull_detail"
+        ],
+        "operator": "select.price@1.0.0",
+        "hash": "9f035854dc7329fd3e2c9302f140dd05ac5a26b52c1c5bbf4e8db352642a3b26"
+      },
+      {
+        "id": "terminal_share",
+        "value": 0.7611741393130564,
+        "unit": "ratio",
+        "period": "base DCF",
+        "available_at": "2026-12-29",
+        "kind": "computed",
+        "source": "local:engine/terminal_share",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [
+          "dcf_base_detail"
+        ],
+        "operator": "terminal_share@1.0.0",
+        "hash": "a24bcf09e5798bb02c08df623f720d181929fd953a3bf16bc8e245488ebf7533"
+      },
+      {
+        "id": "peer_median",
+        "value": 11.5,
+        "unit": "x",
+        "period": "TTM 2026-09-30",
+        "available_at": "2026-12-24",
+        "kind": "computed",
+        "source": "local:engine/peer_median",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [
+          "peer_a_ev_ebitda",
+          "peer_b_ev_ebitda",
+          "peer_c_ev_ebitda"
+        ],
+        "operator": "peer_median@1.0.0",
+        "hash": "d2f1721cbcbce767d5ad333eb963f202f01c69933b870333c6903a4f9aa330cc"
+      },
+      {
+        "id": "comps_price",
+        "value": 104.25,
+        "unit": "USD/share",
+        "period": "as-of relative valuation",
+        "available_at": "2026-12-24",
+        "kind": "computed",
+        "source": "local:engine/comps",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [
+          "peer_median",
+          "ebitda",
+          "net_claims",
+          "shares"
+        ],
+        "operator": "comps@1.0.0",
+        "hash": "925c44c09377329018f17f2ce84829df1e2f7914eeb25a71033e962989b561bf"
+      },
+      {
+        "id": "method_divergence",
+        "value": 1.018180104306698,
+        "unit": "x",
+        "period": "base DCF vs comps",
+        "available_at": "2026-12-29",
+        "kind": "computed",
+        "source": "local:engine/divergence",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [
+          "dcf_base",
+          "comps_price"
+        ],
+        "operator": "divergence@1.0.0",
+        "hash": "d5d68f047884f56610176472d83787ddfacfe785323b357014201e94984bb50c"
+      },
+      {
+        "id": "valuation_range",
+        "value": [
+          81.21064429024928,
+          136.85905068750276
+        ],
+        "unit": "USD/share",
+        "period": "scenario + comparable range",
+        "available_at": "2026-12-29",
+        "kind": "computed",
+        "source": "local:engine/range",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [
+          "dcf_bear",
+          "dcf_bull",
+          "comps_price"
+        ],
+        "operator": "range@1.0.0",
+        "hash": "06394a9bab130c87ca696e207f02164b04172ab0b3f8c13520e9e445235cf91f"
+      },
+      {
+        "id": "valuation_mid",
+        "value": 105.19763793698664,
+        "unit": "USD/share",
+        "period": "equal-weight illustrative midpoint",
+        "available_at": "2026-12-29",
+        "kind": "computed",
+        "source": "local:engine/midpoint",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [
+          "dcf_base",
+          "comps_price",
+          "method_divergence",
+          "divergence_limit"
+        ],
+        "operator": "midpoint@1.0.0",
+        "hash": "afff08b1ea44636c11e0c00f79a487359214a221916fc9d85d91f72f4ee4ef5d"
+      },
+      {
+        "id": "sensitivity",
+        "value": {
+          "wacc": [
+            0.0793925,
+            0.0893925,
+            0.0993925
+          ],
+          "terminal_growth": [
+            0.02,
+            0.025,
+            0.030000000000000002
+          ],
+          "prices": [
+            [
+              117.87442513009927,
+              127.17243820249962,
+              138.35292595676475
+            ],
+            [
+              99.66649906635612,
+              106.14527587397326,
+              113.71489358029261
+            ],
+            [
+              86.06116810080657,
+              90.78678654219435,
+              96.1934034259769
+            ]
+          ]
+        },
+        "unit": "USD/share",
+        "period": "base FCFF, row WACC, column terminal growth",
+        "available_at": "2026-12-29",
+        "kind": "computed",
+        "source": "local:engine/sensitivity",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [
+          "fcff",
+          "growth_base",
+          "wacc",
+          "tg",
+          "net_claims",
+          "shares",
+          "years",
+          "wacc_delta",
+          "tg_delta"
+        ],
+        "operator": "sensitivity@1.0.0",
+        "hash": "7d305fce22dabf7b67b56bf783f05e17ac1383e2359055e0ba637a9bd5e8ac99"
+      },
+      {
+        "id": "scenario_weighted_value",
+        "value": 107.59006168142464,
+        "unit": "USD/share",
+        "period": "weighted intrinsic scenario, not expected trading return",
+        "available_at": "2026-12-29",
+        "kind": "computed",
+        "source": "local:engine/scenario_weighted",
+        "source_license": "synthetic; prototype use only",
+        "inputs": [
+          "prob_bear",
+          "prob_base",
+          "prob_bull",
+          "dcf_bear",
+          "dcf_base",
+          "dcf_bull"
+        ],
+        "operator": "scenario_weighted@1.0.0",
+        "hash": "0dc703183a80ad5f5c6c903b8f00a6d6a99ec501d3c721a56f7a3c00d6b80b8d"
+      }
+    ],
+    "sections": [
+      {
+        "id": "summary",
+        "title": "研究摘要",
+        "text": "模拟数据不可用于真实投资；仅比较假设。",
+        "evidence_ids": [
+          "price",
+          "valuation_range",
+          "valuation_mid"
+        ],
+        "claims": [
+          {
+            "role": "data",
+            "text": "模拟事实快照已锁定；报价与财报披露口径不同。",
+            "evidence_ids": [
+              "price",
+              "revenue",
+              "shares"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "company",
+        "title": "公司与业务",
+        "text": "Demo Cloud Systems (fictional)",
+        "evidence_ids": [
+          "revenue",
+          "shares"
+        ],
+        "claims": []
+      },
+      {
+        "id": "financials",
+        "title": "财务表现",
+        "text": "模拟财务指标",
+        "evidence_ids": [
+          "revenue",
+          "revenue_prior",
+          "revenue_growth",
+          "ebitda",
+          "ebitda_margin",
+          "net_income",
+          "net_margin",
+          "fcff"
+        ],
+        "claims": [
+          {
+            "role": "analysis",
+            "text": "基于模拟财报分析收入变化、盈利与现金流。",
+            "evidence_ids": [
+              "revenue",
+              "revenue_growth",
+              "ebitda_margin",
+              "net_margin",
+              "fcff"
+            ]
+          },
+          {
+            "role": "analysis",
+            "text": "该模拟催化事件的预期日期须跟踪，不代表确定发生。",
+            "evidence_ids": [
+              "catalyst",
+              "catalyst_date"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "valuation",
+        "title": "估值与敏感性",
+        "text": "情景估值不是目标价。",
+        "evidence_ids": [
+          "market_cap",
+          "ev",
+          "net_claims",
+          "cost_equity",
+          "wacc",
+          "tg",
+          "years",
+          "dcf_base_detail",
+          "dcf_bear",
+          "dcf_base",
+          "dcf_bull",
+          "comps_price",
+          "method_divergence",
+          "valuation_range",
+          "terminal_share",
+          "sensitivity"
+        ],
+        "claims": [
+          {
+            "role": "modeling",
+            "text": "自由现金流模型依赖折现率与长期增长假设，结果须与可比估值交叉验证。",
+            "evidence_ids": [
+              "wacc",
+              "tg",
+              "growth_base",
+              "dcf_base",
+              "comps_price",
+              "valuation_range",
+              "sensitivity"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "news",
+        "title": "事件与催化剂",
+        "text": "模拟催化事件，非新闻源。",
+        "evidence_ids": [
+          "catalyst",
+          "catalyst_date"
+        ],
+        "claims": []
+      },
+      {
+        "id": "technical",
+        "title": "技术与趋势",
+        "text": "非复权模拟报价变化，不能视为技术因子回测。",
+        "evidence_ids": [
+          "price",
+          "previous_price",
+          "return_lookback"
+        ],
+        "claims": []
+      },
+      {
+        "id": "peers",
+        "title": "竞争与可比公司",
+        "text": "同业样本为人工构造。",
+        "evidence_ids": [
+          "ev_ebitda",
+          "peer_a_ev_ebitda",
+          "peer_b_ev_ebitda",
+          "peer_c_ev_ebitda",
+          "peer_median"
+        ],
+        "claims": []
+      },
+      {
+        "id": "bull",
+        "title": "多头论证",
+        "text": "条件性论证",
+        "evidence_ids": [
+          "growth_bull",
+          "dcf_bull"
+        ],
+        "claims": [
+          {
+            "role": "bull",
+            "text": "若收入与盈利持续改善，现金流扩张可支撑较高内在价值；该条件尚待验证。",
+            "evidence_ids": [
+              "revenue_growth",
+              "ebitda_margin",
+              "growth_bull",
+              "dcf_bull"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bear",
+        "title": "空头论证",
+        "text": "反证与不确定性",
+        "evidence_ids": [
+          "growth_bear",
+          "dcf_bear",
+          "terminal_share"
+        ],
+        "claims": [
+          {
+            "role": "bear",
+            "text": "低增长情景及终值集中会放大模型对假设的依赖，盈利承压可削弱估值。",
+            "evidence_ids": [
+              "growth_bear",
+              "dcf_bear",
+              "terminal_share",
+              "wacc"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "committee",
+        "title": "投委会与反证",
+        "text": "模拟数据不可用于真实投资；仅比较假设。",
+        "evidence_ids": [
+          "growth_base",
+          "wacc",
+          "tg",
+          "terminal_share",
+          "growth_bear",
+          "dcf_bear",
+          "comps_price"
+        ],
+        "claims": [
+          {
+            "role": "judge",
+            "text": "若现金流增速或折现率假设失效，应重做估值而不是自动交易。",
+            "evidence_ids": [
+              "growth_base",
+              "wacc",
+              "tg",
+              "terminal_share",
+              "growth_bear",
+              "dcf_bear",
+              "comps_price"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "forecast",
+        "title": "预测情景（未校准）",
+        "text": "人工情景权重；非时序预测、非校准概率。",
+        "evidence_ids": [
+          "prob_bear",
+          "prob_base",
+          "prob_bull",
+          "dcf_bear",
+          "dcf_base",
+          "dcf_bull",
+          "scenario_weighted_value"
+        ],
+        "claims": [
+          {
+            "role": "report",
+            "text": "情景权重为人为输入，不能视为经过历史校准的市场概率。",
+            "evidence_ids": [
+              "prob_bear",
+              "prob_base",
+              "prob_bull",
+              "scenario_weighted_value"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tracking",
+        "title": "持仓与论点追踪",
+        "text": "监控模拟事件与现金流假设；持仓另由只读诊断接口处理。",
+        "evidence_ids": [
+          "catalyst_date",
+          "fcff",
+          "growth_base"
+        ],
+        "claims": []
+      },
+      {
+        "id": "limitations",
+        "title": "数据限制及声明",
+        "text": "无真实数据、新闻、宏观、机构资金、ETF、交易账户或交易执行。",
+        "evidence_ids": [],
+        "claims": []
+      }
+    ],
+    "committee": {
+      "status": "RESEARCH_ONLY",
+      "direction": "ABSTAIN",
+      "reason": "模拟数据不可用于真实投资；仅比较假设。",
+      "swing_factors": [
+        "growth_base",
+        "wacc",
+        "tg",
+        "terminal_share"
+      ],
+      "counterevidence": [
+        "growth_bear",
+        "dcf_bear",
+        "comps_price"
+      ],
+      "execution_allowed": false
+    },
+    "forecast": {
+      "kind": "uncalibrated_intrinsic_scenarios",
+      "probabilities_are_assumptions": true,
+      "horizon_end": null,
+      "scenario_evidence_ids": [
+        "dcf_bear",
+        "dcf_base",
+        "dcf_bull",
+        "prob_bear",
+        "prob_base",
+        "prob_bull"
+      ],
+      "settlement": null
+    },
+    "warnings": [
+      "Synthetic data; not market data or investment advice.",
+      "No calibrated forecast, price prediction or trading recommendation."
+    ],
+    "missing_data": [
+      "real_price",
+      "actual_news",
+      "ownership",
+      "macro",
+      "fund_flows",
+      "calibrated_forecast",
+      "ETF_NAV",
+      "adjusted_history"
+    ],
+    "audit": {
+      "status": "PASS_MOCK",
+      "events": [
+        {
+          "sequence": 0,
+          "stage": "DATA_READY",
+          "payload": {
+            "snapshot_id": "61c053c0125fa4db0898d6fd1e41c117d2ae5a515986579efa7871c4675e1cc1",
+            "skill_registry_hash": "c2befa874046c09bd4098b080608268ce218a603db37798f9602767dc2a6dcfb",
+            "skills": [
+              "research.snapshot"
+            ]
+          },
+          "previous_hash": "GENESIS",
+          "hash": "b3444870ee9f0912a869899e3f7bd2de2e2aa2100c29b737c30687349e16b3a4"
+        },
+        {
+          "sequence": 1,
+          "stage": "COMPUTED",
+          "payload": {
+            "evidence_hash": "7eae4d13597c2a7a564ae6c1440be28aa64fdfa87303752b19c29f2b30c5bf7a",
+            "skills": [
+              "research.financial_analysis",
+              "research.valuation_dcf"
+            ]
+          },
+          "previous_hash": "b3444870ee9f0912a869899e3f7bd2de2e2aa2100c29b737c30687349e16b3a4",
+          "hash": "cfdb2d16892aa0158a47c3d0b04d05793f8079192f1adb6f625ec274b3f9639d"
+        },
+        {
+          "sequence": 2,
+          "stage": "AGENT_COMPLETED",
+          "payload": {
+            "role": "data",
+            "mode": "rule-agent-v1",
+            "upstream_reference_hash": "2829e0321a57e75dbb98da9794d638990ae6c267bbbe8db2bce8d9a127d6ec4a",
+            "output_hash": "6717160480970844cc259ab053edbf692a73dda72cb80aea1e82c9003ad8b7e6"
+          },
+          "previous_hash": "cfdb2d16892aa0158a47c3d0b04d05793f8079192f1adb6f625ec274b3f9639d",
+          "hash": "4424e7bed2497c1d1628a6312694303a71b660921799d4bb9e1955b41c3141e3"
+        },
+        {
+          "sequence": 3,
+          "stage": "AGENT_COMPLETED",
+          "payload": {
+            "role": "analysis",
+            "mode": "rule-agent-v1",
+            "upstream_reference_hash": "062035b30a182799b2682c796069685f048afc3bc20a4541c7a8c58cb247079c",
+            "output_hash": "8ec135fdedb2063c566024ee5462095f458157bb81056a27eb16b659a45fa8bf"
+          },
+          "previous_hash": "4424e7bed2497c1d1628a6312694303a71b660921799d4bb9e1955b41c3141e3",
+          "hash": "51b33433d1cd639a791e539e8b3f818ba443ce13809662ad90f0aaff5c0d00d8"
+        },
+        {
+          "sequence": 4,
+          "stage": "AGENT_COMPLETED",
+          "payload": {
+            "role": "modeling",
+            "mode": "rule-agent-v1",
+            "upstream_reference_hash": "e84ab05a30b4f19edaf9748d82ffa6305f984cf5e5be26bb51d81e14d941c5bc",
+            "output_hash": "026649a9d6e9952a41989da3c5b92271f4495df6052b76c82e2cc87e45915d1d"
+          },
+          "previous_hash": "51b33433d1cd639a791e539e8b3f818ba443ce13809662ad90f0aaff5c0d00d8",
+          "hash": "4dedd06cc6d820fb97289c32eb94c39e4c2e5a8b9e4cc1c1003d5a3c39defea7"
+        },
+        {
+          "sequence": 5,
+          "stage": "AGENT_COMPLETED",
+          "payload": {
+            "role": "bull",
+            "mode": "rule-agent-v1",
+            "upstream_reference_hash": "46bc0554e37fea5925e6385b6c4a8cf67be3e2d05645f1351f8bb15b7d4aa9d5",
+            "output_hash": "d1c5c6e617a337a8fc81eaba58fa60facb507b0446c6d80c666d9d45f71c0c7f"
+          },
+          "previous_hash": "4dedd06cc6d820fb97289c32eb94c39e4c2e5a8b9e4cc1c1003d5a3c39defea7",
+          "hash": "e7585ca6aca415d20632faeca8829014450e39b9e14d5518583ddda10bf5a24e"
+        },
+        {
+          "sequence": 6,
+          "stage": "AGENT_COMPLETED",
+          "payload": {
+            "role": "bear",
+            "mode": "rule-agent-v1",
+            "upstream_reference_hash": "59abc7d2ee7f4f66105a82244faf6d7d366f64124651383626f926f1bb88dd97",
+            "output_hash": "4e89dc2c69080e3258e2630d7c2f6e34eff594013966ef6e87f2405f9507e886"
+          },
+          "previous_hash": "e7585ca6aca415d20632faeca8829014450e39b9e14d5518583ddda10bf5a24e",
+          "hash": "71716dcd4c0bd2615c9aec2774f919f945fd7eed69ca3562869e63e42e9b8194"
+        },
+        {
+          "sequence": 7,
+          "stage": "AGENT_COMPLETED",
+          "payload": {
+            "role": "report",
+            "mode": "rule-agent-v1",
+            "upstream_reference_hash": "0bd30a8bb6ed3c607376c82ad19b1a39faa660b4138348e0232188d58f247703",
+            "output_hash": "b884fa6118451192d694578335748f4fcef9e80d077ec5ec780147ceb0cd1afa"
+          },
+          "previous_hash": "71716dcd4c0bd2615c9aec2774f919f945fd7eed69ca3562869e63e42e9b8194",
+          "hash": "2e1f1be2a912906404b2e7738ee01091c90affe25ed3496857ea3bc2f4110135"
+        },
+        {
+          "sequence": 8,
+          "stage": "VALIDATED",
+          "payload": {
+            "claims_hash": "c57d2457d2ad03d972682aae322d4e346cb73f3ba45f86bcaeeb5f7a29f3c521",
+            "status": "PASS",
+            "warnings": [
+              "Synthetic data; not market data or investment advice.",
+              "No calibrated forecast, price prediction or trading recommendation."
+            ]
+          },
+          "previous_hash": "2e1f1be2a912906404b2e7738ee01091c90affe25ed3496857ea3bc2f4110135",
+          "hash": "f14830a79b43e4cb45d381c1492fbcf2864d1228040c9aa67b55f8f726ae5267"
+        },
+        {
+          "sequence": 9,
+          "stage": "PUBLISHED_MOCK",
+          "payload": {
+            "sections_hash": "97c30b2b5e43f789c005d97150e968742749b996ddc4748abb278810bce18e4b",
+            "execution_allowed": false
+          },
+          "previous_hash": "f14830a79b43e4cb45d381c1492fbcf2864d1228040c9aa67b55f8f726ae5267",
+          "hash": "4e4c694562b25b397c4f996b479cbf8e388b870465d519bd577783f41d9cf915"
+        }
+      ],
+      "head_hash": "4e4c694562b25b397c4f996b479cbf8e388b870465d519bd577783f41d9cf915"
+    },
+    "artifact_hash": "7a973ad8b6018a3e83c39853bc720de93d10bc2fec5fc3a09d9118469bb23bab"
+  },
+  "compute_receipts": [
+    {
+      "receipt_id": "market_cap",
+      "formula_id": "market_cap@1.0.0",
+      "version": "1.0.0",
+      "code_sha": "bf18c8b457df233a769f789d3175a16c8aa9c7092ef1398d211b8d7e3292b06c",
+      "input_hash": "ee7a30a37c9298673681fae7301ef0ac8ba22942fb96c9baad27ae9068d881c9",
+      "inputs": [
+        "price",
+        "shares"
+      ],
+      "output": 8000,
+      "unit": "USD million",
+      "status": "OK",
+      "warnings": []
+    },
+    {
+      "receipt_id": "net_claims",
+      "formula_id": "net_claims@1.0.0",
+      "version": "1.0.0",
+      "code_sha": "bf18c8b457df233a769f789d3175a16c8aa9c7092ef1398d211b8d7e3292b06c",
+      "input_hash": "c328a64f7116e7c6f12895af33ef0fff7f7dce1cb443162fd590fa4a9487955c",
+      "inputs": [
+        "debt",
+        "cash",
+        "preferred",
+        "nci"
+      ],
+      "output": 500,
+      "unit": "USD million",
+      "status": "OK",
+      "warnings": []
+    },
+    {
+      "receipt_id": "ev",
+      "formula_id": "finrobot.calculate_ev@1.0.0",
+      "version": "1.0.0",
+      "code_sha": "bf18c8b457df233a769f789d3175a16c8aa9c7092ef1398d211b8d7e3292b06c",
+      "input_hash": "3e093389641af9dd422ec3dc9a13ebe898be059ad0bc4a9b95e0af3b38d32142",
+      "inputs": [
+        "market_cap",
+        "debt",
+        "cash",
+        "preferred",
+        "nci"
+      ],
+      "output": 8500,
+      "unit": "USD million",
+      "status": "OK",
+      "warnings": []
+    },
+    {
+      "receipt_id": "revenue_growth",
+      "formula_id": "growth@1.0.0",
+      "version": "1.0.0",
+      "code_sha": "bf18c8b457df233a769f789d3175a16c8aa9c7092ef1398d211b8d7e3292b06c",
+      "input_hash": "662e4bf069ebf4a1efce97ff643daa10118ec1f579114393bf618e46aab3b20c",
+      "inputs": [
+        "revenue",
+        "revenue_prior"
+      ],
+      "output": 0.1428571428571428,
+      "unit": "ratio",
+      "status": "OK",
+      "warnings": []
+    },
+    {
+      "receipt_id": "ebitda_margin",
+      "formula_id": "margin@1.0.0",
+      "version": "1.0.0",
+      "code_sha": "bf18c8b457df233a769f789d3175a16c8aa9c7092ef1398d211b8d7e3292b06c",
+      "input_hash": "2fe31748fb4c3b9559bf478b20692af2aa3678abe09ca12d825de09b030df50e",
+      "inputs": [
+        "ebitda",
+        "revenue"
+      ],
+      "output": 0.19791666666666666,
+      "unit": "ratio",
+      "status": "OK",
+      "warnings": []
+    },
+    {
+      "receipt_id": "net_margin",
+      "formula_id": "margin@1.0.0",
+      "version": "1.0.0",
+      "code_sha": "bf18c8b457df233a769f789d3175a16c8aa9c7092ef1398d211b8d7e3292b06c",
+      "input_hash": "afe193d694ce379f340a38306b1911635db7836c176e7cb17e5ec2c7834b615a",
+      "inputs": [
+        "net_income",
+        "revenue"
+      ],
+      "output": 0.09791666666666667,
+      "unit": "ratio",
+      "status": "OK",
+      "warnings": []
+    },
+    {
+      "receipt_id": "ev_ebitda",
+      "formula_id": "multiple@1.0.0",
+      "version": "1.0.0",
+      "code_sha": "bf18c8b457df233a769f789d3175a16c8aa9c7092ef1398d211b8d7e3292b06c",
+      "input_hash": "c46ee0baeb4f88a1b842eaaeb74988cc69b39111848d702db816abee158295e3",
+      "inputs": [
+        "ev",
+        "ebitda"
+      ],
+      "output": 8.947368421052632,
+      "unit": "x",
+      "status": "OK",
+      "warnings": []
+    },
+    {
+      "receipt_id": "return_lookback",
+      "formula_id": "return@1.0.0",
+      "version": "1.0.0",
+      "code_sha": "bf18c8b457df233a769f789d3175a16c8aa9c7092ef1398d211b8d7e3292b06c",
+      "input_hash": "a4d9730a1642fe8e8aa328d467f61b55ddb00e13a3aa92e11a6d0dd345b59067",
+      "inputs": [
+        "price",
+        "previous_price"
+      ],
+      "output": 0.06666666666666665,
+      "unit": "ratio",
+      "status": "OK",
+      "warnings": []
+    },
+    {
+      "receipt_id": "cost_equity",
+      "formula_id": "finrobot.calculate_wacc@1.0.0",
+      "version": "1.0.0",
+      "code_sha": "bf18c8b457df233a769f789d3175a16c8aa9c7092ef1398d211b8d7e3292b06c",
+      "input_hash": "5fb3d6dbb137b0f9d081c792ba121254022b7058eb4dfbe4b82d08c7c40c415c",
+      "inputs": [
+        "risk_free",
+        "beta",
+        "erp"
+      ],
+      "output": 0.0975,
+      "unit": "ratio",
+      "status": "OK",
+      "warnings": []
+    },
+    {
+      "receipt_id": "wacc",
+      "formula_id": "finrobot.calculate_wacc@1.0.0",
+      "version": "1.0.0",
+      "code_sha": "bf18c8b457df233a769f789d3175a16c8aa9c7092ef1398d211b8d7e3292b06c",
+      "input_hash": "da255d64bce0e594bd9a36fef913de0bfa9dc959ff7da6b8d6902f7ded7871c2",
+      "inputs": [
+        "risk_free",
+        "beta",
+        "erp",
+        "cost_debt",
+        "tax",
+        "debt_ratio"
+      ],
+      "output": 0.0893925,
+      "unit": "ratio",
+      "status": "OK",
+      "warnings": []
+    },
+    {
+      "receipt_id": "dcf_bear_detail",
+      "formula_id": "dcf@1.0.0",
+      "version": "1.0.0",
+      "code_sha": "bf18c8b457df233a769f789d3175a16c8aa9c7092ef1398d211b8d7e3292b06c",
+      "input_hash": "184271bdf23cd6821c90604143dd7a83f8fc59dfed9472fea7cca4a4e9d217f1",
+      "inputs": [
+        "fcff",
+        "growth_bear",
+        "wacc",
+        "tg",
+        "net_claims",
+        "shares",
+        "years"
+      ],
+      "output": {
+        "cashflows_usd_m": [
+          545.9,
+          562.2769999999999,
+          579.14531,
+          596.5196693,
+          614.4152593790001
+        ],
+        "pv_explicit_usd_m": 2246.8206791155917,
+        "pv_terminal_usd_m": 6374.243749909336,
+        "enterprise_value_usd_m": 8621.064429024927,
+        "equity_value_usd_m": 8121.064429024927,
+        "price": 81.21064429024928
+      },
+      "unit": "structured USD million and USD/share",
+      "status": "OK",
+      "warnings": []
+    },
+    {
+      "receipt_id": "dcf_bear",
+      "formula_id": "select.price@1.0.0",
+      "version": "1.0.0",
+      "code_sha": "bf18c8b457df233a769f789d3175a16c8aa9c7092ef1398d211b8d7e3292b06c",
+      "input_hash": "b4cd54122606980c016e009115496d1337a49c591ae9047adef5adbea3eea42d",
+      "inputs": [
+        "dcf_bear_detail"
+      ],
+      "output": 81.21064429024928,
+      "unit": "USD/share",
+      "status": "OK",
+      "warnings": []
+    },
+    {
+      "receipt_id": "dcf_base_detail",
+      "formula_id": "dcf@1.0.0",
+      "version": "1.0.0",
+      "code_sha": "bf18c8b457df233a769f789d3175a16c8aa9c7092ef1398d211b8d7e3292b06c",
+      "input_hash": "16314db72532114f735a8d532a3f564b6212ddf1b818cbf6e29bac2bf35c6ef9",
+      "inputs": [
+        "fcff",
+        "growth_base",
+        "wacc",
+        "tg",
+        "net_claims",
+        "shares",
+        "years"
+      ],
+      "output": {
+        "cashflows_usd_m": [
+          577.7,
+          629.6930000000001,
+          686.3653700000001,
+          748.1382533000002,
+          815.4706960970002
+        ],
+        "pv_explicit_usd_m": 2654.4366171889446,
+        "pv_terminal_usd_m": 8460.09097020838,
+        "enterprise_value_usd_m": 11114.527587397326,
+        "equity_value_usd_m": 10614.527587397326,
+        "price": 106.14527587397326
+      },
+      "unit": "structured USD million and USD/share",
+      "status": "OK",
+      "warnings": []
+    },
+    {
+      "receipt_id": "dcf_base",
+      "formula_id": "select.price@1.0.0",
+      "version": "1.0.0",
+      "code_sha": "bf18c8b457df233a769f789d3175a16c8aa9c7092ef1398d211b8d7e3292b06c",
+      "input_hash": "6a13b266b27cd648a931b58ec573ff0eb87e9e6f15eeff3711ef4bf62115f7f6",
+      "inputs": [
+        "dcf_base_detail"
+      ],
+      "output": 106.14527587397326,
+      "unit": "USD/share",
+      "status": "OK",
+      "warnings": []
+    },
+    {
+      "receipt_id": "dcf_bull_detail",
+      "formula_id": "dcf@1.0.0",
+      "version": "1.0.0",
+      "code_sha": "bf18c8b457df233a769f789d3175a16c8aa9c7092ef1398d211b8d7e3292b06c",
+      "input_hash": "58ec1c98f36bccf7f2b18fad11f39e7be29bcc68f7d45410ab9e9adc58901d0d",
+      "inputs": [
+        "fcff",
+        "growth_bull",
+        "wacc",
+        "tg",
+        "net_claims",
+        "shares",
+        "years"
+      ],
+      "output": {
+        "cashflows_usd_m": [
+          609.5,
+          700.9249999999998,
+          806.0637499999999,
+          926.9733124999997,
+          1066.0193093749997
+        ],
+        "pv_explicit_usd_m": 3126.500510774052,
+        "pv_terminal_usd_m": 11059.404557976224,
+        "enterprise_value_usd_m": 14185.905068750277,
+        "equity_value_usd_m": 13685.905068750277,
+        "price": 136.85905068750276
+      },
+      "unit": "structured USD million and USD/share",
+      "status": "OK",
+      "warnings": []
+    },
+    {
+      "receipt_id": "dcf_bull",
+      "formula_id": "select.price@1.0.0",
+      "version": "1.0.0",
+      "code_sha": "bf18c8b457df233a769f789d3175a16c8aa9c7092ef1398d211b8d7e3292b06c",
+      "input_hash": "c43ea3e81b842c928a25877513bde4d5af428a89641a9230e7e762a265641409",
+      "inputs": [
+        "dcf_bull_detail"
+      ],
+      "output": 136.85905068750276,
+      "unit": "USD/share",
+      "status": "OK",
+      "warnings": []
+    },
+    {
+      "receipt_id": "terminal_share",
+      "formula_id": "terminal_share@1.0.0",
+      "version": "1.0.0",
+      "code_sha": "bf18c8b457df233a769f789d3175a16c8aa9c7092ef1398d211b8d7e3292b06c",
+      "input_hash": "6a13b266b27cd648a931b58ec573ff0eb87e9e6f15eeff3711ef4bf62115f7f6",
+      "inputs": [
+        "dcf_base_detail"
+      ],
+      "output": 0.7611741393130564,
+      "unit": "ratio",
+      "status": "OK",
+      "warnings": []
+    },
+    {
+      "receipt_id": "peer_median",
+      "formula_id": "peer_median@1.0.0",
+      "version": "1.0.0",
+      "code_sha": "bf18c8b457df233a769f789d3175a16c8aa9c7092ef1398d211b8d7e3292b06c",
+      "input_hash": "6f579a3023c194f5f3330dddc405ab4be6f2d0a585316a4f81f837a0ef9c40f1",
+      "inputs": [
+        "peer_a_ev_ebitda",
+        "peer_b_ev_ebitda",
+        "peer_c_ev_ebitda"
+      ],
+      "output": 11.5,
+      "unit": "x",
+      "status": "OK",
+      "warnings": []
+    },
+    {
+      "receipt_id": "comps_price",
+      "formula_id": "comps@1.0.0",
+      "version": "1.0.0",
+      "code_sha": "bf18c8b457df233a769f789d3175a16c8aa9c7092ef1398d211b8d7e3292b06c",
+      "input_hash": "4dca89053eec43327fb37247dae04a446e2c7b59cc27db068c6482cf569a528a",
+      "inputs": [
+        "peer_median",
+        "ebitda",
+        "net_claims",
+        "shares"
+      ],
+      "output": 104.25,
+      "unit": "USD/share",
+      "status": "OK",
+      "warnings": []
+    },
+    {
+      "receipt_id": "method_divergence",
+      "formula_id": "divergence@1.0.0",
+      "version": "1.0.0",
+      "code_sha": "bf18c8b457df233a769f789d3175a16c8aa9c7092ef1398d211b8d7e3292b06c",
+      "input_hash": "05626c2a45f5ac8bcbcc5648f74817b269d6a8e1d476eb57d3d12b8afc3c89e4",
+      "inputs": [
+        "dcf_base",
+        "comps_price"
+      ],
+      "output": 1.018180104306698,
+      "unit": "x",
+      "status": "OK",
+      "warnings": []
+    },
+    {
+      "receipt_id": "valuation_range",
+      "formula_id": "range@1.0.0",
+      "version": "1.0.0",
+      "code_sha": "bf18c8b457df233a769f789d3175a16c8aa9c7092ef1398d211b8d7e3292b06c",
+      "input_hash": "67ae92962cf3c31221e778a525dbeef30c87c291ab71dfd99eaf8f9bed2fddb6",
+      "inputs": [
+        "dcf_bear",
+        "dcf_bull",
+        "comps_price"
+      ],
+      "output": [
+        81.21064429024928,
+        136.85905068750276
+      ],
+      "unit": "USD/share",
+      "status": "OK",
+      "warnings": []
+    },
+    {
+      "receipt_id": "valuation_mid",
+      "formula_id": "midpoint@1.0.0",
+      "version": "1.0.0",
+      "code_sha": "bf18c8b457df233a769f789d3175a16c8aa9c7092ef1398d211b8d7e3292b06c",
+      "input_hash": "0a6c48ccc25fe05f637aa2585ede16c2f0d73b5a685b93df72b7fa826ade50e2",
+      "inputs": [
+        "dcf_base",
+        "comps_price",
+        "method_divergence",
+        "divergence_limit"
+      ],
+      "output": 105.19763793698664,
+      "unit": "USD/share",
+      "status": "OK",
+      "warnings": []
+    },
+    {
+      "receipt_id": "sensitivity",
+      "formula_id": "sensitivity@1.0.0",
+      "version": "1.0.0",
+      "code_sha": "bf18c8b457df233a769f789d3175a16c8aa9c7092ef1398d211b8d7e3292b06c",
+      "input_hash": "d61d26744b51876d556f2dbd3b7ee2644eb205f0cbbe33dd020dd0278c2ceed1",
+      "inputs": [
+        "fcff",
+        "growth_base",
+        "wacc",
+        "tg",
+        "net_claims",
+        "shares",
+        "years",
+        "wacc_delta",
+        "tg_delta"
+      ],
+      "output": {
+        "wacc": [
+          0.0793925,
+          0.0893925,
+          0.0993925
+        ],
+        "terminal_growth": [
+          0.02,
+          0.025,
+          0.030000000000000002
+        ],
+        "prices": [
+          [
+            117.87442513009927,
+            127.17243820249962,
+            138.35292595676475
+          ],
+          [
+            99.66649906635612,
+            106.14527587397326,
+            113.71489358029261
+          ],
+          [
+            86.06116810080657,
+            90.78678654219435,
+            96.1934034259769
+          ]
+        ]
+      },
+      "unit": "USD/share",
+      "status": "OK",
+      "warnings": []
+    },
+    {
+      "receipt_id": "scenario_weighted_value",
+      "formula_id": "scenario_weighted@1.0.0",
+      "version": "1.0.0",
+      "code_sha": "bf18c8b457df233a769f789d3175a16c8aa9c7092ef1398d211b8d7e3292b06c",
+      "input_hash": "d4cf030616aa7fbbd9240bf72990a56d74a2e4e61835aba5cb9b6046e19bfd3f",
+      "inputs": [
+        "prob_bear",
+        "prob_base",
+        "prob_bull",
+        "dcf_bear",
+        "dcf_base",
+        "dcf_bull"
+      ],
+      "output": 107.59006168142464,
+      "unit": "USD/share",
+      "status": "OK",
+      "warnings": []
+    }
+  ],
+  "events": [
+    {
+      "seq": 1,
+      "kind": "RECEIVED",
+      "payload": {
+        "run_id": "research-demo"
+      },
+      "prev": "GENESIS",
+      "hash": "507ca8d86cf62749ca61d5bbf6dbf7e9dc482985bd6f5d7d77b6211f62da5087"
+    },
+    {
+      "seq": 2,
+      "kind": "DATA_READY",
+      "payload": {
+        "hash": "6217604966347d71df81bb3ea966ab069ee05523c39164fda0f4d6a1df6e5b8a"
+      },
+      "prev": "507ca8d86cf62749ca61d5bbf6dbf7e9dc482985bd6f5d7d77b6211f62da5087",
+      "hash": "7f33b0db27c5274b44df407dc8e1df285205cc382c4a86ae15c026acaea18811"
+    },
+    {
+      "seq": 3,
+      "kind": "COMPUTED",
+      "payload": {
+        "artifact_hash": "7a973ad8b6018a3e83c39853bc720de93d10bc2fec5fc3a09d9118469bb23bab"
+      },
+      "prev": "7f33b0db27c5274b44df407dc8e1df285205cc382c4a86ae15c026acaea18811",
+      "hash": "a6a336b47040e4e8e336d2e319ec0dce7c56577554629c28608df3434b7d9dba"
+    },
+    {
+      "seq": 4,
+      "kind": "AGENT_COMPLETED",
+      "payload": {
+        "role": "research_lead",
+        "hash": "4d2da6752769a6bc3bccb7b6dcbfbe62396786fba146e0df4c585a29c61d11fc"
+      },
+      "prev": "a6a336b47040e4e8e336d2e319ec0dce7c56577554629c28608df3434b7d9dba",
+      "hash": "bf92d9f9817d48751b3f7bdf38489d448309ca9abdf2eac77a93b18b8be59bfc"
+    },
+    {
+      "seq": 5,
+      "kind": "AGENT_COMPLETED",
+      "payload": {
+        "role": "fundamental",
+        "hash": "1f2257a24b94082ffe9eeb5efd7a61001ebfda1dab3ac8ec4b15f515ca843805"
+      },
+      "prev": "bf92d9f9817d48751b3f7bdf38489d448309ca9abdf2eac77a93b18b8be59bfc",
+      "hash": "6989884df824c0dc4ecd670d136bb0c65453485c88c2f63498fffda2651640b7"
+    },
+    {
+      "seq": 6,
+      "kind": "AGENT_COMPLETED",
+      "payload": {
+        "role": "market_news",
+        "hash": "532262b427157f2bdcba32a6b919ec077f017ccbff2c7b5be16aaca19587d424"
+      },
+      "prev": "6989884df824c0dc4ecd670d136bb0c65453485c88c2f63498fffda2651640b7",
+      "hash": "536c521c0ca7c0323ba894b61d46cc99a3a5a622bd709a52ea6e2450d3685caa"
+    },
+    {
+      "seq": 7,
+      "kind": "AGENT_COMPLETED",
+      "payload": {
+        "role": "bull",
+        "hash": "f429127aba77c153c006fc4d766536b6cecf1d86f9d15cdb1679393a1d38e6f7"
+      },
+      "prev": "536c521c0ca7c0323ba894b61d46cc99a3a5a622bd709a52ea6e2450d3685caa",
+      "hash": "c2e59a2c76ce11c1a9a535db2ac1c145b4faffef09f95b4aceb99760ba8b26eb"
+    },
+    {
+      "seq": 8,
+      "kind": "AGENT_COMPLETED",
+      "payload": {
+        "role": "bear",
+        "hash": "33c101c1635bd4010320a53a32f992e652ca21f958805b8dfbd5674a3e9a2294"
+      },
+      "prev": "c2e59a2c76ce11c1a9a535db2ac1c145b4faffef09f95b4aceb99760ba8b26eb",
+      "hash": "970de3e51b740109767a8963a7df6c31fd58e29144ce0d20a4c9954265b0066e"
+    },
+    {
+      "seq": 9,
+      "kind": "AGENT_COMPLETED",
+      "payload": {
+        "role": "portfolio_narrator",
+        "hash": "051ee9da5fde9c5e22411a56ff2732d05ea4c44fc4228d1189ef86b2a24920f4"
+      },
+      "prev": "970de3e51b740109767a8963a7df6c31fd58e29144ce0d20a4c9954265b0066e",
+      "hash": "e5729db154d997a4aa16275a84d0dcbb6c261760cef491109e7107c933ccf997"
+    },
+    {
+      "seq": 10,
+      "kind": "BULL_BEAR_REVIEW",
+      "payload": {
+        "direction": "ABSTAIN"
+      },
+      "prev": "e5729db154d997a4aa16275a84d0dcbb6c261760cef491109e7107c933ccf997",
+      "hash": "3e298347ef542e09fdd8b6bee361de66dc4a17efe933613b387002cd14a784ba"
+    },
+    {
+      "seq": 11,
+      "kind": "CLAIM_VALIDATED",
+      "payload": {
+        "legacy_hash": "7a973ad8b6018a3e83c39853bc720de93d10bc2fec5fc3a09d9118469bb23bab"
+      },
+      "prev": "3e298347ef542e09fdd8b6bee361de66dc4a17efe933613b387002cd14a784ba",
+      "hash": "f0e35dbc378e154b948b4a93913974328a32dd2fadb5991d8e965cbdd0a06765"
+    },
+    {
+      "seq": 12,
+      "kind": "REPORT_READY",
+      "payload": {
+        "execution_allowed": false
+      },
+      "prev": "f0e35dbc378e154b948b4a93913974328a32dd2fadb5991d8e965cbdd0a06765",
+      "hash": "b9bb55536f652d2dad7c5a4ee40a3cbf2dc9e0a524b4bb833eab3f7146a04f62"
+    }
+  ],
+  "execution_allowed": false,
+  "artifact_hash": "e5be2158b4f74b04e3d01e029895ef2c7b7d9e12a24d138e52aefda10aaa15dc"
+}
