@@ -1,0 +1,10 @@
+schema_version: "1.1"
+mode: fixture_only
+skills:
+  - {id: research-plan, role: research_lead, inputs: [as_of, security_id], outputs: [plan], tools: [data.pit_read, evidence.get], max_steps: 8}
+  - {id: fundamental-review, role: fundamental, inputs: [evidence_ids], outputs: [claims], tools: [evidence.get, compute.dcf], max_steps: 8}
+  - {id: event-review, role: market_news, inputs: [evidence_ids], outputs: [claims], tools: [data.pit_read, evidence.get], max_steps: 8}
+  - {id: bull-case, role: bull, inputs: [claims], outputs: [counterclaims], tools: [evidence.get], max_steps: 5}
+  - {id: bear-case, role: bear, inputs: [claims], outputs: [counterclaims], tools: [evidence.get], max_steps: 5}
+  - {id: portfolio-explain, role: portfolio_narrator, inputs: [claims, portfolio], outputs: [proposal], tools: [portfolio.snapshot, order.propose], max_steps: 5}
+deny: [human.approve, paper.execute, live.trade, shell, remote_mcp]
