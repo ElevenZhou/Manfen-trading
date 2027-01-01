@@ -1,0 +1,26 @@
+{
+  "fixture_version": "synthetic-2026-12-v1",
+  "symbol": "DEMO",
+  "company": "Demo Cloud Systems (fictional)",
+  "asset_type": "equity",
+  "rows": [
+    {"key":"price","value":80,"unit":"USD/share","period":"2026-12-24 close","available_at":"2026-12-24"},
+    {"key":"shares","value":100,"unit":"million shares","period":"2026-09-30","available_at":"2026-11-05"},
+    {"key":"revenue","value":4800,"unit":"USD million","period":"TTM 2026-09-30","available_at":"2026-11-05"},
+    {"key":"revenue_prior","value":4200,"unit":"USD million","period":"TTM 2025-09-30","available_at":"2025-11-05"},
+    {"key":"ebitda","value":950,"unit":"USD million","period":"TTM 2026-09-30","available_at":"2026-11-05"},
+    {"key":"net_income","value":470,"unit":"USD million","period":"TTM 2026-09-30","available_at":"2026-11-05"},
+    {"key":"fcff","value":530,"unit":"USD million","period":"TTM 2026-09-30","available_at":"2026-11-05"},
+    {"key":"debt","value":1200,"unit":"USD million","period":"2026-09-30","available_at":"2026-11-05"},
+    {"key":"cash","value":700,"unit":"USD million","period":"2026-09-30","available_at":"2026-11-05"},
+    {"key":"preferred","value":0,"unit":"USD million","period":"2026-09-30","available_at":"2026-11-05"},
+    {"key":"nci","value":0,"unit":"USD million","period":"2026-09-30","available_at":"2026-11-05"},
+    {"key":"previous_price","value":75,"unit":"USD/share","period":"2026-11-24 close","available_at":"2026-11-24"},
+    {"key":"peer_a_ev_ebitda","value":9.8,"unit":"x","period":"TTM 2026-09-30","available_at":"2026-12-24"},
+    {"key":"peer_b_ev_ebitda","value":11.5,"unit":"x","period":"TTM 2026-09-30","available_at":"2026-12-24"},
+    {"key":"peer_c_ev_ebitda","value":12.2,"unit":"x","period":"TTM 2026-09-30","available_at":"2026-12-24"},
+    {"key":"catalyst","value":"Fictional product release and renewal cycle; announcement is synthetic, not verified news.","unit":"text","period":"announced 2026-12-20","available_at":"2026-12-20"},
+    {"key":"catalyst_date","value":"2027-01-20","unit":"date","period":"scheduled event","available_at":"2026-12-20"},
+    {"key":"price","value":95,"unit":"USD/share","period":"2027-01-27 close","available_at":"2027-01-27"}
+  ]
+}
