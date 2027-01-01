@@ -1,0 +1,7 @@
+{"version":"1.2","mode":"fixture_only","skills":[
+{"id":"research-plan","role":"research_lead","tools":["evidence.get"],"max_steps":4},
+{"id":"fundamental-review","role":"fundamental","tools":["evidence.get"],"max_steps":4},
+{"id":"event-review","role":"market_news","tools":["evidence.get"],"max_steps":4},
+{"id":"bull-case","role":"bull","tools":["evidence.get"],"max_steps":4},
+{"id":"bear-case","role":"bear","tools":["evidence.get"],"max_steps":4},
+{"id":"portfolio-explain","role":"portfolio_narrator","tools":["evidence.get","portfolio.snapshot"],"max_steps":4}]}
