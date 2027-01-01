@@ -1,0 +1,87 @@
+{
+  "mode": "SIMULATION_ONLY",
+  "proposal": {
+    "status": "AWAITING_HUMAN",
+    "id": "demo-order"
+  },
+  "report_execution_allowed": false,
+  "fill": {
+    "fill_id": "fill:demo-order",
+    "order_id": "demo-order",
+    "side": "BUY",
+    "quantity": 10,
+    "timestamp": "2026-12-29T15:00:00+00:00",
+    "simulation": true,
+    "source": "fixture",
+    "price": "80.00",
+    "fee": "0.10",
+    "cash": "9199.90",
+    "position": 10
+  },
+  "reconciled": true,
+  "account": {
+    "mode": "SIMULATION_ONLY",
+    "account_id": "paper:demo",
+    "cash": "9199.90",
+    "position": 10,
+    "halted": false
+  },
+  "events": [
+    {
+      "at": "2026-12-29T15:00:00+00:00",
+      "kind": "PROPOSED",
+      "payload": {
+        "id": "demo-order",
+        "intent_hash": "08daf1f276397473140dfa1909bb1deadb7901a3272ee9116c225a72861b28ee"
+      },
+      "prev": "GENESIS",
+      "seq": 1,
+      "tenant": "demo-tenant",
+      "hash": "4ca5478c50ef59f04948cf80f10e2ffdd8cdd0d407f759edbd3a1f1ed7a2142b"
+    },
+    {
+      "at": "2026-12-29T15:00:00+00:00",
+      "kind": "GRANTED",
+      "payload": {
+        "grant_hash": "6bf0770f508c8a7c91271d0da415470c5f93ab7876753dc424162663ae0a180a",
+        "id": "demo-order"
+      },
+      "prev": "4ca5478c50ef59f04948cf80f10e2ffdd8cdd0d407f759edbd3a1f1ed7a2142b",
+      "seq": 2,
+      "tenant": "demo-tenant",
+      "hash": "c21f10844778e9addbe95014e389afeb920a6fd87023e09eeafa5f6ca857b8ff"
+    },
+    {
+      "at": "2026-12-29T15:00:00+00:00",
+      "kind": "FILLED",
+      "payload": {
+        "cash": "9199.90",
+        "fee": "0.10",
+        "fill_id": "fill:demo-order",
+        "order_id": "demo-order",
+        "position": 10,
+        "price": "80.00",
+        "quantity": 10,
+        "side": "BUY",
+        "simulation": true,
+        "source": "fixture",
+        "timestamp": "2026-12-29T15:00:00+00:00"
+      },
+      "prev": "c21f10844778e9addbe95014e389afeb920a6fd87023e09eeafa5f6ca857b8ff",
+      "seq": 3,
+      "tenant": "demo-tenant",
+      "hash": "f4aeced938faa16b5ca1dee6119033babf5c21dc985e7f59adf0259a23ecbd63"
+    },
+    {
+      "at": "2026-12-29T15:00:00+00:00",
+      "kind": "RECONCILED",
+      "payload": {
+        "ok": true
+      },
+      "prev": "f4aeced938faa16b5ca1dee6119033babf5c21dc985e7f59adf0259a23ecbd63",
+      "seq": 4,
+      "tenant": "demo-tenant",
+      "hash": "e423282eb3147f01aed210fa262c7bc09dc832428010d600ccb0651c014e12dc"
+    }
+  ]
+}
