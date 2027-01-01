@@ -1,0 +1,5 @@
+{"case": "Vibe bootstrap deterministic + invalid equity", "status": "PASS", "detail": {"observed_sharpe": 9.0546, "ci_lower": -2.4763, "ci_upper": 37.3997}}
+DCF_KEYS ['cost_of_equity', 'wacc', 'projection_years', 'projected_revenue', 'projected_ebitda', 'projected_fcf', 'terminal_value', 'pv_terminal', 'terminal_fcf', 'pv_fcf_total', 'enterprise_value', 'equity_value', 'implied_price', 'currency', 'sensitivity_table', 'margin_swing', 'assumption_current_actuals', 'assumption_current_actuals_fy', 'assumption_current_actuals_capex_ttm', 'market_implied', 'inputs']
+{"case": "FinRobot DCF monotonic", "status": "PASS", "detail": {"implied_price": 19.067312936189943, "higher_wacc": 12.866128225326536}}
+{"case": "Claude Skills conditions parser", "status": "PASS", "detail": "duplicate key and NaN rejected"}
+{"case": "AI Hedge Fund simulation risk boundary", "status": "PASS", "detail": "round trip cash=1020; overspend allowed upstream, must add hard guard"}
