@@ -1,0 +1,27 @@
+test_cash (test_paper.Tests.test_cash) ... ok
+test_concurrent (test_paper.Tests.test_concurrent) ... ok
+test_dcf (test_paper.Tests.test_dcf) ... ok
+test_duplicate (test_paper.Tests.test_duplicate) ... ok
+test_expiry (test_paper.Tests.test_expiry) ... ok
+test_exposure (test_paper.Tests.test_exposure) ... ok
+test_fill (test_paper.Tests.test_fill) ... ok
+test_future (test_paper.Tests.test_future) ... ok
+test_human (test_paper.Tests.test_human) ... ok
+test_invalid_bars (test_paper.Tests.test_invalid_bars) ... ok
+test_journal (test_paper.Tests.test_journal) ... ok
+test_limit (test_paper.Tests.test_limit) ... ok
+test_live (test_paper.Tests.test_live) ... ok
+test_nonfinite (test_paper.Tests.test_nonfinite) ... ok
+test_pit (test_paper.Tests.test_pit) ... ok
+test_qty (test_paper.Tests.test_qty) ... ok
+test_reconcile (test_paper.Tests.test_reconcile) ... ok
+test_replay (test_paper.Tests.test_replay) ... ok
+test_short (test_paper.Tests.test_short) ... ok
+test_stale (test_paper.Tests.test_stale) ... ok
+test_symbol (test_paper.Tests.test_symbol) ... ok
+test_tamper (test_paper.Tests.test_tamper) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.009s
+
+OK
