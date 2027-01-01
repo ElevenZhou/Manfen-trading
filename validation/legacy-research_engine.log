@@ -1,0 +1,45 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_auth_missing (test_engine.APITests.test_auth_missing) ... ok
+test_bad_body_and_large_body (test_engine.APITests.test_bad_body_and_large_body) ... ok
+test_bad_body_does_not_echo_secret (test_engine.APITests.test_bad_body_does_not_echo_secret) ... ok
+test_health_no_secrets (test_engine.APITests.test_health_no_secrets) ... ok
+test_host_rejected (test_engine.APITests.test_host_rejected) ... ok
+test_idempotency_read_verify (test_engine.APITests.test_idempotency_read_verify) ... ok
+test_invalid_config (test_engine.APITests.test_invalid_config) ... ok
+test_isolation (test_engine.APITests.test_isolation) ... ok
+test_missing_config (test_engine.APITests.test_missing_config) ... ok
+test_no_orders_or_settings (test_engine.APITests.test_no_orders_or_settings) ... ok
+test_openapi_auth (test_engine.APITests.test_openapi_auth) ... ok
+test_origin_rejected (test_engine.APITests.test_origin_rejected) ... ok
+test_portfolio (test_engine.APITests.test_portfolio) ... ok
+test_private_db_permission (test_engine.APITests.test_private_db_permission) ... ok
+test_query_token (test_engine.APITests.test_query_token) ... ok
+test_rate_limit (test_engine.APITests.test_rate_limit) ... ok
+test_scope (test_engine.APITests.test_scope) ... ok
+test_unsupported_symbol (test_engine.APITests.test_unsupported_symbol) ... ok
+test_wrong_token (test_engine.APITests.test_wrong_token) ... ok
+test_bad_period (test_engine.MathTests.test_bad_period) ... ok
+test_dcf_hand_calculated_one_year (test_engine.MathTests.test_dcf_hand_calculated_one_year) ... ok
+test_dcf_invalid (test_engine.MathTests.test_dcf_invalid) ... ok
+test_ev_bridge (test_engine.MathTests.test_ev_bridge) ... ok
+test_future_observation_excluded (test_engine.MathTests.test_future_observation_excluded) ... ok
+test_insufficient_snapshot (test_engine.MathTests.test_insufficient_snapshot) ... ok
+test_missing_ev_component (test_engine.MathTests.test_missing_ev_component) ... ok
+test_mixed_currency (test_engine.MathTests.test_mixed_currency) ... ok
+test_redaction (test_engine.MathTests.test_redaction) ... ok
+test_rehash_tampered_artifact_replay (test_engine.MathTests.test_rehash_tampered_artifact_replay) ... ok
+test_replay_and_sections (test_engine.MathTests.test_replay_and_sections) ... ok
+test_scenario_weights (test_engine.MathTests.test_scenario_weights) ... ok
+test_sensitivity_center (test_engine.MathTests.test_sensitivity_center) ... ok
+test_skill_deny (test_engine.MathTests.test_skill_deny) ... ok
+test_tamper_evidence (test_engine.MathTests.test_tamper_evidence) ... ok
+test_unknown_claim_and_unbound_number (test_engine.MathTests.test_unknown_claim_and_unbound_number) ... ok
+test_wacc_known (test_engine.MathTests.test_wacc_known) ... ok
+test_wacc_monotonic (test_engine.MathTests.test_wacc_monotonic) ... ok
+test_withhold_disagreement (test_engine.MathTests.test_withhold_disagreement) ... ok
+
+----------------------------------------------------------------------
+Ran 38 tests in 1.208s
+
+OK
