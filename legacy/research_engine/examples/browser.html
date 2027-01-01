@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>盘先知 · 模拟投研</title>
+<style>body{font:15px system-ui,sans-serif;max-width:900px;padding:32px;margin:auto;color:#172338;background:#f3f6fa}main{background:#fff;padding:24px;border:1px solid #d5dfeb;border-radius:12px}label{display:block;margin:16px 0 5px}input,select,button{font:inherit;padding:9px;border:1px solid #b8c4d4;border-radius:6px}input[type=password]{width:min(95%,560px)}button{background:#173d67;color:white;cursor:pointer}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#eef2f5;padding:18px;border-radius:8px;min-height:100px}small{color:#58677a}h1{font-size:24px}#status{font-weight:600}</style></head>
+<body><main><h1>盘先知 · 投研报告引擎</h1><p>仅使用虚构 DEMO 数据。不连接交易账户，不执行交易。</p>
+<label for="token">本地 API Bearer token</label><input id="token" type="password" autocomplete="off" spellcheck="false"><small>仅本次页面内存使用；不会写入 URL、Cookie 或浏览器存储。</small>
+<label for="asof">研究时点</label><input id="asof" type="date" value="2026-12-27">
+<label for="lang">报告语言</label><select id="lang"><option value="zh">中文</option><option value="en">English</option></select>
+<p><button id="run">生成模拟报告</button> <button id="clear">清除 token 与报告</button></p><p id="status" role="status"></p><pre id="out"></pre></main>
+<script>
+const by=id=>document.getElementById(id);
+const set=(id,value)=>{by(id).textContent=value};
+let generation=0;
+by('clear').onclick=()=>{generation++;by('token').value='';set('status','已清除');set('out','');by('run').disabled=false};
+by('run').onclick=async()=>{
+ const id=++generation; const token=by('token').value.trim(); if(!token){set('status','请输入 token');return}
+ const auth={'Authorization':'Bearer '+token};by('run').disabled=true;set('status','生成中…');set('out','');
+ try{
+  const created=await fetch('/v1/reports',{method:'POST',headers:{...auth,'Content-Type':'application/json'},body:JSON.stringify({symbol:'DEMO',as_of:by('asof').value,language:by('lang').value}),cache:'no-store',credentials:'omit'});
+  if(!created.ok)throw new Error('生成失败：HTTP '+created.status);
+  const result=await created.json();
+  const report=await fetch('/v1/reports/'+encodeURIComponent(result.id)+'/markdown',{headers:auth,cache:'no-store',credentials:'omit'});
+  if(!report.ok)throw new Error('读取失败：HTTP '+report.status);
+  const content=await report.text();if(id===generation){set('out',content);set('status','审核通过 · 仅模拟')}
+ }catch(err){if(id===generation)set('status',err.message)}
+ finally{if(id===generation)by('run').disabled=false}
+};
+</script></body></html>
