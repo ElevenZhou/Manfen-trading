@@ -1,0 +1,150 @@
+{
+  "repo": "AI4Finance-Foundation/FinRobot",
+  "commit": "6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e",
+  "files": {
+    "finrobot_desktop/finrobot/engine/compute/operators/wacc.py": {
+      "blob_sha": "8388ec3992efb607d14278ad9d71a66cc94cc252",
+      "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/finrobot_desktop/finrobot/engine/compute/operators/wacc.py"
+    },
+    "finrobot_desktop/finrobot/engine/compute/operators/multiples.py": {
+      "blob_sha": "1d8a85b2b1ecf7aec68e5f10684015f3b6331dd0",
+      "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/finrobot_desktop/finrobot/engine/compute/operators/multiples.py"
+    },
+    "finrobot_desktop/finrobot/engine/agents/instructions/data_agent.md": {
+      "blob_sha": "333559ee755fab7de14c05608cfaf16817144c57",
+      "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/finrobot_desktop/finrobot/engine/agents/instructions/data_agent.md"
+    },
+    "finrobot_desktop/finrobot/engine/agents/instructions/analysis_agent.md": {
+      "blob_sha": "a5d440995e7c617218b517ed915a683217322991",
+      "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/finrobot_desktop/finrobot/engine/agents/instructions/analysis_agent.md"
+    },
+    "finrobot_desktop/finrobot/engine/agents/instructions/modeling_agent.md": {
+      "blob_sha": "10fa0907d88782d5f1396d734c95d9b10720bc4c",
+      "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/finrobot_desktop/finrobot/engine/agents/instructions/modeling_agent.md"
+    },
+    "finrobot_desktop/finrobot/engine/agents/instructions/bull_agent.md": {
+      "blob_sha": "eb149608afd9fe6ccfa646a8272a76df404395f3",
+      "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/finrobot_desktop/finrobot/engine/agents/instructions/bull_agent.md"
+    },
+    "finrobot_desktop/finrobot/engine/agents/instructions/bear_agent.md": {
+      "blob_sha": "ece7c3fd314a06512596a29ba7566278de3cf75d",
+      "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/finrobot_desktop/finrobot/engine/agents/instructions/bear_agent.md"
+    },
+    "finrobot_desktop/finrobot/engine/agents/instructions/report_agent.md": {
+      "blob_sha": "37702beb5d00c6a1ff17bcb47cb51808d573e89c",
+      "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/finrobot_desktop/finrobot/engine/agents/instructions/report_agent.md"
+    },
+    "finrobot_desktop/finrobot/engine/agents/instructions/judge_agent.md": {
+      "blob_sha": "96f80d204bc30b69434e4a3d9702ce9e51111320",
+      "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/finrobot_desktop/finrobot/engine/agents/instructions/judge_agent.md"
+    },
+    "finrobot_desktop/finrobot/engine/agents/instructions/synthesis_agent.md": {
+      "blob_sha": "ffe0c2e5e34d7785689869fa7fdea7d546d31e8b",
+      "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/finrobot_desktop/finrobot/engine/agents/instructions/synthesis_agent.md"
+    },
+    "finrobot_desktop/finrobot/engine/agents/factory.py": {
+      "blob_sha": "7896776ef2dff5bb69c601a23c6871c17c282fae",
+      "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/finrobot_desktop/finrobot/engine/agents/factory.py"
+    },
+    "finrobot_desktop/finrobot/engine/compute/operators/dcf.py": {
+      "blob_sha": "94f71c761612a0bd1cc615f3efb07b1364a5d236",
+      "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/finrobot_desktop/finrobot/engine/compute/operators/dcf.py"
+    },
+    "finrobot_desktop/finrobot/engine/compute/operators/audit/narrative_numeric_grounding.py": {
+      "blob_sha": "f0b59c35ff736640544e8ab117e1e0d10e742096",
+      "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/finrobot_desktop/finrobot/engine/compute/operators/audit/narrative_numeric_grounding.py"
+    },
+    "finrobot_desktop/finrobot/engine/compute/operators/audit/ev_bridge.py": {
+      "blob_sha": "de2c8b9d5f485bd4d4efe0a9aba5084efdbbd20e",
+      "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/finrobot_desktop/finrobot/engine/compute/operators/audit/ev_bridge.py"
+    },
+    "finrobot_desktop/finrobot/engine/compute/operators/audit/__init__.py": {
+      "blob_sha": "44b80056da44547e12cdd3920a88a517a2c76642",
+      "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/finrobot_desktop/finrobot/engine/compute/operators/audit/__init__.py"
+    },
+    "finrobot_desktop/finrobot/engine/models/valuation_thresholds.py": {
+      "blob_sha": "c85ed9ce098c03702a9508e94a60e9d36d42433f",
+      "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/finrobot_desktop/finrobot/engine/models/valuation_thresholds.py"
+    },
+    "finrobot_desktop/finrobot/engine/pipelines/base.py": {
+      "blob_sha": "41f0036496fdd1f1164ea3df27e2941aa7fbb336",
+      "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/finrobot_desktop/finrobot/engine/pipelines/base.py"
+    },
+    "finrobot_desktop/finrobot/engine/pipelines/equity_research.py": {
+      "blob_sha": "de02e46b1cd6a228c671c0680c85dfe39f18eb25",
+      "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/finrobot_desktop/finrobot/engine/pipelines/equity_research.py"
+    },
+    "finrobot_desktop/finrobot/engine/skills/registry.py": {
+      "blob_sha": "db82e9b07e9f06a140997b4a440177752b402407",
+      "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/finrobot_desktop/finrobot/engine/skills/registry.py"
+    },
+    "finrobot_desktop/finrobot/auth.py": {
+      "blob_sha": "08a5730dfdd9e7bee56d969c4d316475fd3449d7",
+      "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/finrobot_desktop/finrobot/auth.py"
+    },
+    "finrobot_desktop/finrobot/server.py": {
+      "blob_sha": "dd3f104004736617590e30624085ebfc62a2dc16",
+      "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/finrobot_desktop/finrobot/server.py"
+    },
+    "finrobot_desktop/finrobot/routes/settings.py": {
+      "blob_sha": "80bca9245dc2618807e801f6fd2f24a4cc08d05e",
+      "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/finrobot_desktop/finrobot/routes/settings.py"
+    },
+    "finrobot_desktop/finrobot/sdk.py": {
+      "blob_sha": "202933410c4a6cdd238718e66d87b3e2587954a6",
+      "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/finrobot_desktop/finrobot/sdk.py"
+    },
+    "finrobot_desktop/dev.sh": {
+      "blob_sha": "a6eadf89d16041735f1092ffbbd6e2e88a903e9a",
+      "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/finrobot_desktop/dev.sh"
+    },
+    "finrobot_desktop/desktop/vite.config.ts": {
+      "blob_sha": "dcc4e2dab8b81961302e2172ed90876de16d4abc",
+      "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/finrobot_desktop/desktop/vite.config.ts"
+    },
+    "finrobot_desktop/finrobot/audit/transcript.py": {
+      "blob_sha": "ce155c6e3e756204d479d02949b75ed44fcb7317",
+      "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/finrobot_desktop/finrobot/audit/transcript.py"
+    },
+    "finrobot_desktop/LICENSE": {
+      "blob_sha": "f3ecc4e26260f47e55724f138ad5ca4f36fb7595",
+      "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/finrobot_desktop/LICENSE"
+    },
+    "NOTICE": {
+      "blob_sha": "d0b3980c1bfd5ca6c73677d883794c232ff0c242",
+      "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/NOTICE"
+    },
+    "finrobot_desktop/skills/ATTRIBUTION.md": {
+      "blob_sha": "4c3a3d061974fac6f682f9952aae45bdbaf3c58f",
+      "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/finrobot_desktop/skills/ATTRIBUTION.md"
+    },
+    "finrobot_desktop/skills/UPSTREAM_VERSION.txt": {
+      "blob_sha": "2a7a1d36baa863b8503a00942dc111b6643cb29f",
+      "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/finrobot_desktop/skills/UPSTREAM_VERSION.txt"
+    },
+    "finrobot_desktop/skills/financial-analysis/dcf-model/SKILL.md": {
+      "blob_sha": "1cd1266ba30721835aecc5a85ec9da07559d6894",
+      "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/finrobot_desktop/skills/financial-analysis/dcf-model/SKILL.md"
+    },
+    "finrobot_desktop/skills/equity-research/initiating-coverage/SKILL.md": {
+      "blob_sha": "a80d2b7243ae867c0e68ca39db8f6206ce18880f",
+      "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/finrobot_desktop/skills/equity-research/initiating-coverage/SKILL.md"
+    },
+    "finrobot_desktop/skills/equity-research/thesis-tracker/SKILL.md": {
+      "blob_sha": "cf77dbec8573c632c345e320228185a3c61ce82d",
+      "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/finrobot_desktop/skills/equity-research/thesis-tracker/SKILL.md"
+    },
+    "finrobot_desktop/skills/equity-research/catalyst-calendar/SKILL.md": {
+      "blob_sha": "b1552d8ad4407d934821ea7256a8ce052464fb71",
+      "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/finrobot_desktop/skills/equity-research/catalyst-calendar/SKILL.md"
+    },
+    "finrobot_desktop/pyproject.toml": {
+      "blob_sha": "cb78c2459ae955aff71bed0a55c215aa4cc0b66c",
+      "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/finrobot_desktop/pyproject.toml"
+    },
+    "finrobot_desktop/README.md": {
+      "blob_sha": "777223461938692dd465a2b8e533c89e9bd053b2",
+      "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/finrobot_desktop/README.md"
+    }
+  }
+}
