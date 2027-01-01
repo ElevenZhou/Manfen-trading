@@ -5,9 +5,11 @@ from datetime import timedelta
 from .core import *
 from .data import quote
 from .risk import evaluate,validate_intent,POLICY
+from .audit import AuditLog
 class OMS:
     def __init__(self,path):
         self.path=str(path)
+        self.audit=AuditLog(self.path)
         check(self.path!=':memory:','PERSISTENT_PATH_REQUIRED')
         with self.tx() as c:
             c.execute('CREATE TABLE IF NOT EXISTS account (id TEXT PRIMARY KEY,cash TEXT NOT NULL,pos INTEGER NOT NULL,halted INTEGER NOT NULL,last_time TEXT,secret TEXT NOT NULL)')
@@ -43,8 +45,13 @@ class OMS:
             self.tick(c,now); self.risk(c,i,now)
             check(c.execute('SELECT 1 FROM orders WHERE id=?',(i['request_id'],)).fetchone() is None,'DUPLICATE_REQUEST')
             c.execute('INSERT INTO orders(id,intent,status) VALUES(?,?,?)',(i['request_id'],canonical(i),'AWAITING_HUMAN'))
+            self._audit_in_tx(c,'paper-user','ORDER_PROPOSED','ACCEPTED',{'request_id':i['request_id'],'intent_hash':hash_of(i)})
             self.event(c,'PROPOSED',{'id':i['request_id'],'intent_hash':hash_of(i)},now)
             return {'status':'AWAITING_HUMAN','id':i['request_id']}
+    def _audit_in_tx(self,c,actor,action,outcome,payload):
+        r=c.execute("SELECT seq,event_hash FROM audit_events ORDER BY seq DESC LIMIT 1").fetchone()
+        body={"seq":(r["seq"]+1 if r else 1),"at":__import__("datetime").datetime.now(__import__("datetime").timezone.utc).isoformat(),"actor":actor,"action":action,"outcome":outcome,"payload":payload,"prev_hash":r["event_hash"] if r else "GENESIS"}
+        c.execute("INSERT INTO audit_events VALUES(?,?,?,?,?,?,?,?)",(body["seq"],body["at"],actor,action,outcome,canonical(payload),body["prev_hash"],hash_of(body)))
     def sign(self,a,body):return hmac.new(bytes.fromhex(a['secret']),canonical(body).encode(),'sha256').hexdigest()
     def approve(self,id,now,*,human_confirmed=False,actor='demo-human'):
         check(human_confirmed is True and actor=='demo-human','HUMAN_REQUIRED')
@@ -53,6 +60,7 @@ class OMS:
             i=json.loads(r['intent']);self.risk(c,i,now)
             body=dict(intent_hash=hash_of(i),account_id=ACCOUNT,nonce=secrets.token_hex(16),issued_at=ts(now),expires_at=ts(utc(now)+timedelta(seconds=30)),approved_by=actor,policy_version=POLICY)
             grant=dict(body,signature=self.sign(a,body));c.execute('UPDATE orders SET status=?,grant=?,nonce=? WHERE id=?',('GRANTED',canonical(grant),grant['nonce'],id))
+            self._audit_in_tx(c,actor,'ORDER_APPROVED','ACCEPTED',{'request_id':id,'intent_hash':grant['intent_hash']})
             self.event(c,'GRANTED',{'id':id,'grant_hash':hash_of(grant)},now);return grant
     def execute(self,id,grant,now):
         with self.tx() as c:
@@ -66,6 +74,7 @@ class OMS:
             fill=dict(fill_id='fill:'+id,order_id=id,side=i['side'],quantity=i['quantity'],timestamp=ts(now),simulation=True,source='fixture',**projected)
             c.execute('UPDATE account SET cash=?,pos=? WHERE id=?',(fill['cash'],fill['position'],ACCOUNT))
             c.execute('UPDATE orders SET status=?,fill=? WHERE id=?',('FILLED',canonical(fill),id))
+            self._audit_in_tx(c,'paper-executor','ORDER_FILLED','ACCEPTED',{'request_id':id,'fill_id':fill['fill_id']})
             self.event(c,'FILLED',fill,now)
             return fill
     def snapshot(self):
