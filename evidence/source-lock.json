@@ -1,0 +1,3583 @@
+{
+  "schema_version": "1.1",
+  "audit_date": "2026-12-30",
+  "baseline": {
+    "report": "AI_Trading_Agent_OS_V1.0_调研与研发规范.md",
+    "report_lines": 398,
+    "json_lines": 1592,
+    "read": "complete",
+    "commit_policy": "retain V1 pins, add Claude Skills"
+  },
+  "repos": [
+    {
+      "repo": "HKUDS/Vibe-Trading",
+      "commit": "e3cc15a0ad9f6f67dceba9d36f0fafbbd9f293e8",
+      "version": "Skill 0.1.21",
+      "license_root": "MIT",
+      "url": "https://github.com/HKUDS/Vibe-Trading/tree/e3cc15a0ad9f6f67dceba9d36f0fafbbd9f293e8",
+      "verification": "runtime_subset",
+      "sources": [
+        {
+          "path": "README.md",
+          "blob_sha": "8a9f5d9cd002808c99211ffcb224502b3ae5d733",
+          "url": "https://github.com/HKUDS/Vibe-Trading/blob/e3cc15a0ad9f6f67dceba9d36f0fafbbd9f293e8/README.md",
+          "state": "READ",
+          "lines": 986,
+          "symbols": []
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "08701c0ee954c73edbc0d64178641cadd7faf58a",
+          "url": "https://github.com/HKUDS/Vibe-Trading/blob/e3cc15a0ad9f6f67dceba9d36f0fafbbd9f293e8/LICENSE",
+          "state": "READ",
+          "lines": 22,
+          "symbols": []
+        },
+        {
+          "path": "agent/SKILL.md",
+          "blob_sha": "0dd1be99d87182486da4a5478fb8e29fcd50f7f5",
+          "url": "https://github.com/HKUDS/Vibe-Trading/blob/e3cc15a0ad9f6f67dceba9d36f0fafbbd9f293e8/agent/SKILL.md",
+          "state": "READ",
+          "lines": 476,
+          "symbols": []
+        },
+        {
+          "path": "agent/mcp_server.py",
+          "blob_sha": "7461b16ec782ddf478ec48e035f021205db1ce56",
+          "url": "https://github.com/HKUDS/Vibe-Trading/blob/e3cc15a0ad9f6f67dceba9d36f0fafbbd9f293e8/agent/mcp_server.py",
+          "state": "READ",
+          "lines": 3218,
+          "symbols": [
+            {
+              "line": 97,
+              "symbol": "class _ToolPolicyMiddleware(Middleware):"
+            },
+            {
+              "line": 100,
+              "symbol": "async def on_list_tools(self, context: Any, call_next: Any) -> Any:"
+            },
+            {
+              "line": 104,
+              "symbol": "async def on_call_tool(self, context: Any, call_next: Any) -> Any:"
+            },
+            {
+              "line": 176,
+              "symbol": "def _resolve_include_shell_tools(cli_opt_in: bool, *, env_opt_in: bool) -> bool:"
+            },
+            {
+              "line": 212,
+              "symbol": "def _normalize_host(host: str) -> str:"
+            },
+            {
+              "line": 238,
+              "symbol": "def _parse_allowed_hosts(raw: str | None) -> list[str]:"
+            },
+            {
+              "line": 262,
+              "symbol": "def _host_matches(host: str, pattern: str) -> bool:"
+            },
+            {
+              "line": 275,
+              "symbol": "def _origin_allowed(origin: str | None, allowed_hosts: list[str]) -> bool:"
+            },
+            {
+              "line": 296,
+              "symbol": "class _HostGuardMiddleware:"
+            },
+            {
+              "line": 305,
+              "symbol": "def __init__(self, app: Any, allowed_hosts: list[str]) -> None:"
+            },
+            {
+              "line": 309,
+              "symbol": "async def __call__(self, scope: Any, receive: Any, send: Any) -> None:"
+            },
+            {
+              "line": 325,
+              "symbol": "class _OriginGuardMiddleware:"
+            },
+            {
+              "line": 333,
+              "symbol": "def __init__(self, app: Any, allowed_hosts: list[str]) -> None:"
+            },
+            {
+              "line": 337,
+              "symbol": "async def __call__(self, scope: Any, receive: Any, send: Any) -> None:"
+            },
+            {
+              "line": 352,
+              "symbol": "def _security_middleware(allowed_hosts: list[str]) -> list[Any]:"
+            },
+            {
+              "line": 369,
+              "symbol": "def _build_network_app(transport: str, allowed_hosts: list[str]):"
+            },
+            {
+              "line": 382,
+              "symbol": "def _get_skills_loader():"
+            },
+            {
+              "line": 391,
+              "symbol": "def _get_registry():"
+            },
+            {
+              "line": 408,
+              "symbol": "def _resolve_session_id(session_id: str = \"\", ctx: Context | None = None) -> str:"
+            },
+            {
+              "line": 450,
+              "symbol": "def _json_ok(**payload: Any) -> str:"
+            },
+            {
+              "line": 455,
+              "symbol": "def _json_error(error: str, *, error_type: str = \"error\") -> str:"
+            },
+            {
+              "line": 464,
+              "symbol": "def _default_goal_criteria() -> list[str]:"
+            },
+            {
+              "line": 471,
+              "symbol": "def _clean_list(value: list[str] | None) -> list[str]:"
+            },
+            {
+              "line": 476,
+              "symbol": "def _blank_to_none(value: str | None) -> str | None:"
+            },
+            {
+              "line": 484,
+              "symbol": "def _coerce_json_string(value: Any) -> Any:"
+            },
+            {
+              "line": 533,
+              "symbol": "def _audit_rows_from_payload(value: list[dict[str, Any]] | None):"
+            },
+            {
+              "line": 554,
+              "symbol": "def _risk_tier_from_text(value: str):"
+            },
+            {
+              "line": 570,
+              "symbol": "def list_skills() -> str:"
+            },
+            {
+              "line": 582,
+              "symbol": "def load_skill(name: str, section: str | None = None, offset: int | None = None) -> str:"
+            },
+            {
+              "line": 610,
+              "symbol": "def start_research_goal("
+            },
+            {
+              "line": 661,
+              "symbol": "def get_research_goal(session_id: str = \"\", ctx: Context | None = None) -> str:"
+            },
+            {
+              "line": 678,
+              "symbol": "def add_goal_evidence("
+            },
+            {
+              "line": 790,
+              "symbol": "def update_research_goal("
+            },
+            {
+              "line": 821,
+              "symbol": "def update_research_goal_status("
+            },
+            {
+              "line": 884,
+              "symbol": "def backtest(run_dir: str = \"\", alpha_strategy: dict[str, Any] | None = None) -> str:"
+            },
+            {
+              "line": 928,
+              "symbol": "def paper_account(action: str, account_id: str | None = None, include_hidden: bool = False,"
+            },
+            {
+              "line": 949,
+              "symbol": "def paper_trade(action: str, params: dict) -> str:"
+            },
+            {
+              "line": 982,
+              "symbol": "def factor_analysis("
+            },
+            {
+              "line": 1012,
+              "symbol": "def alpha_zoo("
+            },
+            {
+              "line": 1044,
+              "symbol": "def alpha_bench("
+            },
+            {
+              "line": 1180,
+              "symbol": "def analyze_options("
+            },
+            {
+              "line": 1213,
+              "symbol": "def analyze_options_payoff("
+            },
+            {
+              "line": 1296,
+              "symbol": "def pattern_recognition(run_dir: str) -> str:"
+            },
+            {
+              "line": 1316,
+              "symbol": "def read_url(url: str) -> str:"
+            },
+            {
+              "line": 1331,
+              "symbol": "def read_document(file_path: str) -> str:"
+            },
+            {
+              "line": 1350,
+              "symbol": "def web_search(query: str, max_results: int = 5) -> str:"
+            },
+            {
+              "line": 1376,
+              "symbol": "def write_file(path: str, content: str) -> str:"
+            },
+            {
+              "line": 1389,
+              "symbol": "def read_file("
+            },
+            {
+              "line": 1422,
+              "symbol": "def read_run_artifact("
+            },
+            {
+              "line": 1483,
+              "symbol": "def list_backtest_runs(scope: str = \"all\", run_id: str = \"\", limit: int = 5, offset: int = 0) -> str:"
+            },
+            {
+              "line": 1506,
+              "symbol": "def _project_reply(call: Callable[[], str], name: str) -> str:"
+            },
+            {
+              "line": 1521,
+              "symbol": "def project("
+            },
+            {
+              "line": 1596,
+              "symbol": "def project_write("
+            },
+            {
+              "line": 1636,
+              "symbol": "def call() -> str:"
+            },
+            {
+              "line": 1648,
+              "symbol": "def _trading_common_args("
+            },
+            {
+              "line": 1675,
+              "symbol": "def trading_connections(evidence_for: str | None = None, profile_id: str | None = None,"
+            },
+            {
+              "line": 1696,
+              "symbol": "def trading_select_connection(connection: str) -> str:"
+            },
+            {
+              "line": 1707,
+              "symbol": "def trading_check("
+            },
+            {
+              "line": 1744,
+              "symbol": "def trading_account("
+            },
+            {
+              "line": 1776,
+              "symbol": "def _trading_book(name, params, ctx):"
+            }
+          ]
+        },
+        {
+          "path": "agent/backtest/run_card.py",
+          "blob_sha": "b35f938e39cc3ed5538997f22333c0560c829345",
+          "url": "https://github.com/HKUDS/Vibe-Trading/blob/e3cc15a0ad9f6f67dceba9d36f0fafbbd9f293e8/agent/backtest/run_card.py",
+          "state": "READ",
+          "lines": 692,
+          "symbols": [
+            {
+              "line": 48,
+              "symbol": "def _model_provenance("
+            },
+            {
+              "line": 169,
+              "symbol": "def write_run_card("
+            },
+            {
+              "line": 325,
+              "symbol": "def _utc_now() -> str:"
+            },
+            {
+              "line": 329,
+              "symbol": "def _json_hash(value: Mapping[str, Any]) -> str:"
+            },
+            {
+              "line": 340,
+              "symbol": "def _backtest_summary(config: Mapping[str, Any]) -> dict[str, Any]:"
+            },
+            {
+              "line": 344,
+              "symbol": "def _scalar_metrics(metrics: Mapping[str, Any]) -> dict[str, Any]:"
+            },
+            {
+              "line": 353,
+              "symbol": "def _structured_metrics(metrics: Mapping[str, Any]) -> dict[str, Any]:"
+            },
+            {
+              "line": 405,
+              "symbol": "def _serialised_size(value: Any) -> int:"
+            },
+            {
+              "line": 423,
+              "symbol": "def _is_scalar(value: Any) -> bool:"
+            },
+            {
+              "line": 427,
+              "symbol": "def is_sector_cache(relative: str) -> bool:"
+            },
+            {
+              "line": 441,
+              "symbol": "def _list_artifacts(run_dir: Path) -> list[dict[str, Any]]:"
+            },
+            {
+              "line": 467,
+              "symbol": "def _normalize_artifact_refs(artifact_refs: Sequence[Mapping[str, Any]] | None) -> list[dict[str, Any]]:"
+            },
+            {
+              "line": 478,
+              "symbol": "def _normalize_tool_traces(tool_traces: Sequence[Mapping[str, Any]] | None) -> list[dict[str, Any]]:"
+            },
+            {
+              "line": 513,
+              "symbol": "def _tool_payload_hash(value: Mapping[str, Any]) -> str:"
+            },
+            {
+              "line": 524,
+              "symbol": "def _metric_citations("
+            },
+            {
+              "line": 576,
+              "symbol": "def _render_markdown(card: Mapping[str, Any]) -> str:"
+            }
+          ]
+        },
+        {
+          "path": "agent/backtest/validation.py",
+          "blob_sha": "658146b1d24b2466ed1d5436ade672f7dddf122e",
+          "url": "https://github.com/HKUDS/Vibe-Trading/blob/e3cc15a0ad9f6f67dceba9d36f0fafbbd9f293e8/agent/backtest/validation.py",
+          "state": "READ",
+          "lines": 651,
+          "symbols": [
+            {
+              "line": 35,
+              "symbol": "def monte_carlo_test("
+            },
+            {
+              "line": 128,
+              "symbol": "def _path_metrics("
+            },
+            {
+              "line": 153,
+              "symbol": "def bootstrap_sharpe_ci("
+            },
+            {
+              "line": 239,
+              "symbol": "def _sharpe(returns: np.ndarray, bars_per_year: int = 252) -> float:"
+            },
+            {
+              "line": 249,
+              "symbol": "def walk_forward_analysis("
+            },
+            {
+              "line": 364,
+              "symbol": "def run_validation("
+            },
+            {
+              "line": 435,
+              "symbol": "def _load_equity(run_dir: Path) -> pd.Series:"
+            },
+            {
+              "line": 450,
+              "symbol": "def _load_trades(run_dir: Path) -> List[TradeRecord]:"
+            },
+            {
+              "line": 506,
+              "symbol": "def _parse_run_dir(argv: List[str]) -> Path:"
+            },
+            {
+              "line": 531,
+              "symbol": "def _json_safe(value: Any) -> Any:"
+            },
+            {
+              "line": 546,
+              "symbol": "def write_report_json(path: Path, results: Dict[str, Any]) -> Dict[str, Any]:"
+            },
+            {
+              "line": 569,
+              "symbol": "def _saved_bars_per_year(config: Dict[str, Any], equity: pd.Series, run_dir: Path) -> int | None:"
+            },
+            {
+              "line": 606,
+              "symbol": "def main(run_dir: Path) -> Dict[str, Any]:"
+            }
+          ]
+        },
+        {
+          "path": "agent/src/live/runtime/reconcile.py",
+          "blob_sha": "f84cfa44bb43b22b4751fc38db967dc3017a23e8",
+          "url": "https://github.com/HKUDS/Vibe-Trading/blob/e3cc15a0ad9f6f67dceba9d36f0fafbbd9f293e8/agent/src/live/runtime/reconcile.py",
+          "state": "READ",
+          "lines": 610,
+          "symbols": [
+            {
+              "line": 75,
+              "symbol": "class CorruptRuntimeState(RuntimeError):"
+            },
+            {
+              "line": 79,
+              "symbol": "class DeltaKind:"
+            },
+            {
+              "line": 112,
+              "symbol": "class ReconcileDelta:"
+            },
+            {
+              "line": 141,
+              "symbol": "class ReconcileReport:"
+            },
+            {
+              "line": 171,
+              "symbol": "def is_safe(self) -> bool:"
+            },
+            {
+              "line": 181,
+              "symbol": "def requires_halt(self) -> bool:"
+            },
+            {
+              "line": 191,
+              "symbol": "def _utc_now_iso_ms() -> str:"
+            },
+            {
+              "line": 196,
+              "symbol": "def _client_order_id(recorded_order: Mapping[str, Any]) -> str | None:"
+            },
+            {
+              "line": 221,
+              "symbol": "def _order_identity(order: Mapping[str, Any]) -> str | None:"
+            },
+            {
+              "line": 241,
+              "symbol": "def _is_confirmed(recorded_order: Mapping[str, Any]) -> bool:"
+            },
+            {
+              "line": 259,
+              "symbol": "def _position_symbol(position: Mapping[str, Any]) -> str | None:"
+            },
+            {
+              "line": 265,
+              "symbol": "def _position_qty(position: Mapping[str, Any]) -> float:"
+            },
+            {
+              "line": 276,
+              "symbol": "def reconcile("
+            },
+            {
+              "line": 370,
+              "symbol": "def _diff_orders("
+            },
+            {
+              "line": 446,
+              "symbol": "def _diff_positions("
+            },
+            {
+              "line": 533,
+              "symbol": "def _state_path(broker: str) -> Path:"
+            },
+            {
+              "line": 538,
+              "symbol": "def _load_state(broker: str) -> dict[str, Any] | None:"
+            },
+            {
+              "line": 571,
+              "symbol": "def _persist_state("
+            }
+          ]
+        },
+        {
+          "path": "agent/src/desk/roles/strategy_backtest.yaml",
+          "blob_sha": "a5ace030da4c678c7a78a11ce52da3f64d7b8aa7",
+          "url": "https://github.com/HKUDS/Vibe-Trading/blob/e3cc15a0ad9f6f67dceba9d36f0fafbbd9f293e8/agent/src/desk/roles/strategy_backtest.yaml",
+          "state": "READ",
+          "lines": 268,
+          "symbols": []
+        },
+        {
+          "path": "agent/src/skills/backtest-diagnose/SKILL.md",
+          "blob_sha": "f1eaeb95a5662929ce761b4c430d9af584a179cc",
+          "url": "https://github.com/HKUDS/Vibe-Trading/blob/e3cc15a0ad9f6f67dceba9d36f0fafbbd9f293e8/agent/src/skills/backtest-diagnose/SKILL.md",
+          "state": "READ",
+          "lines": 96,
+          "symbols": []
+        },
+        {
+          "path": "agent/src/data_gateway/README.md",
+          "blob_sha": "c68c21c34edc1e7eea03924b5bd6c4e244c9a35d",
+          "url": "https://github.com/HKUDS/Vibe-Trading/blob/e3cc15a0ad9f6f67dceba9d36f0fafbbd9f293e8/agent/src/data_gateway/README.md",
+          "state": "READ",
+          "lines": 498,
+          "symbols": []
+        },
+        {
+          "path": "agent/src/personal/validation.py",
+          "blob_sha": "3da6ba6d2a91d4cc99d0c8f5ba825a9c37cc0957",
+          "url": "https://github.com/HKUDS/Vibe-Trading/blob/e3cc15a0ad9f6f67dceba9d36f0fafbbd9f293e8/agent/src/personal/validation.py",
+          "state": "READ",
+          "lines": 236,
+          "symbols": [
+            {
+              "line": 19,
+              "symbol": "def strategy_for(model, start, end, amount):"
+            },
+            {
+              "line": 47,
+              "symbol": "def replay(study: Study, model, begin, end, *, instruments=None, matched=False, diagnostics=None):"
+            },
+            {
+              "line": 186,
+              "symbol": "def learn(study: Study, *, instruments=None, hk_lot_sizes=None) -> dict:"
+            }
+          ]
+        },
+        {
+          "path": "agent/backtest/metrics.py",
+          "blob_sha": "5e65e04a499e2d7fa48329c997b7ca2488a64755",
+          "url": "https://github.com/HKUDS/Vibe-Trading/blob/e3cc15a0ad9f6f67dceba9d36f0fafbbd9f293e8/agent/backtest/metrics.py",
+          "state": "READ",
+          "lines": 687,
+          "symbols": [
+            {
+              "line": 31,
+              "symbol": "def _normalize_interval(interval: str) -> str:"
+            },
+            {
+              "line": 52,
+              "symbol": "def _market_bars_per_year(interval: str, market: str) -> int:"
+            },
+            {
+              "line": 64,
+              "symbol": "def _bars_for_instruments(interval: str, codes: Iterable[str]) -> int | None:"
+            },
+            {
+              "line": 74,
+              "symbol": "def effective_bars_per_year(index: Any, default: int = 252) -> int:"
+            },
+            {
+              "line": 118,
+              "symbol": "def bar_returns(close: Any, *, label: str = \"\") -> Any:"
+            },
+            {
+              "line": 178,
+              "symbol": "def entry_returns("
+            },
+            {
+              "line": 221,
+              "symbol": "def buy_and_hold_return(close: Any) -> Optional[float]:"
+            },
+            {
+              "line": 249,
+              "symbol": "def win_rate_and_stats(trades: List[TradeRecord]) -> Dict[str, Optional[float]]:"
+            },
+            {
+              "line": 311,
+              "symbol": "def by_symbol_stats(trades: List[TradeRecord]) -> Dict[str, Dict[str, Any]]:"
+            },
+            {
+              "line": 337,
+              "symbol": "def by_exit_reason_stats(trades: List[TradeRecord]) -> Dict[str, Dict[str, Any]]:"
+            },
+            {
+              "line": 360,
+              "symbol": "def calc_turnover_series(positions: pd.DataFrame) -> pd.Series:"
+            },
+            {
+              "line": 385,
+              "symbol": "def calc_fill_turnover_series("
+            },
+            {
+              "line": 410,
+              "symbol": "def period_returns(equity_curve: pd.Series, initial_cash: float) -> pd.Series:"
+            },
+            {
+              "line": 426,
+              "symbol": "def _tail_shape_metrics("
+            },
+            {
+              "line": 485,
+              "symbol": "def calc_metrics("
+            },
+            {
+              "line": 684,
+              "symbol": "def _empty_metrics(initial_cash: float) -> Dict[str, Any]:"
+            }
+          ]
+        },
+        {
+          "path": "agent/backtest/models.py",
+          "blob_sha": "48b0c477c206b30656a54377956f54f94d69c53a",
+          "url": "https://github.com/HKUDS/Vibe-Trading/blob/e3cc15a0ad9f6f67dceba9d36f0fafbbd9f293e8/agent/backtest/models.py",
+          "state": "READ",
+          "lines": 129,
+          "symbols": [
+            {
+              "line": 14,
+              "symbol": "class Position:"
+            },
+            {
+              "line": 45,
+              "symbol": "class FillRecord:"
+            },
+            {
+              "line": 69,
+              "symbol": "class TradeRecord:"
+            },
+            {
+              "line": 113,
+              "symbol": "class EquitySnapshot:"
+            }
+          ]
+        },
+        {
+          "path": "agent/backtest/loaders/base.py",
+          "blob_sha": "d1c4ede9032171dc641877db4addd29f7192ce36",
+          "url": "https://github.com/HKUDS/Vibe-Trading/blob/e3cc15a0ad9f6f67dceba9d36f0fafbbd9f293e8/agent/backtest/loaders/base.py",
+          "state": "READ",
+          "lines": 1304,
+          "symbols": [
+            {
+              "line": 34,
+              "symbol": "def acquisition_error_kind(exc: Exception) -> str:"
+            },
+            {
+              "line": 76,
+              "symbol": "def _venue_currency(code: str) -> str | None:"
+            },
+            {
+              "line": 84,
+              "symbol": "def is_lse_symbol(code: str) -> bool:"
+            },
+            {
+              "line": 94,
+              "symbol": "def scale_pence_to_currency("
+            },
+            {
+              "line": 117,
+              "symbol": "def declared_currency_required(code: str) -> bool:"
+            },
+            {
+              "line": 126,
+              "symbol": "def normalize_declared_quote_currency("
+            },
+            {
+              "line": 159,
+              "symbol": "def normalize_lse_quote_currency("
+            },
+            {
+              "line": 195,
+              "symbol": "class NoAvailableSourceError(Exception):"
+            },
+            {
+              "line": 205,
+              "symbol": "def wants_raw(adjustment: str | None) -> bool:"
+            },
+            {
+              "line": 228,
+              "symbol": "def stamp_raw(frame: pd.DataFrame | None) -> pd.DataFrame | None:"
+            },
+            {
+              "line": 244,
+              "symbol": "def validate_date_range(start_date: str, end_date: str) -> None:"
+            },
+            {
+              "line": 268,
+              "symbol": "class _InheritOhlcPolicy:"
+            },
+            {
+              "line": 276,
+              "symbol": "def ohlc_price_policy(allow_nonpositive_prices: bool) -> Iterator[None]:"
+            },
+            {
+              "line": 285,
+              "symbol": "def validate_ohlc("
+            },
+            {
+              "line": 386,
+              "symbol": "def source_interval(interval: str) -> str:"
+            },
+            {
+              "line": 398,
+              "symbol": "def is_intraday_interval(interval: str) -> bool:"
+            },
+            {
+              "line": 433,
+              "symbol": "def interval_timedelta(interval: str) -> pd.Timedelta:"
+            },
+            {
+              "line": 453,
+              "symbol": "def _window_bound(value: str | None, zone: str, *, upper: bool) -> pd.Timestamp | None:"
+            },
+            {
+              "line": 473,
+              "symbol": "def label_intraday_bars("
+            },
+            {
+              "line": 554,
+              "symbol": "def bar_label(value: object) -> str:"
+            },
+            {
+              "line": 572,
+              "symbol": "def resample_bars(frame: pd.DataFrame, interval: str) -> pd.DataFrame:"
+            },
+            {
+              "line": 628,
+              "symbol": "def _positive_env_number(name: str, default: _Number, parse: Callable[[str], _Number]) -> _Number:"
+            },
+            {
+              "line": 643,
+              "symbol": "def positive_env_int(name: str, default: int) -> int:"
+            },
+            {
+              "line": 656,
+              "symbol": "def positive_env_float(name: str, default: float) -> float:"
+            },
+            {
+              "line": 669,
+              "symbol": "def check_budget(deadline: float, label: str, budget_s: float | None = None) -> None:"
+            },
+            {
+              "line": 694,
+              "symbol": "def retry_with_budget("
+            },
+            {
+              "line": 786,
+              "symbol": "def loader_cache_enabled() -> bool:"
+            },
+            {
+              "line": 799,
+              "symbol": "def loader_cache_root() -> Path:"
+            },
+            {
+              "line": 819,
+              "symbol": "def make_loader_cache_key("
+            },
+            {
+              "line": 841,
+              "symbol": "def loader_cache_path("
+            },
+            {
+              "line": 863,
+              "symbol": "def loader_cache_range_is_final(end_date: str) -> bool:"
+            },
+            {
+              "line": 878,
+              "symbol": "def loader_cache_get("
+            },
+            {
+              "line": 907,
+              "symbol": "def loader_cache_put("
+            },
+            {
+              "line": 938,
+              "symbol": "def cached_loader_fetch("
+            },
+            {
+              "line": 982,
+              "symbol": "def _loader_cache_payload("
+            },
+            {
+              "line": 1006,
+              "symbol": "def _normalize_cache_boundary(value: str) -> str:"
+            },
+            {
+              "line": 1019,
+              "symbol": "def _sanitize_cache_segment(value: str) -> str:"
+            },
+            {
+              "line": 1026,
+              "symbol": "def _loader_cache_metadata_path(cache_path: Path) -> Path:"
+            },
+            {
+              "line": 1030,
+              "symbol": "def _cache_file_identity(path: Path) -> list[int]:"
+            },
+            {
+              "line": 1035,
+              "symbol": "def _read_loader_cache_frame("
+            },
+            {
+              "line": 1127,
+              "symbol": "def _restore_cache_index_dtypes("
+            },
+            {
+              "line": 1151,
+              "symbol": "def _write_loader_cache_frame("
+            },
+            {
+              "line": 1199,
+              "symbol": "def _frame_for_loader_cache("
+            },
+            {
+              "line": 1230,
+              "symbol": "def _cache_index_columns(frame: pd.DataFrame) -> list[str]:"
+            },
+            {
+              "line": 1246,
+              "symbol": "def _duckdb_sql_string(path: Path) -> str:"
+            },
+            {
+              "line": 1251,
+              "symbol": "class DataLoaderProtocol(Protocol):"
+            },
+            {
+              "line": 1268,
+              "symbol": "def is_available(self) -> bool:"
+            },
+            {
+              "line": 1272,
+              "symbol": "def fetch("
+            },
+            {
+              "line": 1289,
+              "symbol": "def _fetch_cached_batch(source, codes, interval, start_date, end_date, fetch_one, log):"
+            }
+          ]
+        },
+        {
+          "path": "agent/backtest/metric_keys.py",
+          "blob_sha": "f6ca9a18209e802f34a017ff602a0c75c460a711",
+          "url": "https://github.com/HKUDS/Vibe-Trading/blob/e3cc15a0ad9f6f67dceba9d36f0fafbbd9f293e8/agent/backtest/metric_keys.py",
+          "state": "READ",
+          "lines": 113,
+          "symbols": [
+            {
+              "line": 101,
+              "symbol": "def validate_metric_keys(metrics: Mapping) -> None:"
+            }
+          ]
+        },
+        {
+          "path": "agent/backtest/loaders/acquisition.py",
+          "blob_sha": "9f8becd0744769b72183c16ea508868db183501b",
+          "url": "https://github.com/HKUDS/Vibe-Trading/blob/e3cc15a0ad9f6f67dceba9d36f0fafbbd9f293e8/agent/backtest/loaders/acquisition.py",
+          "state": "READ",
+          "lines": 27,
+          "symbols": [
+            {
+              "line": 14,
+              "symbol": "class SourceAdmissionTimeout(TimeoutError):"
+            },
+            {
+              "line": 18,
+              "symbol": "def remaining_timeout(default: float) -> float:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "AI4Finance-Foundation/FinRobot",
+      "commit": "6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e",
+      "version": "Desktop 0.1.0",
+      "license_root": "Apache-2.0",
+      "url": "https://github.com/AI4Finance-Foundation/FinRobot/tree/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e",
+      "verification": "runtime_subset",
+      "sources": [
+        {
+          "path": "README.md",
+          "blob_sha": "c3db0db7c45571efeab38c854194487a645bfcc1",
+          "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/README.md",
+          "state": "READ",
+          "lines": 419,
+          "symbols": []
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "6cc0d28c44e482825bba73c84761e3d65f138f42",
+          "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/LICENSE",
+          "state": "READ",
+          "lines": 202,
+          "symbols": []
+        },
+        {
+          "path": "finrobot_desktop/README.md",
+          "blob_sha": "777223461938692dd465a2b8e533c89e9bd053b2",
+          "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/finrobot_desktop/README.md",
+          "state": "READ",
+          "lines": 273,
+          "symbols": []
+        },
+        {
+          "path": "finrobot_desktop/finrobot/engine/pipelines/equity_research.py",
+          "blob_sha": "de02e46b1cd6a228c671c0680c85dfe39f18eb25",
+          "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/finrobot_desktop/finrobot/engine/pipelines/equity_research.py",
+          "state": "READ",
+          "lines": 1711,
+          "symbols": [
+            {
+              "line": 127,
+              "symbol": "async def _fetch_optional_sec("
+            },
+            {
+              "line": 171,
+              "symbol": "async def _execute_data_collection_with_sec("
+            },
+            {
+              "line": 252,
+              "symbol": "def _normalize_8k_items(items: list[str]) -> list[str]:"
+            },
+            {
+              "line": 257,
+              "symbol": "def _material_8k_codes(items: list[str]) -> list[str]:"
+            },
+            {
+              "line": 262,
+              "symbol": "def _sec_8k_to_catalyst(event: dict[str, Any]) -> CatalystEvent:"
+            },
+            {
+              "line": 319,
+              "symbol": "async def _execute_catalyst_analysis("
+            },
+            {
+              "line": 424,
+              "symbol": "async def _execute_ownership_governance_analysis("
+            },
+            {
+              "line": 481,
+              "symbol": "def _forward_roe("
+            },
+            {
+              "line": 512,
+              "symbol": "async def _execute_financial_modeling("
+            },
+            {
+              "line": 966,
+              "symbol": "async def _execute_technical_analysis("
+            },
+            {
+              "line": 1180,
+              "symbol": "def _reconcile_narrative_targets("
+            },
+            {
+              "line": 1221,
+              "symbol": "def _is_allowed(value: float) -> bool:"
+            },
+            {
+              "line": 1240,
+              "symbol": "def _scan_text(text: str) -> str:"
+            },
+            {
+              "line": 1243,
+              "symbol": "def _sub(match: re.Match[str]) -> str:"
+            },
+            {
+              "line": 1307,
+              "symbol": "def apply_canonical_override("
+            },
+            {
+              "line": 1464,
+              "symbol": "async def _execute_thesis("
+            },
+            {
+              "line": 1582,
+              "symbol": "def create_equity_research_pipeline(agents: dict[str, Agent]) -> Pipeline:"
+            }
+          ]
+        },
+        {
+          "path": "finrobot_desktop/finrobot/engine/compute/operators/valuation_synthesis.py",
+          "blob_sha": "a6783b5fa559f30921960c2b5b2550ff4300a6d9",
+          "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/finrobot_desktop/finrobot/engine/compute/operators/valuation_synthesis.py",
+          "state": "READ",
+          "lines": 1024,
+          "symbols": [
+            {
+              "line": 46,
+              "symbol": "def _method_label(name: str) -> str:"
+            },
+            {
+              "line": 89,
+              "symbol": "def _floor_tier(a: ConfidenceTier, b: ConfidenceTier) -> ConfidenceTier:"
+            },
+            {
+              "line": 94,
+              "symbol": "def _select_anchor(methods: list[ValuationMethod], cyclical: bool) -> ValuationMethod | None:"
+            },
+            {
+              "line": 112,
+              "symbol": "def _confidence_dial("
+            },
+            {
+              "line": 405,
+              "symbol": "def _apply_mna_transition("
+            },
+            {
+              "line": 436,
+              "symbol": "def _ri_band_verdict("
+            },
+            {
+              "line": 464,
+              "symbol": "def synthesize_valuations("
+            },
+            {
+              "line": 664,
+              "symbol": "def street_range_disclosure("
+            },
+            {
+              "line": 730,
+              "symbol": "def verdict_from_upside(upside: float, confidence: str = \"high\") -> str:"
+            },
+            {
+              "line": 747,
+              "symbol": "class CanonicalThesis:"
+            },
+            {
+              "line": 782,
+              "symbol": "def _anchor_point(vs: ValuationSynthesis) -> float | None:"
+            },
+            {
+              "line": 801,
+              "symbol": "def _range_spans_market(vs: ValuationSynthesis) -> bool:"
+            },
+            {
+              "line": 809,
+              "symbol": "def resolve_canonical_thesis(vs: object, ticker: str) -> CanonicalThesis:"
+            }
+          ]
+        },
+        {
+          "path": "finrobot_desktop/finrobot/engine/compute/operators/valuation_aggregator.py",
+          "blob_sha": "f8eb9bc439c0f4465813a6f7264d2dce388d0333",
+          "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/finrobot_desktop/finrobot/engine/compute/operators/valuation_aggregator.py",
+          "state": "READ",
+          "lines": 1152,
+          "symbols": [
+            {
+              "line": 87,
+              "symbol": "def through_cycle_roe("
+            },
+            {
+              "line": 172,
+              "symbol": "def _comps_median_refusal("
+            },
+            {
+              "line": 202,
+              "symbol": "def _thin_sample_confidence("
+            },
+            {
+              "line": 229,
+              "symbol": "def aggregate_valuation("
+            },
+            {
+              "line": 453,
+              "symbol": "def _dcf_method(dcf: DCFResult | None) -> ValuationMethodRange | None:"
+            },
+            {
+              "line": 470,
+              "symbol": "def _dcf_assumptions(dcf: DCFResult) -> str:"
+            },
+            {
+              "line": 498,
+              "symbol": "def _dcf_band(mid: float) -> tuple[float, float, str]:"
+            },
+            {
+              "line": 514,
+              "symbol": "def _comps_pe_method("
+            },
+            {
+              "line": 526,
+              "symbol": "def _warn(msg: str) -> None:"
+            },
+            {
+              "line": 736,
+              "symbol": "def _comps_pb_method("
+            },
+            {
+              "line": 751,
+              "symbol": "def _warn(msg: str) -> None:"
+            },
+            {
+              "line": 827,
+              "symbol": "def _ddm_method(ddm: DDMResult | None) -> ValuationMethodRange | None:"
+            },
+            {
+              "line": 843,
+              "symbol": "def _ddm_assumptions(ddm: DDMResult) -> str:"
+            },
+            {
+              "line": 853,
+              "symbol": "def _ri_method(ri: RIResult | None) -> ValuationMethodRange | None:"
+            },
+            {
+              "line": 886,
+              "symbol": "def _ri_assumptions(ri: RIResult) -> str:"
+            },
+            {
+              "line": 899,
+              "symbol": "def _lbo_method("
+            },
+            {
+              "line": 953,
+              "symbol": "def _lbo_assumptions(exit_multiples: list[Any], schedule: list[Any]) -> str | None:"
+            },
+            {
+              "line": 964,
+              "symbol": "def _is_floatable(v: Any) -> bool:"
+            },
+            {
+              "line": 972,
+              "symbol": "def _lbo_target_grid("
+            },
+            {
+              "line": 999,
+              "symbol": "def _ev_ebitda_method("
+            },
+            {
+              "line": 1129,
+              "symbol": "def _p_fcf_method("
+            }
+          ]
+        },
+        {
+          "path": "finrobot_desktop/finrobot/engine/models/valuation_thresholds.py",
+          "blob_sha": "c85ed9ce098c03702a9508e94a60e9d36d42433f",
+          "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/finrobot_desktop/finrobot/engine/models/valuation_thresholds.py",
+          "state": "READ",
+          "lines": 142,
+          "symbols": []
+        },
+        {
+          "path": "finrobot_desktop/tests/unit/test_dcf.py",
+          "blob_sha": "843c48376fafb3a3db63f185072cce42780650ce",
+          "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/finrobot_desktop/tests/unit/test_dcf.py",
+          "state": "READ",
+          "lines": 473,
+          "symbols": [
+            {
+              "line": 8,
+              "symbol": "def _make_inputs(**overrides):"
+            },
+            {
+              "line": 33,
+              "symbol": "def test_dcf_correctness_hand_calculated():"
+            },
+            {
+              "line": 50,
+              "symbol": "def test_dcf_deterministic():"
+            },
+            {
+              "line": 59,
+              "symbol": "def test_currency_passthrough_is_pure_metadata():"
+            },
+            {
+              "line": 76,
+              "symbol": "def test_wacc_override():"
+            },
+            {
+              "line": 83,
+              "symbol": "def test_tg_override():"
+            },
+            {
+              "line": 95,
+              "symbol": "def test_sensitivity_table_dimensions():"
+            },
+            {
+              "line": 104,
+              "symbol": "def test_sensitivity_higher_wacc_lower_price():"
+            },
+            {
+              "line": 113,
+              "symbol": "def test_sensitivity_higher_tg_higher_price():"
+            },
+            {
+              "line": 122,
+              "symbol": "def test_sensitivity_none_where_tg_gte_wacc():"
+            },
+            {
+              "line": 133,
+              "symbol": "def test_terminal_growth_gte_wacc_raises():"
+            },
+            {
+              "line": 139,
+              "symbol": "def test_negative_terminal_fcf_raises_no_negative_price():"
+            },
+            {
+              "line": 181,
+              "symbol": "def test_zero_capex_zero_nwc():"
+            },
+            {
+              "line": 189,
+              "symbol": "def test_dcf_result_has_no_removed_fcf_formula_field():"
+            },
+            {
+              "line": 198,
+              "symbol": "def test_fcf_formula_explicit():"
+            },
+            {
+              "line": 215,
+              "symbol": "def test_dcf_standard_formula_with_da_hand_calculated():"
+            },
+            {
+              "line": 248,
+              "symbol": "def test_dcf_da_tax_shield_increases_fcf():"
+            },
+            {
+              "line": 270,
+              "symbol": "def test_dcf_da_pct_revenue_defaults_to_zero():"
+            },
+            {
+              "line": 305,
+              "symbol": "class TestInputFiniteness:"
+            },
+            {
+              "line": 312,
+              "symbol": "def test_nan_growth_rate_rejected_at_model(self):"
+            },
+            {
+              "line": 316,
+              "symbol": "def test_inf_revenue_base_rejected_at_model(self):"
+            },
+            {
+              "line": 320,
+              "symbol": "def test_nan_net_debt_rejected_at_model(self):"
+            },
+            {
+              "line": 325,
+              "symbol": "class TestNegativeEquityBridge:"
+            },
+            {
+              "line": 326,
+              "symbol": "def test_net_debt_exceeding_ev_raises_instead_of_negative_price(self):"
+            },
+            {
+              "line": 335,
+              "symbol": "class TestGordonSpreadFloor:"
+            },
+            {
+              "line": 336,
+              "symbol": "def test_sub_floor_spread_raises(self):"
+            },
+            {
+              "line": 343,
+              "symbol": "def test_spread_at_floor_passes(self):"
+            },
+            {
+              "line": 347,
+              "symbol": "def test_sensitivity_grid_blanks_sub_floor_cells(self):"
+            },
+            {
+              "line": 359,
+              "symbol": "class TestTerminalReinvestmentAnchor:"
+            },
+            {
+              "line": 367,
+              "symbol": "def test_amortization_heavy_terminal_anchors_on_real_capex(self):"
+            },
+            {
+              "line": 399,
+              "symbol": "def test_capex_heavy_terminal_keeps_da_anchor(self):"
+            },
+            {
+              "line": 424,
+              "symbol": "class TestTerminalNwc:"
+            },
+            {
+              "line": 425,
+              "symbol": "def test_none_falls_back_to_explicit_window_nwc(self):"
+            },
+            {
+              "line": 434,
+              "symbol": "def test_scales_only_the_perpetuity_not_explicit_fcfs(self):"
+            },
+            {
+              "line": 444,
+              "symbol": "def test_perpetual_nwc_subsidy_no_longer_props_up_cash_burner(self):"
+            }
+          ]
+        },
+        {
+          "path": "finrobot_desktop/tests/audit/test_dcf_red_lines.py",
+          "blob_sha": "fac1086a34fb568bc11a52e0c2db0392b21f2341",
+          "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/finrobot_desktop/tests/audit/test_dcf_red_lines.py",
+          "state": "READ",
+          "lines": 360,
+          "symbols": [
+            {
+              "line": 53,
+              "symbol": "def _iter_ui_sources() -> list[Path]:"
+            },
+            {
+              "line": 57,
+              "symbol": "def test_no_hardcoded_dcf_defaults_in_ui():"
+            },
+            {
+              "line": 112,
+              "symbol": "def test_charts_dont_use_raw_dollar_tick_formatter_for_aggregates():"
+            },
+            {
+              "line": 160,
+              "symbol": "def _minimal_financials() -> FinancialData:"
+            },
+            {
+              "line": 185,
+              "symbol": "def _empty_historical(ticker: str = \"TEST\") -> HistoricalMetrics:"
+            },
+            {
+              "line": 207,
+              "symbol": "def test_assumption_provenance_covers_every_dcf_input_field():"
+            },
+            {
+              "line": 216,
+              "symbol": "def test_assumption_provenance_messages_are_english():"
+            },
+            {
+              "line": 234,
+              "symbol": "def test_dcf_result_does_not_resurrect_fcf_formula_fields():"
+            },
+            {
+              "line": 258,
+              "symbol": "def test_ic_memo_financials_step_uses_seed_dcf_inputs():"
+            },
+            {
+              "line": 301,
+              "symbol": "def test_equity_research_financial_modeling_uses_seed_dcf_inputs():"
+            }
+          ]
+        },
+        {
+          "path": "finrobot_desktop/finrobot/routes/valuation.py",
+          "blob_sha": "25bd938e32237ed84a5627c48e261c11d221845f",
+          "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/finrobot_desktop/finrobot/routes/valuation.py",
+          "state": "READ",
+          "lines": 664,
+          "symbols": [
+            {
+              "line": 54,
+              "symbol": "async def aggregate_for_ticker(ticker: str, request: Request) -> ValuationAggregate:"
+            },
+            {
+              "line": 123,
+              "symbol": "async def _forward_financials("
+            },
+            {
+              "line": 184,
+              "symbol": "async def _trailing_usd_anchors("
+            },
+            {
+              "line": 220,
+              "symbol": "async def _financial_data(ticker: str, data_layer: DataLayer | None) -> FinancialData | None:"
+            },
+            {
+              "line": 240,
+              "symbol": "async def _forward_to_usd("
+            },
+            {
+              "line": 309,
+              "symbol": "def _store(request: Request) -> ArtifactStore:"
+            },
+            {
+              "line": 316,
+              "symbol": "def _data_layer(request: Request) -> DataLayer | None:"
+            },
+            {
+              "line": 321,
+              "symbol": "def _fmp_api_key(request: Request) -> str | None:"
+            },
+            {
+              "line": 330,
+              "symbol": "async def _current_price("
+            },
+            {
+              "line": 377,
+              "symbol": "async def _gather_latest_results("
+            },
+            {
+              "line": 397,
+              "symbol": "def _parse_dcf(latest: dict[str, Artifact]) -> DCFResult | None:"
+            },
+            {
+              "line": 421,
+              "symbol": "def _parse_peers(latest: dict[str, Artifact]) -> PeerComps | None:"
+            },
+            {
+              "line": 437,
+              "symbol": "def _parse_ddm(latest: dict[str, Artifact]) -> DDMResult | None:"
+            },
+            {
+              "line": 452,
+              "symbol": "def _parse_lbo(latest: dict[str, Artifact]) -> LBOResult | None:"
+            },
+            {
+              "line": 474,
+              "symbol": "def _shares_outstanding(dcf: DCFResult | None, lbo: LBOResult | None) -> float | None:"
+            },
+            {
+              "line": 486,
+              "symbol": "def _current_net_debt(dcf: DCFResult | None) -> float | None:"
+            },
+            {
+              "line": 501,
+              "symbol": "async def _current_ev_ebitda_override("
+            },
+            {
+              "line": 544,
+              "symbol": "async def _is_balance_sheet_financial_ticker(ticker: str, data_layer: DataLayer) -> bool:"
+            },
+            {
+              "line": 561,
+              "symbol": "class HistoricalBandTimelinePoint(BaseModel):"
+            },
+            {
+              "line": 566,
+              "symbol": "class HistoricalBandResponse(BaseModel):"
+            },
+            {
+              "line": 589,
+              "symbol": "async def historical_bands("
+            },
+            {
+              "line": 628,
+              "symbol": "async def _build() -> dict[str, Any]:"
+            }
+          ]
+        },
+        {
+          "path": "NOTICE",
+          "blob_sha": "d0b3980c1bfd5ca6c73677d883794c232ff0c242",
+          "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/NOTICE",
+          "state": "READ",
+          "lines": 41,
+          "symbols": []
+        },
+        {
+          "path": "finrobot_desktop/pyproject.toml",
+          "blob_sha": "cb78c2459ae955aff71bed0a55c215aa4cc0b66c",
+          "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/finrobot_desktop/pyproject.toml",
+          "state": "READ",
+          "lines": 133,
+          "symbols": []
+        },
+        {
+          "path": "finrobot_desktop/finrobot/engine/compute/operators/dcf.py",
+          "blob_sha": "94f71c761612a0bd1cc615f3efb07b1364a5d236",
+          "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/finrobot_desktop/finrobot/engine/compute/operators/dcf.py",
+          "state": "READ",
+          "lines": 873,
+          "symbols": [
+            {
+              "line": 14,
+              "symbol": "class ReverseSolveReason(StrEnum):"
+            },
+            {
+              "line": 48,
+              "symbol": "def calculate_dcf("
+            },
+            {
+              "line": 177,
+              "symbol": "def calculate_sensitivity("
+            },
+            {
+              "line": 233,
+              "symbol": "def margin_swing(inputs: DCFInputs) -> tuple[float | None, float | None] | None:"
+            },
+            {
+              "line": 246,
+              "symbol": "def _price_at(margin: float) -> float | None:"
+            },
+            {
+              "line": 265,
+              "symbol": "def _project_full("
+            },
+            {
+              "line": 306,
+              "symbol": "def _terminal_fcf(inputs: DCFInputs, terminal_revenue: float, terminal_growth: float) -> float:"
+            },
+            {
+              "line": 362,
+              "symbol": "def _price_for("
+            },
+            {
+              "line": 405,
+              "symbol": "def market_implied_check("
+            },
+            {
+              "line": 456,
+              "symbol": "def classify_market_implied_nature("
+            },
+            {
+              "line": 521,
+              "symbol": "def solve_for_implied_growth("
+            },
+            {
+              "line": 623,
+              "symbol": "def compute_dcf_implied_price("
+            },
+            {
+              "line": 664,
+              "symbol": "def solve_for_implied_wacc("
+            },
+            {
+              "line": 710,
+              "symbol": "def _price_at(wacc: float) -> float:"
+            },
+            {
+              "line": 766,
+              "symbol": "def solve_for_implied_horizon("
+            }
+          ]
+        },
+        {
+          "path": "finrobot_desktop/finrobot/engine/models/financial.py",
+          "blob_sha": "24592ccb11ac5409ba3cb254dbc9cefad8143a27",
+          "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/finrobot_desktop/finrobot/engine/models/financial.py",
+          "state": "READ",
+          "lines": 1856,
+          "symbols": [
+            {
+              "line": 12,
+              "symbol": "class IncomeStatement(BaseModel):"
+            },
+            {
+              "line": 75,
+              "symbol": "class BalanceSheet(BaseModel):"
+            },
+            {
+              "line": 102,
+              "symbol": "class MarketData(BaseModel):"
+            },
+            {
+              "line": 149,
+              "symbol": "class ValuationMetrics(BaseModel):"
+            },
+            {
+              "line": 173,
+              "symbol": "class DataProvenance(BaseModel):"
+            },
+            {
+              "line": 189,
+              "symbol": "class FinancialData(BaseModel):"
+            },
+            {
+              "line": 242,
+              "symbol": "def _withhold_cross_currency_ratios(self) -> \"FinancialData\":"
+            },
+            {
+              "line": 294,
+              "symbol": "class PriceHistory(BaseModel):"
+            },
+            {
+              "line": 306,
+              "symbol": "class CompanyFinancials(BaseModel):"
+            },
+            {
+              "line": 405,
+              "symbol": "class PeerComps(BaseModel):"
+            },
+            {
+              "line": 461,
+              "symbol": "class PeerSelection(BaseModel):"
+            },
+            {
+              "line": 472,
+              "symbol": "class DCFInputs(BaseModel):"
+            },
+            {
+              "line": 548,
+              "symbol": "def _reject_non_finite_scalar(cls, v: float) -> float:"
+            },
+            {
+              "line": 555,
+              "symbol": "def _reject_non_finite_growth(cls, v: list[float]) -> list[float]:"
+            },
+            {
+              "line": 610,
+              "symbol": "class MarketImpliedCheck(BaseModel):"
+            },
+            {
+              "line": 650,
+              "symbol": "class MarketImpliedNature(BaseModel):"
+            },
+            {
+              "line": 700,
+              "symbol": "class DCFResult(BaseModel):"
+            },
+            {
+              "line": 787,
+              "symbol": "class ThesisResult(BaseModel):"
+            },
+            {
+              "line": 915,
+              "symbol": "class StepOutput(BaseModel):"
+            },
+            {
+              "line": 941,
+              "symbol": "class HistoricalMetrics(BaseModel):"
+            },
+            {
+              "line": 1011,
+              "symbol": "class CatalystEvent(BaseModel):"
+            },
+            {
+              "line": 1060,
+              "symbol": "class CatalystAnalysis(BaseModel):"
+            },
+            {
+              "line": 1080,
+              "symbol": "class ValuationMethod(BaseModel):"
+            },
+            {
+              "line": 1121,
+              "symbol": "class ValuationSynthesis(BaseModel):"
+            },
+            {
+              "line": 1240,
+              "symbol": "class LBOInputs(BaseModel):"
+            },
+            {
+              "line": 1288,
+              "symbol": "class LBOYear(BaseModel):"
+            },
+            {
+              "line": 1310,
+              "symbol": "class LBOResult(BaseModel):"
+            },
+            {
+              "line": 1357,
+              "symbol": "class EarningsSurprise(BaseModel):"
+            },
+            {
+              "line": 1371,
+              "symbol": "class EarningsResult(BaseModel):"
+            },
+            {
+              "line": 1389,
+              "symbol": "class ICFinancials(BaseModel):"
+            },
+            {
+              "line": 1402,
+              "symbol": "class DDMInputs(BaseModel):"
+            },
+            {
+              "line": 1424,
+              "symbol": "def _reject_non_finite_growth(cls, v: list[float]) -> list[float]:"
+            },
+            {
+              "line": 1469,
+              "symbol": "class DDMResult(BaseModel):"
+            },
+            {
+              "line": 1487,
+              "symbol": "def upside(self) -> float:"
+            },
+            {
+              "line": 1492,
+              "symbol": "class RIResult(BaseModel):"
+            },
+            {
+              "line": 1553,
+              "symbol": "class ValuationMethodRange(BaseModel):"
+            },
+            {
+              "line": 1603,
+              "symbol": "class ValuationAggregate(BaseModel):"
+            },
+            {
+              "line": 1645,
+              "symbol": "class SegmentValuation(BaseModel):"
+            },
+            {
+              "line": 1667,
+              "symbol": "class SOTPScenarioBand(BaseModel):"
+            },
+            {
+              "line": 1728,
+              "symbol": "class SOTPBreakdown(BaseModel):"
+            },
+            {
+              "line": 1814,
+              "symbol": "class SegmentShare(BaseModel):"
+            },
+            {
+              "line": 1836,
+              "symbol": "class SegmentOverview(BaseModel):"
+            }
+          ]
+        },
+        {
+          "path": "finrobot_desktop/finrobot/engine/compute/operators/wacc.py",
+          "blob_sha": "8388ec3992efb607d14278ad9d71a66cc94cc252",
+          "url": "https://github.com/AI4Finance-Foundation/FinRobot/blob/6b1a4f7588b9ce32aecd4bdd454f9d73c6b9b44e/finrobot_desktop/finrobot/engine/compute/operators/wacc.py",
+          "state": "READ",
+          "lines": 61,
+          "symbols": [
+            {
+              "line": 1,
+              "symbol": "def calculate_wacc("
+            },
+            {
+              "line": 25,
+              "symbol": "def adjust_beta_blume(raw_beta: float) -> float:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "TauricResearch/TradingAgents",
+      "commit": "d25ed9596a620534371509bad36966af32d732e0",
+      "version": "1.0.4",
+      "license_root": "Apache-2.0",
+      "url": "https://github.com/TauricResearch/TradingAgents/tree/d25ed9596a620534371509bad36966af32d732e0",
+      "verification": "static",
+      "sources": [
+        {
+          "path": "README.md",
+          "blob_sha": "5c70ad906d45f7ce5bbe8a2a36a5a5c2fcbc3d94",
+          "url": "https://github.com/TauricResearch/TradingAgents/blob/d25ed9596a620534371509bad36966af32d732e0/README.md",
+          "state": "READ",
+          "lines": 143,
+          "symbols": []
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "url": "https://github.com/TauricResearch/TradingAgents/blob/d25ed9596a620534371509bad36966af32d732e0/LICENSE",
+          "state": "READ",
+          "lines": 202,
+          "symbols": []
+        },
+        {
+          "path": "src/engine/delegation.ts",
+          "blob_sha": "a2fd59e042182964ac5fad3595dbfd52d890fb0e",
+          "url": "https://github.com/TauricResearch/TradingAgents/blob/d25ed9596a620534371509bad36966af32d732e0/src/engine/delegation.ts",
+          "state": "READ",
+          "lines": 569,
+          "symbols": [
+            {
+              "line": 41,
+              "symbol": "function skillFile(skill: Skill, file: string): string | undefined {"
+            },
+            {
+              "line": 85,
+              "symbol": "export class TurnRuntime {"
+            },
+            {
+              "line": 518,
+              "symbol": "function noReportReason(outcome: AgentOutcome): \"run.noReportCut\" | \"run.noReportTime\" | \"run.noReportEmpty\" {"
+            },
+            {
+              "line": 524,
+              "symbol": "function firstLine(text: string): string {"
+            },
+            {
+              "line": 535,
+              "symbol": "export class Semaphore {"
+            }
+          ]
+        },
+        {
+          "path": "src/agents/skill-file.ts",
+          "blob_sha": "266a64a9c49480e0dece3226a6f1edf17092af39",
+          "url": "https://github.com/TauricResearch/TradingAgents/blob/d25ed9596a620534371509bad36966af32d732e0/src/agents/skill-file.ts",
+          "state": "READ",
+          "lines": 150,
+          "symbols": [
+            {
+              "line": 33,
+              "symbol": "class SkillFileError extends Error {"
+            },
+            {
+              "line": 42,
+              "symbol": "export function parseSkill("
+            },
+            {
+              "line": 89,
+              "symbol": "function split(file: string, text: string): { frontmatter: string; body: string } {"
+            },
+            {
+              "line": 109,
+              "symbol": "function readYaml(file: string, frontmatter: string): Record<string, unknown> {"
+            },
+            {
+              "line": 126,
+              "symbol": "function quoteColons(frontmatter: string): string {"
+            },
+            {
+              "line": 137,
+              "symbol": "function metadataOf(value: unknown, warn: (problem: string) => void): Record<string, string> | undefined {"
+            }
+          ]
+        },
+        {
+          "path": "src/engine/engine.ts",
+          "blob_sha": "9c13bc772867220c55e3543d11fdb48c9e1d906a",
+          "url": "https://github.com/TauricResearch/TradingAgents/blob/d25ed9596a620534371509bad36966af32d732e0/src/engine/engine.ts",
+          "state": "READ",
+          "lines": 665,
+          "symbols": [
+            {
+              "line": 126,
+              "symbol": "export class Engine {"
+            },
+            {
+              "line": 571,
+              "symbol": "export function newSessionId(): string {"
+            },
+            {
+              "line": 579,
+              "symbol": "export class EventQueue implements AsyncIterable<EventEnvelope> {"
+            },
+            {
+              "line": 626,
+              "symbol": "export function settled("
+            },
+            {
+              "line": 650,
+              "symbol": "function historySize(step: Usage, reasoning: number, system: string, tools: readonly ToolSpec[]): number {"
+            },
+            {
+              "line": 656,
+              "symbol": "function untilAborted<T>(work: Promise<T>, signal: AbortSignal, instead: T): Promise<T> {"
+            }
+          ]
+        },
+        {
+          "path": "src/engine/session.ts",
+          "blob_sha": "891f1b3262843229a9b0d8dac5f34ef7ace5dde0",
+          "url": "https://github.com/TauricResearch/TradingAgents/blob/d25ed9596a620534371509bad36966af32d732e0/src/engine/session.ts",
+          "state": "READ",
+          "lines": 827,
+          "symbols": [
+            {
+              "line": 113,
+              "symbol": "export class SessionError extends Error {"
+            },
+            {
+              "line": 117,
+              "symbol": "export class Session {"
+            },
+            {
+              "line": 473,
+              "symbol": "export async function listSessions("
+            },
+            {
+              "line": 519,
+              "symbol": "export async function savedRoute(dir: string, id: string): Promise<RouteName | undefined> {"
+            },
+            {
+              "line": 534,
+              "symbol": "export function sessionsDir(dir: string): string {"
+            },
+            {
+              "line": 539,
+              "symbol": "function pendingFile(dir: string): string {"
+            },
+            {
+              "line": 543,
+              "symbol": "export async function pendingDeletions(dir: string): Promise<string[]> {"
+            },
+            {
+              "line": 552,
+              "symbol": "async function setPending(dir: string, change: (ids: string[]) => string[]): Promise<void> {"
+            },
+            {
+              "line": 570,
+              "symbol": "export async function deleteSession("
+            },
+            {
+              "line": 615,
+              "symbol": "async function sendDeletion("
+            },
+            {
+              "line": 630,
+              "symbol": "export async function sendPendingDeletions("
+            },
+            {
+              "line": 645,
+              "symbol": "export function downloadOf(dir: string, id: string): string {"
+            },
+            {
+              "line": 649,
+              "symbol": "export function fileOf(dir: string, id: string): string {"
+            },
+            {
+              "line": 657,
+              "symbol": "async function readKept(folder: string, records: EvidenceRecord[]): Promise<void> {"
+            },
+            {
+              "line": 671,
+              "symbol": "function keptOf(dir: string, id: string): string {"
+            },
+            {
+              "line": 675,
+              "symbol": "export async function takeLock(dir: string, id: string): Promise<Lock> {"
+            },
+            {
+              "line": 693,
+              "symbol": "function restored("
+            },
+            {
+              "line": 780,
+              "symbol": "function withoutReasoning(messages: Message[]): Message[] {"
+            },
+            {
+              "line": 794,
+              "symbol": "export class TextCoalescer {"
+            }
+          ]
+        },
+        {
+          "path": "package.json",
+          "blob_sha": "0beb083202432d81f30b58e87239752f94fe39a8",
+          "url": "https://github.com/TauricResearch/TradingAgents/blob/d25ed9596a620534371509bad36966af32d732e0/package.json",
+          "state": "READ",
+          "lines": 59,
+          "symbols": []
+        },
+        {
+          "path": "docs/usage.md",
+          "blob_sha": "4f5ec408483451d324f89d6d985cc33c028cd733",
+          "url": "https://github.com/TauricResearch/TradingAgents/blob/d25ed9596a620534371509bad36966af32d732e0/docs/usage.md",
+          "state": "READ",
+          "lines": 183,
+          "symbols": []
+        }
+      ]
+    },
+    {
+      "repo": "ginlix-ai/LangAlpha",
+      "commit": "84f07596b820a5d0a40291c27217db9288bb8e58",
+      "version": "commit only",
+      "license_root": "Apache-2.0",
+      "url": "https://github.com/ginlix-ai/LangAlpha/tree/84f07596b820a5d0a40291c27217db9288bb8e58",
+      "verification": "static",
+      "sources": [
+        {
+          "path": "README.md",
+          "blob_sha": "cd3c0897e2e1a8f192c52628fd147156c8561753",
+          "url": "https://github.com/ginlix-ai/LangAlpha/blob/84f07596b820a5d0a40291c27217db9288bb8e58/README.md",
+          "state": "READ",
+          "lines": 462,
+          "symbols": []
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "49f398b994fc35452798288754a857877555efb2",
+          "url": "https://github.com/ginlix-ai/LangAlpha/blob/84f07596b820a5d0a40291c27217db9288bb8e58/LICENSE",
+          "state": "READ",
+          "lines": 191,
+          "symbols": []
+        },
+        {
+          "path": "agent_config.yaml",
+          "blob_sha": "0327393ed8545f79f8ce7649f99b5c25d39ab473",
+          "url": "https://github.com/ginlix-ai/LangAlpha/blob/84f07596b820a5d0a40291c27217db9288bb8e58/agent_config.yaml",
+          "state": "READ",
+          "lines": 370,
+          "symbols": []
+        },
+        {
+          "path": "config.yaml",
+          "blob_sha": "2e8b929850db53e3655998cde681786782a2020a",
+          "url": "https://github.com/ginlix-ai/LangAlpha/blob/84f07596b820a5d0a40291c27217db9288bb8e58/config.yaml",
+          "state": "READ",
+          "lines": 487,
+          "symbols": []
+        },
+        {
+          "path": "src/packs/finance/order_governance.py",
+          "blob_sha": "c6e62f9fac0c9715cbca7ec63e51c476d1052469",
+          "url": "https://github.com/ginlix-ai/LangAlpha/blob/84f07596b820a5d0a40291c27217db9288bb8e58/src/packs/finance/order_governance.py",
+          "state": "READ",
+          "lines": 565,
+          "symbols": [
+            {
+              "line": 61,
+              "symbol": "class Proposed:"
+            },
+            {
+              "line": 76,
+              "symbol": "class ExecutionGrant:"
+            },
+            {
+              "line": 83,
+              "symbol": "class Settled:"
+            },
+            {
+              "line": 95,
+              "symbol": "class Refusal:"
+            },
+            {
+              "line": 114,
+              "symbol": "class OrderConfirmation(VendorQuestions):"
+            },
+            {
+              "line": 127,
+              "symbol": "def answer("
+            },
+            {
+              "line": 143,
+              "symbol": "class OrderLedger(Protocol):"
+            },
+            {
+              "line": 146,
+              "symbol": "async def propose("
+            },
+            {
+              "line": 161,
+              "symbol": "async def decide("
+            },
+            {
+              "line": 171,
+              "symbol": "async def find(self, message_id: str, tool_call_id: str) -> str | None:"
+            },
+            {
+              "line": 175,
+              "symbol": "async def consume(self, attempt_id: str) -> ExecutionGrant | Refusal:"
+            },
+            {
+              "line": 179,
+              "symbol": "async def complete("
+            },
+            {
+              "line": 190,
+              "symbol": "async def refuse(self, attempt_id: str, reason: str) -> dict[str, Any] | None:"
+            },
+            {
+              "line": 198,
+              "symbol": "async def abandon(self, message_id: str, tool_call_id: str) -> None:"
+            },
+            {
+              "line": 204,
+              "symbol": "def _with_note(result: ToolMessage, note: str | None) -> ToolMessage:"
+            },
+            {
+              "line": 215,
+              "symbol": "def _order_of(stamp: Mapping[str, Any] | None) -> dict[str, Any] | None:"
+            },
+            {
+              "line": 220,
+              "symbol": "def places_order(tool: BaseTool) -> bool:"
+            },
+            {
+              "line": 225,
+              "symbol": "def _describe(tool_call: Mapping[str, Any], stamp: Mapping[str, Any]) -> str:"
+            },
+            {
+              "line": 239,
+              "symbol": "def _with_receipt("
+            },
+            {
+              "line": 254,
+              "symbol": "def _resolved_stamp("
+            },
+            {
+              "line": 263,
+              "symbol": "def _order_phrase(stamp: Mapping[str, Any]) -> str:"
+            },
+            {
+              "line": 271,
+              "symbol": "class OrderGovernanceMiddleware(AgentMiddleware):"
+            },
+            {
+              "line": 278,
+              "symbol": "def __init__(self, ledger: OrderLedger, tools: Sequence[BaseTool]) -> None:"
+            },
+            {
+              "line": 295,
+              "symbol": "def held_tools(self) -> frozenset[str]:"
+            },
+            {
+              "line": 301,
+              "symbol": "def _order_calls(self, state: Any) -> tuple[AIMessage | None, list[dict[str, Any]]]:"
+            },
+            {
+              "line": 308,
+              "symbol": "async def abandon("
+            },
+            {
+              "line": 319,
+              "symbol": "def _blocked("
+            },
+            {
+              "line": 329,
+              "symbol": "def _refuse_all("
+            },
+            {
+              "line": 343,
+              "symbol": "def after_model(self, state: Any, runtime: Any) -> dict[str, Any] | None:"
+            },
+            {
+              "line": 354,
+              "symbol": "async def aafter_model(self, state: Any, runtime: Any) -> dict[str, Any] | None:"
+            },
+            {
+              "line": 467,
+              "symbol": "async def _recorded_attempt(self, request: ToolCallRequest) -> str | None:"
+            },
+            {
+              "line": 490,
+              "symbol": "def wrap_tool_call("
+            },
+            {
+              "line": 504,
+              "symbol": "async def awrap_tool_call("
+            }
+          ]
+        },
+        {
+          "path": "src/server/services/cli_approvals.py",
+          "blob_sha": "1e4a82c4f26a6d71fb871155fe94a1d07776f7f5",
+          "url": "https://github.com/ginlix-ai/LangAlpha/blob/84f07596b820a5d0a40291c27217db9288bb8e58/src/server/services/cli_approvals.py",
+          "state": "READ",
+          "lines": 517,
+          "symbols": [
+            {
+              "line": 181,
+              "symbol": "class Unavailable(Exception):"
+            },
+            {
+              "line": 185,
+              "symbol": "class Unknown(Exception):"
+            },
+            {
+              "line": 189,
+              "symbol": "class AlreadyDecided(Exception):"
+            },
+            {
+              "line": 193,
+              "symbol": "class WrongAnswer(Exception):"
+            },
+            {
+              "line": 197,
+              "symbol": "def __init__(self, approval: Approval) -> None:"
+            },
+            {
+              "line": 209,
+              "symbol": "def _tag(user_id: str) -> str:"
+            },
+            {
+              "line": 213,
+              "symbol": "def row_key(user_id: str, approval_id: str) -> str:"
+            },
+            {
+              "line": 217,
+              "symbol": "def intent_key(user_id: str, computer_id: str, digest: str) -> str:"
+            },
+            {
+              "line": 221,
+              "symbol": "def pending_key(user_id: str) -> str:"
+            },
+            {
+              "line": 225,
+              "symbol": "def approval_channel(approval_id: str) -> str:"
+            },
+            {
+              "line": 229,
+              "symbol": "def _now_ms() -> int:"
+            },
+            {
+              "line": 233,
+              "symbol": "def _ms(td: timedelta) -> int:"
+            },
+            {
+              "line": 237,
+              "symbol": "def _at(ms: int) -> datetime:"
+            },
+            {
+              "line": 241,
+              "symbol": "def _text(value: Any) -> str:"
+            },
+            {
+              "line": 245,
+              "symbol": "def _client() -> Any:"
+            },
+            {
+              "line": 259,
+              "symbol": "class Approval:"
+            },
+            {
+              "line": 274,
+              "symbol": "def from_hash(cls, approval_id: str, stored: dict[Any, Any]) -> Approval | None:"
+            },
+            {
+              "line": 291,
+              "symbol": "def to_wire(self) -> dict[str, Any]:"
+            },
+            {
+              "line": 305,
+              "symbol": "async def get(user_id: str, approval_id: str) -> Approval | None:"
+            },
+            {
+              "line": 319,
+              "symbol": "async def announce(user_id: str, approval_id: str, status: str) -> None:"
+            },
+            {
+              "line": 334,
+              "symbol": "async def pending(user_id: str) -> list[Approval]:"
+            },
+            {
+              "line": 370,
+              "symbol": "class Found:"
+            },
+            {
+              "line": 379,
+              "symbol": "async def ask("
+            },
+            {
+              "line": 427,
+              "symbol": "async def waiting(user_id: str, approval_id: str, *, with_value: bool) -> Approval:"
+            },
+            {
+              "line": 443,
+              "symbol": "async def decide("
+            },
+            {
+              "line": 489,
+              "symbol": "async def wait_for_answer(user_id: str, approval_id: str, deadline: float) -> Approval | None:"
+            }
+          ]
+        },
+        {
+          "path": "src/packs/finance/database/order_history.py",
+          "blob_sha": "ae7bbd895eb2fd310ded2adaff6bf8bec93bb1f5",
+          "url": "https://github.com/ginlix-ai/LangAlpha/blob/84f07596b820a5d0a40291c27217db9288bb8e58/src/packs/finance/database/order_history.py",
+          "state": "READ",
+          "lines": 417,
+          "symbols": [
+            {
+              "line": 94,
+              "symbol": "def _same_order(order: str, row: str) -> str:"
+            },
+            {
+              "line": 268,
+              "symbol": "class Keyset(NamedTuple):"
+            },
+            {
+              "line": 276,
+              "symbol": "def decode_cursor(cursor: str | None) -> Keyset | None:"
+            },
+            {
+              "line": 299,
+              "symbol": "def encode_cursor(last: Keyset) -> str:"
+            },
+            {
+              "line": 304,
+              "symbol": "async def list_orders("
+            },
+            {
+              "line": 379,
+              "symbol": "async def get_order(user_id: str, attempt_id: str) -> dict[str, Any] | None:"
+            },
+            {
+              "line": 396,
+              "symbol": "async def order_facets(user_id: str) -> dict[str, Any]:"
+            }
+          ]
+        },
+        {
+          "path": "src/server/services/egress/order_ledger.py",
+          "blob_sha": "a83049c01d96851de27ee697c061d5e8545f01d0",
+          "url": "https://github.com/ginlix-ai/LangAlpha/blob/84f07596b820a5d0a40291c27217db9288bb8e58/src/server/services/egress/order_ledger.py",
+          "state": "READ",
+          "lines": 525,
+          "symbols": [
+            {
+              "line": 74,
+              "symbol": "def _sha256_of(args: Mapping[str, Any] | None) -> str | None:"
+            },
+            {
+              "line": 78,
+              "symbol": "def _argument_problem("
+            },
+            {
+              "line": 96,
+              "symbol": "class OrderAttemptLedger:"
+            },
+            {
+              "line": 104,
+              "symbol": "def __init__("
+            },
+            {
+              "line": 121,
+              "symbol": "async def propose("
+            },
+            {
+              "line": 208,
+              "symbol": "async def _verified_account("
+            },
+            {
+              "line": 223,
+              "symbol": "async def _parent_of("
+            },
+            {
+              "line": 263,
+              "symbol": "def _parse_request("
+            },
+            {
+              "line": 284,
+              "symbol": "async def decide("
+            },
+            {
+              "line": 298,
+              "symbol": "async def refuse(self, attempt_id: str, reason: str) -> dict[str, Any] | None:"
+            },
+            {
+              "line": 304,
+              "symbol": "async def abandon(self, message_id: str, tool_call_id: str) -> None:"
+            },
+            {
+              "line": 309,
+              "symbol": "async def find(self, message_id: str, tool_call_id: str) -> str | None:"
+            },
+            {
+              "line": 312,
+              "symbol": "async def consume(self, attempt_id: str) -> ExecutionGrant | Refusal:"
+            },
+            {
+              "line": 369,
+              "symbol": "async def complete("
+            },
+            {
+              "line": 414,
+              "symbol": "async def _immediate_fill(self, row: Mapping[str, Any], outcome: OrderOutcome) -> OrderOutcome:"
+            },
+            {
+              "line": 438,
+              "symbol": "async def _placed("
+            },
+            {
+              "line": 457,
+              "symbol": "def _outcome(row: Mapping[str, Any], result: ToolMessage) -> OrderOutcome:"
+            },
+            {
+              "line": 487,
+              "symbol": "def _declined_question(declined: Sequence[str]) -> OrderOutcome:"
+            },
+            {
+              "line": 508,
+              "symbol": "def _lost_after_dispatch(row: Mapping[str, Any], outcome: OrderOutcome) -> bool:"
+            }
+          ]
+        },
+        {
+          "path": "src/packs/finance/order_frames.py",
+          "blob_sha": "f34348503ff1d93f780b10c94a0e8a6e6f74ed44",
+          "url": "https://github.com/ginlix-ai/LangAlpha/blob/84f07596b820a5d0a40291c27217db9288bb8e58/src/packs/finance/order_frames.py",
+          "state": "READ",
+          "lines": 184,
+          "symbols": [
+            {
+              "line": 40,
+              "symbol": "class OrderFrame:"
+            },
+            {
+              "line": 48,
+              "symbol": "async def claim(self) -> None:"
+            },
+            {
+              "line": 65,
+              "symbol": "async def reopen(self) -> None:"
+            },
+            {
+              "line": 88,
+              "symbol": "def audit(self, machine: str, status: int) -> None:"
+            },
+            {
+              "line": 101,
+              "symbol": "async def authorize_order_frame("
+            }
+          ]
+        },
+        {
+          "path": "pyproject.toml",
+          "blob_sha": "e9956e245eb829b5f6ec5fd01c02c8757f04e5ea",
+          "url": "https://github.com/ginlix-ai/LangAlpha/blob/84f07596b820a5d0a40291c27217db9288bb8e58/pyproject.toml",
+          "state": "READ",
+          "lines": 262,
+          "symbols": []
+        }
+      ]
+    },
+    {
+      "repo": "microsoft/RD-Agent",
+      "commit": "484776c211e4fbbeef03e0ec00d6bbee7362a4f4",
+      "version": "1.0.0",
+      "license_root": "MIT",
+      "url": "https://github.com/microsoft/RD-Agent/tree/484776c211e4fbbeef03e0ec00d6bbee7362a4f4",
+      "verification": "static",
+      "sources": [
+        {
+          "path": "README.md",
+          "blob_sha": "2b766a76a9adeaa1080c4dce058d0a84e782202d",
+          "url": "https://github.com/microsoft/RD-Agent/blob/484776c211e4fbbeef03e0ec00d6bbee7362a4f4/README.md",
+          "state": "READ",
+          "lines": 669,
+          "symbols": []
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "9e841e7a26e4eb057b24511e7b92d42b257a80e5",
+          "url": "https://github.com/microsoft/RD-Agent/blob/484776c211e4fbbeef03e0ec00d6bbee7362a4f4/LICENSE",
+          "state": "READ",
+          "lines": 22,
+          "symbols": []
+        },
+        {
+          "path": "pyproject.toml",
+          "blob_sha": "264950892c0814375eaa049e1b60993257db24da",
+          "url": "https://github.com/microsoft/RD-Agent/blob/484776c211e4fbbeef03e0ec00d6bbee7362a4f4/pyproject.toml",
+          "state": "READ",
+          "lines": 133,
+          "symbols": []
+        },
+        {
+          "path": "rdagent/app/qlib_rd_loop/factor.py",
+          "blob_sha": "7f7736a41bb4cb208a2454ba124a8e7a0044f438",
+          "url": "https://github.com/microsoft/RD-Agent/blob/484776c211e4fbbeef03e0ec00d6bbee7362a4f4/rdagent/app/qlib_rd_loop/factor.py",
+          "state": "READ",
+          "lines": 67,
+          "symbols": [
+            {
+              "line": 17,
+              "symbol": "class FactorRDLoop(RDLoop):"
+            },
+            {
+              "line": 21,
+              "symbol": "def running(self, prev_out: dict[str, Any]):"
+            },
+            {
+              "line": 30,
+              "symbol": "def main("
+            }
+          ]
+        },
+        {
+          "path": "rdagent/app/qlib_rd_loop/conf.py",
+          "blob_sha": "13dade7c9ac1157ce508f432ef2c0110082ebaf1",
+          "url": "https://github.com/microsoft/RD-Agent/blob/484776c211e4fbbeef03e0ec00d6bbee7362a4f4/rdagent/app/qlib_rd_loop/conf.py",
+          "state": "READ",
+          "lines": 177,
+          "symbols": [
+            {
+              "line": 8,
+              "symbol": "class ModelBasePropSetting(BasePropSetting):"
+            },
+            {
+              "line": 52,
+              "symbol": "class FactorBasePropSetting(BasePropSetting):"
+            },
+            {
+              "line": 96,
+              "symbol": "class FactorFromReportPropSetting(FactorBasePropSetting):"
+            },
+            {
+              "line": 112,
+              "symbol": "class QuantBasePropSetting(BasePropSetting):"
+            }
+          ]
+        },
+        {
+          "path": "rdagent/scenarios/qlib/developer/factor_coder.py",
+          "blob_sha": "04ee81c5b34494fdf800a857e45651059be814fe",
+          "url": "https://github.com/microsoft/RD-Agent/blob/484776c211e4fbbeef03e0ec00d6bbee7362a4f4/rdagent/scenarios/qlib/developer/factor_coder.py",
+          "state": "READ",
+          "lines": 4,
+          "symbols": []
+        },
+        {
+          "path": "rdagent/scenarios/qlib/developer/factor_runner.py",
+          "blob_sha": "c6b58d35ba7afa116f1d98db797a05977f9e388b",
+          "url": "https://github.com/microsoft/RD-Agent/blob/484776c211e4fbbeef03e0ec00d6bbee7362a4f4/rdagent/scenarios/qlib/developer/factor_runner.py",
+          "state": "READ",
+          "lines": 203,
+          "symbols": [
+            {
+              "line": 25,
+              "symbol": "class QlibFactorRunner(CachedRunner[QlibFactorExperiment]):"
+            },
+            {
+              "line": 35,
+              "symbol": "def calculate_information_coefficient("
+            },
+            {
+              "line": 46,
+              "symbol": "def deduplicate_new_factors(self, SOTA_feature: pd.DataFrame, new_feature: pd.DataFrame) -> pd.DataFrame:"
+            },
+            {
+              "line": 64,
+              "symbol": "def develop(self, exp: QlibFactorExperiment) -> QlibFactorExperiment:"
+            }
+          ]
+        },
+        {
+          "path": "rdagent/scenarios/qlib/proposal/factor_proposal.py",
+          "blob_sha": "5ce9b70de02a2a40e46b8028799c2cf0a3b8290f",
+          "url": "https://github.com/microsoft/RD-Agent/blob/484776c211e4fbbeef03e0ec00d6bbee7362a4f4/rdagent/scenarios/qlib/proposal/factor_proposal.py",
+          "state": "READ",
+          "lines": 133,
+          "symbols": [
+            {
+              "line": 15,
+              "symbol": "class QlibFactorHypothesisGen(FactorHypothesisGen):"
+            },
+            {
+              "line": 16,
+              "symbol": "def __init__(self, scen: Scenario) -> Tuple[dict, bool]:"
+            },
+            {
+              "line": 19,
+              "symbol": "def prepare_context(self, trace: Trace) -> Tuple[dict, bool]:"
+            },
+            {
+              "line": 48,
+              "symbol": "def convert_response(self, response: str) -> Hypothesis:"
+            },
+            {
+              "line": 61,
+              "symbol": "class QlibFactorHypothesis2Experiment(FactorHypothesis2Experiment):"
+            },
+            {
+              "line": 62,
+              "symbol": "def prepare_context(self, hypothesis: Hypothesis, trace: Trace) -> Tuple[dict | bool]:"
+            },
+            {
+              "line": 94,
+              "symbol": "def convert_response(self, response: str, hypothesis: Hypothesis, trace: Trace) -> FactorExperiment:"
+            }
+          ]
+        },
+        {
+          "path": "docs/scens/data_agent_fin.rst",
+          "blob_sha": "b19996ba15a428ea37f0d47f3510fed768ec4666",
+          "url": "https://github.com/microsoft/RD-Agent/blob/484776c211e4fbbeef03e0ec00d6bbee7362a4f4/docs/scens/data_agent_fin.rst",
+          "state": "READ",
+          "lines": 139,
+          "symbols": []
+        }
+      ]
+    },
+    {
+      "repo": "OpenByteInc/QuantDinger",
+      "commit": "177b4e7dbc7555a24bdcba23539201aceb80ca7c",
+      "version": "commit only; Agent API 1.0.0",
+      "license_root": "Apache-2.0",
+      "url": "https://github.com/OpenByteInc/QuantDinger/tree/177b4e7dbc7555a24bdcba23539201aceb80ca7c",
+      "verification": "static",
+      "sources": [
+        {
+          "path": "README.md",
+          "blob_sha": "84cb4e98d6d10503d7ddb609d8b4ea2c3b311473",
+          "url": "https://github.com/OpenByteInc/QuantDinger/blob/177b4e7dbc7555a24bdcba23539201aceb80ca7c/README.md",
+          "state": "READ",
+          "lines": 868,
+          "symbols": []
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "2adf5b861d20f6fe93f181b146f1f35254c741d0",
+          "url": "https://github.com/OpenByteInc/QuantDinger/blob/177b4e7dbc7555a24bdcba23539201aceb80ca7c/LICENSE",
+          "state": "READ",
+          "lines": 204,
+          "symbols": []
+        },
+        {
+          "path": "backend_api_python/app/utils/agent_auth.py",
+          "blob_sha": "386733a3f65d16e339d31395647c8b3a402ae3f7",
+          "url": "https://github.com/OpenByteInc/QuantDinger/blob/177b4e7dbc7555a24bdcba23539201aceb80ca7c/backend_api_python/app/utils/agent_auth.py",
+          "state": "READ",
+          "lines": 805,
+          "symbols": [
+            {
+              "line": 51,
+              "symbol": "def _ensure_schema() -> None:"
+            },
+            {
+              "line": 193,
+              "symbol": "def ensure_agent_gateway_schema() -> None:"
+            },
+            {
+              "line": 206,
+              "symbol": "def _hash_token(token: str) -> str:"
+            },
+            {
+              "line": 210,
+              "symbol": "def generate_token() -> tuple[str, str, str]:"
+            },
+            {
+              "line": 223,
+              "symbol": "def parse_scopes(raw: str | Iterable[str] | None) -> set[str]:"
+            },
+            {
+              "line": 233,
+              "symbol": "def parse_csv_list(raw: str | None, default: str = \"*\") -> list[str]:"
+            },
+            {
+              "line": 240,
+              "symbol": "def list_matches(item: str, allowlist: list[str]) -> bool:"
+            },
+            {
+              "line": 256,
+              "symbol": "def _memory_rate_limit(key: str, limit_per_min: int) -> dict[str, int | bool]:"
+            },
+            {
+              "line": 281,
+              "symbol": "def _get_redis_rate_client():"
+            },
+            {
+              "line": 298,
+              "symbol": "def _rate_limit_one(key: str, limit_per_min: int) -> dict[str, int | bool]:"
+            },
+            {
+              "line": 337,
+              "symbol": "def _check_rate_limit(token_id: int, user_id: int, limit_per_min: int) -> dict[str, int | bool]:"
+            },
+            {
+              "line": 354,
+              "symbol": "def _extract_bearer() -> Optional[str]:"
+            },
+            {
+              "line": 362,
+              "symbol": "def _lookup_token(raw_token: str) -> Optional[dict]:"
+            },
+            {
+              "line": 383,
+              "symbol": "def _touch_token_last_used(token_id: int) -> None:"
+            },
+            {
+              "line": 402,
+              "symbol": "def _redact(obj: Any, depth: int = 0) -> Any:"
+            },
+            {
+              "line": 422,
+              "symbol": "def _audit_json(value: Any) -> str:"
+            },
+            {
+              "line": 430,
+              "symbol": "def _audit(scope_class: str, status_code: int, response_summary: Any, duration_ms: int) -> None:"
+            },
+            {
+              "line": 473,
+              "symbol": "def _err(code: int, msg: str, details: Any = None, retriable: bool = False, status: int = 400):"
+            },
+            {
+              "line": 478,
+              "symbol": "def _with_rate_headers(response, decision: dict[str, int | bool]):"
+            },
+            {
+              "line": 487,
+              "symbol": "def _request_fingerprint() -> str:"
+            },
+            {
+              "line": 500,
+              "symbol": "def _reserve_idempotency(token_id: int, key: str) -> tuple[str, Optional[dict]]:"
+            },
+            {
+              "line": 566,
+              "symbol": "def _complete_idempotency(token_id: int, key: str, response) -> None:"
+            },
+            {
+              "line": 591,
+              "symbol": "def agent_required(scope: str = SCOPE_R):"
+            },
+            {
+              "line": 600,
+              "symbol": "def decorator(fn: Callable):"
+            },
+            {
+              "line": 602,
+              "symbol": "def wrapper(*args, **kwargs):"
+            },
+            {
+              "line": 740,
+              "symbol": "def with_idempotency(kind: str):"
+            },
+            {
+              "line": 784,
+              "symbol": "def current_token() -> dict:"
+            },
+            {
+              "line": 788,
+              "symbol": "def current_user_id() -> int:"
+            },
+            {
+              "line": 792,
+              "symbol": "def market_allowed(market: str) -> bool:"
+            },
+            {
+              "line": 797,
+              "symbol": "def instrument_allowed(symbol: str) -> bool:"
+            },
+            {
+              "line": 802,
+              "symbol": "def paper_only() -> bool:"
+            }
+          ]
+        },
+        {
+          "path": "docs/agent/README.md",
+          "blob_sha": "cdf8b4aed04e7e49ae4cb7924a2be80bf3759b06",
+          "url": "https://github.com/OpenByteInc/QuantDinger/blob/177b4e7dbc7555a24bdcba23539201aceb80ca7c/docs/agent/README.md",
+          "state": "READ",
+          "lines": 29,
+          "symbols": []
+        },
+        {
+          "path": "mcp_server/README.md",
+          "blob_sha": "6ae026559e763b7f8ece104fdab94e0e28b59bc7",
+          "url": "https://github.com/OpenByteInc/QuantDinger/blob/177b4e7dbc7555a24bdcba23539201aceb80ca7c/mcp_server/README.md",
+          "state": "READ",
+          "lines": 241,
+          "symbols": []
+        },
+        {
+          "path": "docs/trading/LIVE_TRADING_SAFETY.md",
+          "blob_sha": "3726c5d798864ce341e880612343512df57755b8",
+          "url": "https://github.com/OpenByteInc/QuantDinger/blob/177b4e7dbc7555a24bdcba23539201aceb80ca7c/docs/trading/LIVE_TRADING_SAFETY.md",
+          "state": "READ",
+          "lines": 381,
+          "symbols": []
+        },
+        {
+          "path": "docs/agent/agent-openapi.json",
+          "blob_sha": "94cde63dbc39f8d07bdbbee55cdb7c93a9d46308",
+          "url": "https://github.com/OpenByteInc/QuantDinger/blob/177b4e7dbc7555a24bdcba23539201aceb80ca7c/docs/agent/agent-openapi.json",
+          "state": "READ",
+          "lines": 4660,
+          "symbols": []
+        },
+        {
+          "path": "backend_api_python/app/routes/agent_v1/admin.py",
+          "blob_sha": "0d30e337dd0113af0eb4f2b9ac8a9cbc88ce9303",
+          "url": "https://github.com/OpenByteInc/QuantDinger/blob/177b4e7dbc7555a24bdcba23539201aceb80ca7c/backend_api_python/app/routes/agent_v1/admin.py",
+          "state": "READ",
+          "lines": 112,
+          "symbols": [
+            {
+              "line": 35,
+              "symbol": "def _list_records(kind):"
+            },
+            {
+              "line": 76,
+              "symbol": "def issue_token():"
+            },
+            {
+              "line": 93,
+              "symbol": "def list_tokens():"
+            },
+            {
+              "line": 100,
+              "symbol": "def revoke_token(token_id: int):"
+            },
+            {
+              "line": 110,
+              "symbol": "def list_audit():"
+            }
+          ]
+        },
+        {
+          "path": "docs/architecture/ARCHITECTURE.md",
+          "blob_sha": "5f560943c6f275e259a72b69a182d9ab871c0e8f",
+          "url": "https://github.com/OpenByteInc/QuantDinger/blob/177b4e7dbc7555a24bdcba23539201aceb80ca7c/docs/architecture/ARCHITECTURE.md",
+          "state": "READ",
+          "lines": 160,
+          "symbols": []
+        }
+      ]
+    },
+    {
+      "repo": "tradermonty/claude-trading-skills",
+      "commit": "bb99b25cc901c7cdfbe4e4b42fd1929903c86119",
+      "version": "commit only",
+      "license_root": "MIT",
+      "url": "https://github.com/tradermonty/claude-trading-skills/tree/bb99b25cc901c7cdfbe4e4b42fd1929903c86119",
+      "verification": "runtime_subset",
+      "sources": [
+        {
+          "path": "README.md",
+          "blob_sha": "f65a0e4ce359ee566229ec050515888d3f0d4be7",
+          "url": "https://github.com/tradermonty/claude-trading-skills/blob/bb99b25cc901c7cdfbe4e4b42fd1929903c86119/README.md",
+          "state": "READ",
+          "lines": 558,
+          "symbols": []
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "f04a7bced8bb1f03ce92fbdc6912594b0c37d3c0",
+          "url": "https://github.com/tradermonty/claude-trading-skills/blob/bb99b25cc901c7cdfbe4e4b42fd1929903c86119/LICENSE",
+          "state": "READ",
+          "lines": 22,
+          "symbols": []
+        },
+        {
+          "path": "skills-index.yaml",
+          "blob_sha": "04b5a2a4dedadca8803529a127a7146ad865622b",
+          "url": "https://github.com/tradermonty/claude-trading-skills/blob/bb99b25cc901c7cdfbe4e4b42fd1929903c86119/skills-index.yaml",
+          "state": "READ",
+          "lines": 3016,
+          "symbols": []
+        },
+        {
+          "path": "workflows/market-regime-daily.yaml",
+          "blob_sha": "01dd80f76338d15dc0eac18a00b517ef4d79f5af",
+          "url": "https://github.com/tradermonty/claude-trading-skills/blob/bb99b25cc901c7cdfbe4e4b42fd1929903c86119/workflows/market-regime-daily.yaml",
+          "state": "READ",
+          "lines": 108,
+          "symbols": []
+        },
+        {
+          "path": "workflows/trade-memory-loop.yaml",
+          "blob_sha": "5b11a8b991635c5fe1ef38ebd2c46ad2685112e1",
+          "url": "https://github.com/tradermonty/claude-trading-skills/blob/bb99b25cc901c7cdfbe4e4b42fd1929903c86119/workflows/trade-memory-loop.yaml",
+          "state": "READ",
+          "lines": 140,
+          "symbols": []
+        },
+        {
+          "path": "workflows/strategy-research-pipeline.yaml",
+          "blob_sha": "5d9218bbe3aac1698981d516dd07dc76f1f6ff9d",
+          "url": "https://github.com/tradermonty/claude-trading-skills/blob/bb99b25cc901c7cdfbe4e4b42fd1929903c86119/workflows/strategy-research-pipeline.yaml",
+          "state": "READ",
+          "lines": 156,
+          "symbols": []
+        },
+        {
+          "path": "docs/dev/metadata-and-workflow-schema.md",
+          "blob_sha": "190ed1cba9f50db4fcd1e8412375946f522fa359",
+          "url": "https://github.com/tradermonty/claude-trading-skills/blob/bb99b25cc901c7cdfbe4e4b42fd1929903c86119/docs/dev/metadata-and-workflow-schema.md",
+          "state": "READ",
+          "lines": 627,
+          "symbols": []
+        },
+        {
+          "path": "docs/en/offline-quickstart.md",
+          "blob_sha": "1e8cf08f30c1fb5b8b617571e6e92d4ea352b25d",
+          "url": "https://github.com/tradermonty/claude-trading-skills/blob/bb99b25cc901c7cdfbe4e4b42fd1929903c86119/docs/en/offline-quickstart.md",
+          "state": "READ",
+          "lines": 161,
+          "symbols": []
+        },
+        {
+          "path": "skills/signal-postmortem/SKILL.md",
+          "blob_sha": "e6675cf9c3ee9ac7fb3c45c830c44506f7b4cf2a",
+          "url": "https://github.com/tradermonty/claude-trading-skills/blob/bb99b25cc901c7cdfbe4e4b42fd1929903c86119/skills/signal-postmortem/SKILL.md",
+          "state": "READ",
+          "lines": 254,
+          "symbols": []
+        },
+        {
+          "path": "skills/portfolio-manager/SKILL.md",
+          "blob_sha": "9cbb9bc09c32ff3f0b08cf827950887fff1811fe",
+          "url": "https://github.com/tradermonty/claude-trading-skills/blob/bb99b25cc901c7cdfbe4e4b42fd1929903c86119/skills/portfolio-manager/SKILL.md",
+          "state": "READ",
+          "lines": 442,
+          "symbols": []
+        },
+        {
+          "path": "SECURITY.md",
+          "blob_sha": "2f7c084a8f377c4e04dba3ec6b1d57589e8908c5",
+          "url": "https://github.com/tradermonty/claude-trading-skills/blob/bb99b25cc901c7cdfbe4e4b42fd1929903c86119/SECURITY.md",
+          "state": "READ",
+          "lines": 67,
+          "symbols": []
+        },
+        {
+          "path": "scripts/run_market_regime_daily.py",
+          "blob_sha": "868e2053486d82c3451c0a6e9618a419aa5f20ca",
+          "url": "https://github.com/tradermonty/claude-trading-skills/blob/bb99b25cc901c7cdfbe4e4b42fd1929903c86119/scripts/run_market_regime_daily.py",
+          "state": "READ",
+          "lines": 1006,
+          "symbols": [
+            {
+              "line": 53,
+              "symbol": "class RunError(ValueError):"
+            },
+            {
+              "line": 57,
+              "symbol": "def now():"
+            },
+            {
+              "line": 61,
+              "symbol": "def digest(data):"
+            },
+            {
+              "line": 65,
+              "symbol": "def encoded(value):"
+            },
+            {
+              "line": 76,
+              "symbol": "def capped_reads(limit):"
+            },
+            {
+              "line": 84,
+              "symbol": "def regular_bytes(path, cap=INHERIT):"
+            },
+            {
+              "line": 98,
+              "symbol": "def load(path):"
+            },
+            {
+              "line": 105,
+              "symbol": "def atomic_json(path, value):"
+            },
+            {
+              "line": 115,
+              "symbol": "def write_new(path, value):"
+            },
+            {
+              "line": 120,
+              "symbol": "def source_fingerprint():"
+            },
+            {
+              "line": 139,
+              "symbol": "def contract():"
+            },
+            {
+              "line": 164,
+              "symbol": "def with_fixture_set(setup):"
+            },
+            {
+              "line": 187,
+              "symbol": "def select_setup(state, setup):"
+            },
+            {
+              "line": 198,
+              "symbol": "def component(kind, fixture, evaluation, run_id, replay):"
+            },
+            {
+              "line": 210,
+              "symbol": "def proposal(reports, state, exposure):"
+            },
+            {
+              "line": 254,
+              "symbol": "def record(path, directory):"
+            },
+            {
+              "line": 258,
+              "symbol": "def verify_record(entry, expected_path, directory):"
+            },
+            {
+              "line": 263,
+              "symbol": "def after_checkpoint(state):"
+            },
+            {
+              "line": 267,
+              "symbol": "def checkpoint(directory, state):"
+            },
+            {
+              "line": 272,
+              "symbol": "def journal(state):"
+            },
+            {
+              "line": 297,
+              "symbol": "def today_side(state, setup, by_kind, proposal_value):"
+            },
+            {
+              "line": 301,
+              "symbol": "def lexists(path):"
+            },
+            {
+              "line": 305,
+              "symbol": "def verify_previous_snapshot(directory, state):"
+            },
+            {
+              "line": 324,
+              "symbol": "def verify_decision_diff(directory, state, setup, snapshot, by_kind, proposal_value):"
+            },
+            {
+              "line": 342,
+              "symbol": "def verify_decision_record(state, setup, by_kind, proposal_value):"
+            },
+            {
+              "line": 364,
+              "symbol": "def verify_extensions(directory, state, setup, by_kind, proposal_value):"
+            },
+            {
+              "line": 373,
+              "symbol": "def verify(directory, state, setup):"
+            },
+            {
+              "line": 467,
+              "symbol": "def initialize(directory, include_top_risk, setup, fixture_set=None, previous=None):"
+            },
+            {
+              "line": 486,
+              "symbol": "def new_state(run_id, include_top_risk, spec, inputs):"
+            },
+            {
+              "line": 508,
+              "symbol": "def execute_step(i, directory, state, setup):"
+            },
+            {
+              "line": 521,
+              "symbol": "def locked(directory):"
+            },
+            {
+              "line": 537,
+              "symbol": "def after_previous_classification(directory):"
+            },
+            {
+              "line": 541,
+              "symbol": "def previous_status(status, message_index=0):"
+            },
+            {
+              "line": 545,
+              "symbol": "def screen_previous_state(state):"
+            },
+            {
+              "line": 558,
+              "symbol": "def loaded_previous(directory, state, setup, manifest_sha):"
+            },
+            {
+              "line": 583,
+              "symbol": "def classify_previous_inner(directory, base_setup, evaluation_at):"
+            },
+            {
+              "line": 617,
+              "symbol": "def classify_previous(directory, base_setup, evaluation_at):"
+            },
+            {
+              "line": 628,
+              "symbol": "def overlaps(first, second):"
+            },
+            {
+              "line": 632,
+              "symbol": "def root_candidate_key(child, evaluation_at):"
+            },
+            {
+              "line": 646,
+              "symbol": "def scan_root(root, own, evaluation_at):"
+            },
+            {
+              "line": 680,
+              "symbol": "def resolve_previous(directory, previous_run_dir, previous_runs_root, base_setup, evaluation_at):"
+            },
+            {
+              "line": 704,
+              "symbol": "def refuse_nested_run(directory, previous_run_dir):"
+            },
+            {
+              "line": 714,
+              "symbol": "def read_conditions(path):"
+            },
+            {
+              "line": 721,
+              "symbol": "def publish_decision_diff(directory, state, setup, output):"
+            },
+            {
+              "line": 733,
+              "symbol": "def record_decision(directory, state, setup, decision, conditions):"
+            },
+            {
+              "line": 758,
+              "symbol": "def check_run_arguments("
+            },
+            {
+              "line": 772,
+              "symbol": "def create_run(directory, fixture_set, previous_run_dir, previous_runs_root):"
+            },
+            {
+              "line": 785,
+              "symbol": "def run("
+            },
+            {
+              "line": 877,
+              "symbol": "def print_condition_warnings(state):"
+            },
+            {
+              "line": 884,
+              "symbol": "def condition_line(entry):"
+            },
+            {
+              "line": 893,
+              "symbol": "def confirm_line(item):"
+            },
+            {
+              "line": 898,
+              "symbol": "def print_decision_diff(diff):"
+            },
+            {
+              "line": 912,
+              "symbol": "def main(argv=None):"
+            }
+          ]
+        },
+        {
+          "path": "scripts/market_regime_decision_diff.py",
+          "blob_sha": "0146d6b6626599db3da52a1f20e41d1ff8b88dc3",
+          "url": "https://github.com/tradermonty/claude-trading-skills/blob/bb99b25cc901c7cdfbe4e4b42fd1929903c86119/scripts/market_regime_decision_diff.py",
+          "state": "READ",
+          "lines": 541,
+          "symbols": [
+            {
+              "line": 87,
+              "symbol": "class ConditionsError(ValueError):"
+            },
+            {
+              "line": 91,
+              "symbol": "class SnapshotError(ValueError):"
+            },
+            {
+              "line": 98,
+              "symbol": "def _finite_number(value):"
+            },
+            {
+              "line": 107,
+              "symbol": "def _parse_aware(value):"
+            },
+            {
+              "line": 115,
+              "symbol": "def holds(value, comparator, threshold):"
+            },
+            {
+              "line": 127,
+              "symbol": "def _reject_constant(_name):"
+            },
+            {
+              "line": 131,
+              "symbol": "def _unique_pairs(pairs):"
+            },
+            {
+              "line": 141,
+              "symbol": "def _validate_threshold(metric, comparator, threshold):"
+            },
+            {
+              "line": 150,
+              "symbol": "def _validate_condition(cond, extra=()):"
+            },
+            {
+              "line": 164,
+              "symbol": "def _validate_list(conditions, extra=()):"
+            },
+            {
+              "line": 174,
+              "symbol": "def validate_conditions(payload):"
+            },
+            {
+              "line": 186,
+              "symbol": "def parse_conditions(data):"
+            },
+            {
+              "line": 201,
+              "symbol": "def validate_recorded_conditions(conditions):"
+            },
+            {
+              "line": 226,
+              "symbol": "def make_side(evaluation_at, fixtures, by_kind, proposal_result):"
+            },
+            {
+              "line": 254,
+              "symbol": "def data_as_of(side):"
+            },
+            {
+              "line": 258,
+              "symbol": "def record_conditions(conditions, side):"
+            },
+            {
+              "line": 268,
+              "symbol": "def decision_record(conditions, side):"
+            },
+            {
+              "line": 280,
+              "symbol": "def _source_kinds(metric, side):"
+            },
+            {
+              "line": 286,
+              "symbol": "def _valid_operands(metric, *values):"
+            },
+            {
+              "line": 292,
+              "symbol": "def _not_refreshed_or_stale(kinds, prev_as_of, side):"
+            },
+            {
+              "line": 310,
+              "symbol": "def _blocking_reason(cond, previous, side):"
+            },
+            {
+              "line": 334,
+              "symbol": "def classify(cond, previous, side):"
+            },
+            {
+              "line": 380,
+              "symbol": "def _check_message(status, message):"
+            },
+            {
+              "line": 385,
+              "symbol": "def _validate_loaded(prev):"
+            },
+            {
+              "line": 430,
+              "symbol": "def validate_snapshot(snapshot, run_id):"
+            },
+            {
+              "line": 462,
+              "symbol": "def _confirm_items(prev, entries):"
+            },
+            {
+              "line": 490,
+              "symbol": "def build_decision_diff(run_id, snapshot, side):"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "virattt/ai-hedge-fund",
+      "commit": "4b9a91e472baa05fe7c6fed0804fee8370b2fdb0",
+      "version": "commit only",
+      "license_root": "MIT",
+      "url": "https://github.com/virattt/ai-hedge-fund/tree/4b9a91e472baa05fe7c6fed0804fee8370b2fdb0",
+      "verification": "runtime_subset",
+      "sources": [
+        {
+          "path": "README.md",
+          "blob_sha": "9140bf2f9ec942650f6c0da92f9222813c56a8fd",
+          "url": "https://github.com/virattt/ai-hedge-fund/blob/4b9a91e472baa05fe7c6fed0804fee8370b2fdb0/README.md",
+          "state": "READ",
+          "lines": 89,
+          "symbols": []
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "6ed5ed19cfc0ec1448fca7e6b6be72abaa2b8b85",
+          "url": "https://github.com/virattt/ai-hedge-fund/blob/4b9a91e472baa05fe7c6fed0804fee8370b2fdb0/LICENSE",
+          "state": "READ",
+          "lines": 22,
+          "symbols": []
+        },
+        {
+          "path": "hedge_fund/README.md",
+          "blob_sha": "cc494ee9f0fdebefd556ddae7cbe555367b6c9f0",
+          "url": "https://github.com/virattt/ai-hedge-fund/blob/4b9a91e472baa05fe7c6fed0804fee8370b2fdb0/hedge_fund/README.md",
+          "state": "READ",
+          "lines": 173,
+          "symbols": []
+        },
+        {
+          "path": "hedge_fund/backtesting/fund.py",
+          "blob_sha": "4a97a810a5bd58e6792aaecfbddca38bca496d54",
+          "url": "https://github.com/virattt/ai-hedge-fund/blob/4b9a91e472baa05fe7c6fed0804fee8370b2fdb0/hedge_fund/backtesting/fund.py",
+          "state": "READ",
+          "lines": 259,
+          "symbols": [
+            {
+              "line": 41,
+              "symbol": "class ReplaySchedule(BaseModel):"
+            },
+            {
+              "line": 48,
+              "symbol": "def assessment_dates(self) -> list[str]:"
+            },
+            {
+              "line": 55,
+              "symbol": "def warm_dates(self) -> list[str]:"
+            },
+            {
+              "line": 63,
+              "symbol": "def build_schedule(data: DataClient, benchmark: str, start: str, end: str, cadence: str) -> ReplaySchedule:"
+            },
+            {
+              "line": 74,
+              "symbol": "class DailyValuation(BaseModel):"
+            },
+            {
+              "line": 80,
+              "symbol": "class FundBacktestMetrics(BaseModel):"
+            },
+            {
+              "line": 95,
+              "symbol": "class FundBacktestResult(BaseModel):"
+            },
+            {
+              "line": 115,
+              "symbol": "def cycles(self) -> list[CycleRecord]:"
+            },
+            {
+              "line": 120,
+              "symbol": "def backtest_fund("
+            },
+            {
+              "line": 183,
+              "symbol": "def replay_grid(spec: FundSpec, days: list[str], data: DataClient) -> tuple[list[str], Clock, str, float]:"
+            },
+            {
+              "line": 194,
+              "symbol": "def rebalance_grid(days: list[str], cadence: str) -> list[str]:"
+            },
+            {
+              "line": 210,
+              "symbol": "def performance_metrics("
+            }
+          ]
+        },
+        {
+          "path": "hedge_fund/backtesting/research.py",
+          "blob_sha": "f32ef3dd656fca1ceca24f3ea1590e7e1acd93be",
+          "url": "https://github.com/virattt/ai-hedge-fund/blob/4b9a91e472baa05fe7c6fed0804fee8370b2fdb0/hedge_fund/backtesting/research.py",
+          "state": "READ",
+          "lines": 80,
+          "symbols": [
+            {
+              "line": 18,
+              "symbol": "def save_result(result: FundBacktestResult) -> Path:"
+            },
+            {
+              "line": 27,
+              "symbol": "def summarize(path: Path, mtime: float) -> dict | None:"
+            },
+            {
+              "line": 50,
+              "symbol": "def receipts(name: str) -> list[Path]:"
+            },
+            {
+              "line": 62,
+              "symbol": "def last_universe(name: str) -> list[str] | None:"
+            },
+            {
+              "line": 72,
+              "symbol": "def last_score(name: str) -> tuple[float, float, str] | None:"
+            }
+          ]
+        },
+        {
+          "path": "hedge_fund/run.py",
+          "blob_sha": "2016fe0976e596c56d0c1961667f547cd05b700e",
+          "url": "https://github.com/virattt/ai-hedge-fund/blob/4b9a91e472baa05fe7c6fed0804fee8370b2fdb0/hedge_fund/run.py",
+          "state": "READ",
+          "lines": 406,
+          "symbols": [
+            {
+              "line": 91,
+              "symbol": "def main() -> None:"
+            },
+            {
+              "line": 123,
+              "symbol": "def _parser() -> argparse.ArgumentParser:"
+            },
+            {
+              "line": 191,
+              "symbol": "def _universe(text: str, parser: argparse.ArgumentParser) -> list[str]:"
+            },
+            {
+              "line": 198,
+              "symbol": "def _fund_dir(name: str, parser: argparse.ArgumentParser) -> Path:"
+            },
+            {
+              "line": 213,
+              "symbol": "def _backtest(args, parser: argparse.ArgumentParser, console: Console) -> None:"
+            },
+            {
+              "line": 261,
+              "symbol": "def _paper(args, parser: argparse.ArgumentParser, console: Console) -> None:"
+            },
+            {
+              "line": 310,
+              "symbol": "def _event(kind: str, fields: dict) -> None:"
+            },
+            {
+              "line": 367,
+              "symbol": "def _status_line(directory: Path) -> str:"
+            },
+            {
+              "line": 387,
+              "symbol": "def _tick_summary(name: str, record: SessionRecord) -> str:"
+            }
+          ]
+        },
+        {
+          "path": "VISION.md",
+          "blob_sha": "24256e1528dca5d4f7ea1150111cdb5a52e937fd",
+          "url": "https://github.com/virattt/ai-hedge-fund/blob/4b9a91e472baa05fe7c6fed0804fee8370b2fdb0/VISION.md",
+          "state": "READ",
+          "lines": 177,
+          "symbols": []
+        },
+        {
+          "path": "pyproject.toml",
+          "blob_sha": "beb5a8539673c67116057df754d30179d5f6f452",
+          "url": "https://github.com/virattt/ai-hedge-fund/blob/4b9a91e472baa05fe7c6fed0804fee8370b2fdb0/pyproject.toml",
+          "state": "READ",
+          "lines": 65,
+          "symbols": []
+        },
+        {
+          "path": "ROADMAP.md",
+          "blob_sha": "3ebaeab42a187149afaf798db8914f699dd50288",
+          "url": "https://github.com/virattt/ai-hedge-fund/blob/4b9a91e472baa05fe7c6fed0804fee8370b2fdb0/ROADMAP.md",
+          "state": "READ",
+          "lines": 143,
+          "symbols": []
+        },
+        {
+          "path": "hedge_fund/brokers/sim.py",
+          "blob_sha": "a5cb89e4f3fa0490fe309166deeb141858bb630c",
+          "url": "https://github.com/virattt/ai-hedge-fund/blob/4b9a91e472baa05fe7c6fed0804fee8370b2fdb0/hedge_fund/brokers/sim.py",
+          "state": "READ",
+          "lines": 71,
+          "symbols": [
+            {
+              "line": 24,
+              "symbol": "class SimBroker:"
+            },
+            {
+              "line": 28,
+              "symbol": "def __init__(self, cash: float, costs: TradingCosts | None = None) -> None:"
+            },
+            {
+              "line": 33,
+              "symbol": "def positions(self) -> dict[str, Position]:"
+            },
+            {
+              "line": 40,
+              "symbol": "def cash(self) -> float:"
+            },
+            {
+              "line": 43,
+              "symbol": "def place_order(self, order: Order) -> Fill:"
+            }
+          ]
+        },
+        {
+          "path": "hedge_fund/data/protocol.py",
+          "blob_sha": "5b01fcc535ff5c7955f405706a74312a9c5cb434",
+          "url": "https://github.com/virattt/ai-hedge-fund/blob/4b9a91e472baa05fe7c6fed0804fee8370b2fdb0/hedge_fund/data/protocol.py",
+          "state": "READ",
+          "lines": 106,
+          "symbols": [
+            {
+              "line": 9,
+              "symbol": "class YFinanceClient:"
+            },
+            {
+              "line": 10,
+              "symbol": "def get_prices(self, ticker, start_date, end_date, **kwargs):"
+            },
+            {
+              "line": 36,
+              "symbol": "class DataClient(Protocol):"
+            },
+            {
+              "line": 50,
+              "symbol": "def get_prices("
+            },
+            {
+              "line": 58,
+              "symbol": "def get_snapshot(self, ticker: str) -> PriceSnapshot | None: ..."
+            },
+            {
+              "line": 60,
+              "symbol": "def get_financial_metrics("
+            },
+            {
+              "line": 68,
+              "symbol": "def get_news("
+            },
+            {
+              "line": 76,
+              "symbol": "def get_insider_trades("
+            },
+            {
+              "line": 84,
+              "symbol": "def get_company_facts(self, ticker: str) -> CompanyFacts | None: ..."
+            },
+            {
+              "line": 86,
+              "symbol": "def get_earnings(self, ticker: str) -> Earnings | None: ..."
+            },
+            {
+              "line": 88,
+              "symbol": "def get_earnings_history("
+            },
+            {
+              "line": 94,
+              "symbol": "def get_market_cap(self, ticker: str, end_date: str) -> float | None: ..."
+            },
+            {
+              "line": 96,
+              "symbol": "def screen("
+            },
+            {
+              "line": 105,
+              "symbol": "def screener_fields(self) -> ScreenerFields: ..."
+            }
+          ]
+        },
+        {
+          "path": "hedge_fund/brokers/models.py",
+          "blob_sha": "37f31cc1ac0eb1d5aad31704a2d7d3b50d201af3",
+          "url": "https://github.com/virattt/ai-hedge-fund/blob/4b9a91e472baa05fe7c6fed0804fee8370b2fdb0/hedge_fund/brokers/models.py",
+          "state": "READ",
+          "lines": 73,
+          "symbols": [
+            {
+              "line": 15,
+              "symbol": "class Position(BaseModel):"
+            },
+            {
+              "line": 22,
+              "symbol": "class Liquidity(NamedTuple):"
+            },
+            {
+              "line": 30,
+              "symbol": "class Order(BaseModel):"
+            },
+            {
+              "line": 48,
+              "symbol": "def participation(self) -> float:"
+            },
+            {
+              "line": 55,
+              "symbol": "def _serialize(self, handler):"
+            },
+            {
+              "line": 66,
+              "symbol": "class Fill(BaseModel):"
+            }
+          ]
+        },
+        {
+          "path": "hedge_fund/brokers/costs.py",
+          "blob_sha": "1dcf6757e1067a8b3726648b6091d14b269a689e",
+          "url": "https://github.com/virattt/ai-hedge-fund/blob/4b9a91e472baa05fe7c6fed0804fee8370b2fdb0/hedge_fund/brokers/costs.py",
+          "state": "READ",
+          "lines": 74,
+          "symbols": [
+            {
+              "line": 36,
+              "symbol": "class TradingCosts(BaseModel):"
+            },
+            {
+              "line": 56,
+              "symbol": "def fill_price("
+            },
+            {
+              "line": 68,
+              "symbol": "def impact(self, participation: float, volatility: float) -> float:"
+            },
+            {
+              "line": 72,
+              "symbol": "def commission(self, quantity: int) -> float:"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "failures": [
+    "GitHub code search 429; switched to exact pinned path fetch",
+    "No full repository clone/dependency lock install or upstream full suite",
+    "TradingAgents legacy 0.7.x branch not immutable; excluded",
+    "No broker, data API, LLM, MCP remote, or live test",
+    "No full transitive dependency/data license audit"
+  ]
+}
